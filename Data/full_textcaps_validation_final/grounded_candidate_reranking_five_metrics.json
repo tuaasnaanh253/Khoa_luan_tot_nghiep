@@ -1,0 +1,9 @@
+{
+  "model": "Grounded_Candidate_Reranking",
+  "num_images": 3166,
+  "BLEU-4": 26.41420399334315,
+  "METEOR": 24.405129839309026,
+  "ROUGE-L": 48.49018345025849,
+  "SPICE": 18.41258483828285,
+  "CIDEr": 104.98540595385226
+}

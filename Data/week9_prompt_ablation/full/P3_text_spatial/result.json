@@ -1,0 +1,16 @@
+{
+  "variant": "P3_text_spatial",
+  "scores": {
+    "num_images": 2532,
+    "BLEU-1": 0.6111991547807523,
+    "BLEU-2": 0.43792310356932573,
+    "BLEU-3": 0.30711757804383916,
+    "BLEU-4": 0.21105540289280825,
+    "ROUGE-L": 0.431253545063038,
+    "CIDEr": 0.7040404675765639
+  },
+  "best_epoch": 7,
+  "best_monitor_cider": 0.7611918828890205,
+  "adapter_dir": "C:\\Image_Captioning\\Data\\week9_prompt_ablation\\full\\P3_text_spatial\\best_adapter",
+  "predictions_path": "C:\\Image_Captioning\\Data\\week9_prompt_ablation\\full\\P3_text_spatial\\predictions.json"
+}

@@ -1,0 +1,38 @@
+{
+  "created_at_utc": "2026-11-23T11:06:44.087117+00:00",
+  "protocol": "TextCaps official validation; same images/references/decoding; pycocoevalcap PTBTokenizer",
+  "num_images": 3166,
+  "model_name": "Salesforce/blip-image-captioning-large",
+  "prompt_variant": "P4_text_spatial_conf",
+  "generation_config": {
+    "max_new_tokens": 40,
+    "num_beams": 3,
+    "length_penalty": 1.2,
+    "repetition_penalty": 1.1,
+    "early_stopping": true
+  },
+  "adapter_dir": "C:\\Image_Captioning\\Data\\week9_prompt_ablation\\full\\P4_text_spatial_conf\\best_adapter",
+  "flat_box_format": "xyxy",
+  "ocr_confidence": 0.8,
+  "max_ocr_regions": 3,
+  "max_ocr_words": 12,
+  "input_hashes": {
+    "val_samples.json": "d660f933e2f8d6b4bd3f1181371d0829e6b382e5e5d2030ce95cae30f439ac6b",
+    "textcaps_val_ocr_cache.json": "90de84e95586a5f12d91d5363fc16b7aa7c05fcf14c5aa0f300af6be98717f86",
+    "week9_ablation_summary.json": "4990fe38f3b79becd15e117169125a680a45e2d6125e96e2bb7dda052f0955bf",
+    "best_decoding_config.json": "270c9141e7ebf17f099f6e59404db9ce588acf1edaefd970e576aa14e9aba9b3"
+  },
+  "adapter_hashes": {
+    "adapter_config.json": "0b061394ca7137a01f939aaa77bbd5d25b2052d9b39502a991c42a2f4d6fbd91",
+    "adapter_model.safetensors": "c5395c5f9ad2ad3d3edf1a8cee2350ea4b0c10453556df10612d459d87f66841",
+    "README.md": "8fbffd891e1d0edd9836a7715a8a26e64395e5426f2eee7713b9d3715fd98eae"
+  },
+  "outputs": {
+    "baseline_predictions": "C:\\Image_Captioning\\Data\\full_textcaps_validation_final\\BLIP_no_OCR_full_validation_predictions.json",
+    "final_predictions": "C:\\Image_Captioning\\Data\\full_textcaps_validation_final\\BLIP_OCR_Final_full_validation_predictions.json",
+    "metrics_raw": "C:\\Image_Captioning\\Data\\full_textcaps_validation_final\\full_validation_metrics_raw_scale.csv",
+    "metrics_paper_scale": "C:\\Image_Captioning\\Data\\full_textcaps_validation_final\\full_validation_metrics_paper_scale.csv",
+    "paper_comparison": "C:\\Image_Captioning\\Data\\full_textcaps_validation_final\\comparison_with_published_textcaps_validation.csv",
+    "per_image_metrics": "C:\\Image_Captioning\\Data\\full_textcaps_validation_final\\full_validation_per_image_metrics.csv"
+  }
+}

@@ -1,0 +1,977 @@
+[
+  {
+    "image_id": "09d87af81aa6b8cd",
+    "image_name": "09d87af81aa6b8cd.jpg",
+    "delta_CIDEr": -0.4617923164844019,
+    "baseline_CIDEr": 0.5250064546951313,
+    "final_CIDEr": 0.06321413821072941,
+    "final_CHAIRi": 1.0,
+    "final_CHAIRs": 1,
+    "ocr_copy_ratio": 0.0,
+    "error_labels": "E7_blip_ignored_ocr;E9_object_hallucination",
+    "references": [
+      "Several black recycles bins next to each other each with a 'recycle for bolton' slogan across them.",
+      "Three trash cans one for paper, one for glass, and the other for litter stand in a row",
+      "the word Bolton is on the bins outdoors",
+      "Three bins have instructions to recycle for Bolton.",
+      "Two bins have \"Bolton\" printed on their front."
+    ],
+    "ocr_texts": [
+      "Paper",
+      "Litter",
+      "Bolton"
+    ],
+    "prompt": "OCR in reading order: [1] text=\"Paper\", position=top-left, confidence=high; [2] text=\"Litter\", position=top-right, confidence=high; [3] text=\"Bolton\", position=center, confidence=high. Caption:",
+    "baseline_caption": "there are three bins that have been placed on the sidewalk",
+    "final_caption": "three blue boxes with the word bolon on them",
+    "baseline_metrics": {
+      "BLEU-1": 0.4545454545041323,
+      "BLEU-2": 0.3015113445489831,
+      "BLEU-3": 2.1616643906091397e-06,
+      "BLEU-4": 5.9609942726317346e-09,
+      "ROUGE-L": 0.32504440497335696,
+      "CIDEr": 0.5250064546951313,
+      "METEOR": 0.30789825970548856
+    },
+    "final_metrics": {
+      "BLEU-1": 0.5555555554938273,
+      "BLEU-2": 0.26352313831625473,
+      "BLEU-3": 2.148719982044067e-06,
+      "BLEU-4": 6.376715692927575e-09,
+      "ROUGE-L": 0.35672514619883033,
+      "CIDEr": 0.06321413821072941,
+      "METEOR": 0.1851851851851852
+    },
+    "baseline_CHAIR": {
+      "generated_objects": [
+        "bin",
+        "sidewalk"
+      ],
+      "reference_objects": [
+        "bin",
+        "bolton",
+        "can",
+        "glass",
+        "instruction",
+        "outdoors",
+        "paper",
+        "recycle",
+        "recycles",
+        "row",
+        "slogan",
+        "stand",
+        "trash"
+      ],
+      "hallucinated_objects": [
+        "sidewalk"
+      ],
+      "CHAIRi": 0.5,
+      "CHAIRs": 1
+    },
+    "final_CHAIR": {
+      "generated_objects": [
+        "box",
+        "bolon"
+      ],
+      "reference_objects": [
+        "bin",
+        "bolton",
+        "can",
+        "glass",
+        "instruction",
+        "outdoors",
+        "paper",
+        "recycle",
+        "recycles",
+        "row",
+        "slogan",
+        "stand",
+        "trash"
+      ],
+      "hallucinated_objects": [
+        "box",
+        "bolon"
+      ],
+      "CHAIRi": 1.0,
+      "CHAIRs": 1
+    }
+  },
+  {
+    "image_id": "0d751daf458c742e",
+    "image_name": "0d751daf458c742e.jpg",
+    "delta_CIDEr": -0.2880616060938318,
+    "baseline_CIDEr": 0.293441788930741,
+    "final_CIDEr": 0.0053801828369092475,
+    "final_CHAIRi": 1.0,
+    "final_CHAIRs": 1,
+    "ocr_copy_ratio": 0.3333333333333333,
+    "error_labels": "E6_possible_ocr_noise;E9_object_hallucination",
+    "references": [
+      "A misture of the front and backs of one cent coins featuring the likes of Lincoln and the Whitehouse.",
+      "fronts and backs of several pennies from 2005 and 2010",
+      "Many coins that all say One Cent on them.",
+      "A coin on the top row of several coins is marked with the year 2005.",
+      "A collection of pennies from 2005 to 2010 and in silver color."
+    ],
+    "ocr_texts": [
+      "ONE",
+      "LIBERTY",
+      "STA"
+    ],
+    "prompt": "OCR in reading order: [1] text=\"ONE\", position=top-left, confidence=high; [2] text=\"LIBERTY\", position=top-center, confidence=high; [3] text=\"STA\", position=center, confidence=high. Caption:",
+    "baseline_caption": "this is a close up of a bunch of silver coins",
+    "final_caption": "a close up of a quarter with the word liberty on it",
+    "baseline_metrics": {
+      "BLEU-1": 0.5454545454049587,
+      "BLEU-2": 7.3854894580549865e-09,
+      "BLEU-3": 1.823218358459349e-11,
+      "BLEU-4": 9.329460218001107e-13,
+      "ROUGE-L": 0.28672150411280845,
+      "CIDEr": 0.293441788930741,
+      "METEOR": 0.12903225806451613
+    },
+    "final_metrics": {
+      "BLEU-1": 0.4166666665972223,
+      "BLEU-2": 0.19462473600720623,
+      "BLEU-3": 1.5588297691369603e-06,
+      "BLEU-4": 4.529376169980083e-09,
+      "ROUGE-L": 0.29047619047619044,
+      "CIDEr": 0.0053801828369092475,
+      "METEOR": 0.23846153846153847
+    },
+    "baseline_CHAIR": {
+      "generated_objects": [
+        "bunch",
+        "silver",
+        "coin"
+      ],
+      "reference_objects": [
+        "back",
+        "cent",
+        "coin",
+        "collection",
+        "color",
+        "like",
+        "lincoln",
+        "misture",
+        "penny",
+        "row",
+        "silver",
+        "whitehouse",
+        "year"
+      ],
+      "hallucinated_objects": [
+        "bunch"
+      ],
+      "CHAIRi": 0.3333333333333333,
+      "CHAIRs": 1
+    },
+    "final_CHAIR": {
+      "generated_objects": [
+        "quarter",
+        "liberty"
+      ],
+      "reference_objects": [
+        "back",
+        "cent",
+        "coin",
+        "collection",
+        "color",
+        "like",
+        "lincoln",
+        "misture",
+        "penny",
+        "row",
+        "silver",
+        "whitehouse",
+        "year"
+      ],
+      "hallucinated_objects": [
+        "quarter",
+        "liberty"
+      ],
+      "CHAIRi": 1.0,
+      "CHAIRs": 1
+    }
+  },
+  {
+    "image_id": "135fb97b6e8984b6",
+    "image_name": "135fb97b6e8984b6.jpg",
+    "delta_CIDEr": 0.11481235596345785,
+    "baseline_CIDEr": 0.3646589863744386,
+    "final_CIDEr": 0.47947134233789646,
+    "final_CHAIRi": 1.0,
+    "final_CHAIRs": 1,
+    "ocr_copy_ratio": 0.0,
+    "error_labels": "E6_possible_ocr_noise;E7_blip_ignored_ocr;E9_object_hallucination",
+    "references": [
+      "Screen that say the percentage is at 72.7%.",
+      "Black ticker showing the numbers 1987 on it.",
+      "A digital display shows various numbers including 72.7%.",
+      "A digital screen shows a reading of 72.7 percent.",
+      "A digital display shows the numbers  72.7%, 3.4 and 1987."
+    ],
+    "ocr_texts": [
+      "FM",
+      "Kcal"
+    ],
+    "prompt": "OCR in reading order: [1] text=\"FM\", position=top-left, confidence=medium; [2] text=\"Kcal\", position=bottom-right, confidence=high. Caption:",
+    "baseline_caption": "there is a digital clock on the back of a bathroom scale",
+    "final_caption": "a digital clock shows the time of 3 004 on it",
+    "baseline_metrics": {
+      "BLEU-1": 0.5833333332847223,
+      "BLEU-2": 0.23028309321585674,
+      "BLEU-3": 1.7438456254661345e-06,
+      "BLEU-4": 4.926862020644611e-09,
+      "ROUGE-L": 0.2932692307692307,
+      "CIDEr": 0.3646589863744386,
+      "METEOR": 0.309436274509804
+    },
+    "final_metrics": {
+      "BLEU-1": 0.5454545454049587,
+      "BLEU-2": 0.3302891295063807,
+      "BLEU-3": 2.2971111883777093e-06,
+      "BLEU-4": 6.238986071451458e-09,
+      "ROUGE-L": 0.4073455759599332,
+      "CIDEr": 0.47947134233789646,
+      "METEOR": 0.40760869565217384
+    },
+    "baseline_CHAIR": {
+      "generated_objects": [
+        "clock",
+        "back",
+        "bathroom",
+        "scale"
+      ],
+      "reference_objects": [
+        "display",
+        "percent",
+        "percentage",
+        "reading",
+        "screen",
+        "ticker"
+      ],
+      "hallucinated_objects": [
+        "clock",
+        "back",
+        "bathroom",
+        "scale"
+      ],
+      "CHAIRi": 1.0,
+      "CHAIRs": 1
+    },
+    "final_CHAIR": {
+      "generated_objects": [
+        "clock",
+        "time"
+      ],
+      "reference_objects": [
+        "display",
+        "percent",
+        "percentage",
+        "reading",
+        "screen",
+        "ticker"
+      ],
+      "hallucinated_objects": [
+        "clock",
+        "time"
+      ],
+      "CHAIRi": 1.0,
+      "CHAIRs": 1
+    }
+  },
+  {
+    "image_id": "1c41f90b6ec6d4b3",
+    "image_name": "1c41f90b6ec6d4b3.jpg",
+    "delta_CIDEr": -0.015440075143874576,
+    "baseline_CIDEr": 0.09578822633055861,
+    "final_CIDEr": 0.08034815118668404,
+    "final_CHAIRi": 1.0,
+    "final_CHAIRs": 1,
+    "ocr_copy_ratio": 0.0,
+    "error_labels": "E6_possible_ocr_noise;E7_blip_ignored_ocr;E9_object_hallucination",
+    "references": [
+      "A keriug is sitting beside the stove and the refigerator under neath the microwave.",
+      "the number 1081 is at the top of a kitchen appliance",
+      "Photographs and signs decorate the wall including one numbered 1081",
+      "Two shots of two different kitchen areas, one is tidy and has nothing on the wall the other has lots of pictures including a big one saying 1081.",
+      "K cups with chai latte in them are hanging from a wall."
+    ],
+    "ocr_texts": [
+      "Angies lis",
+      "Genera",
+      "shopHighStreet.cor"
+    ],
+    "prompt": "OCR in reading order: [1] text=\"Angies lis\", position=top-center, confidence=high; [2] text=\"Genera\", position=top-center, confidence=high; [3] text=\"shopHighStreet.cor\", position=center, confidence=high. Caption:",
+    "baseline_caption": "there are two pictures of a coffee maker on the kitchen counter",
+    "final_caption": "two pictures of a coffee maker with a blue light on the top of it",
+    "baseline_metrics": {
+      "BLEU-1": 0.6666666665555557,
+      "BLEU-2": 0.3481553118520511,
+      "BLEU-3": 2.2971111882075526e-06,
+      "BLEU-4": 6.057952802530838e-09,
+      "ROUGE-L": 0.2946859903381642,
+      "CIDEr": 0.09578822633055861,
+      "METEOR": 0.28434684684684686
+    },
+    "final_metrics": {
+      "BLEU-1": 0.5999999999600001,
+      "BLEU-2": 0.4140393355768242,
+      "BLEU-3": 0.23625442483753367,
+      "BLEU-4": 3.237722712904149e-05,
+      "ROUGE-L": 0.2946859903381642,
+      "CIDEr": 0.08034815118668404,
+      "METEOR": 0.3289473684210526
+    },
+    "baseline_CHAIR": {
+      "generated_objects": [
+        "coffee",
+        "maker",
+        "kitchen",
+        "counter"
+      ],
+      "reference_objects": [
+        "appliance",
+        "area",
+        "chai",
+        "cup",
+        "k",
+        "keriug",
+        "kitchen",
+        "latte",
+        "microwave",
+        "nothing",
+        "photograph",
+        "refigerator",
+        "shot",
+        "sign",
+        "stove",
+        "tidy",
+        "wall"
+      ],
+      "hallucinated_objects": [
+        "coffee",
+        "maker",
+        "counter"
+      ],
+      "CHAIRi": 0.75,
+      "CHAIRs": 1
+    },
+    "final_CHAIR": {
+      "generated_objects": [
+        "coffee",
+        "maker",
+        "light"
+      ],
+      "reference_objects": [
+        "appliance",
+        "area",
+        "chai",
+        "cup",
+        "k",
+        "keriug",
+        "kitchen",
+        "latte",
+        "microwave",
+        "nothing",
+        "photograph",
+        "refigerator",
+        "shot",
+        "sign",
+        "stove",
+        "tidy",
+        "wall"
+      ],
+      "hallucinated_objects": [
+        "coffee",
+        "maker",
+        "light"
+      ],
+      "CHAIRi": 1.0,
+      "CHAIRs": 1
+    }
+  },
+  {
+    "image_id": "2ca5a3c2f2b6526d",
+    "image_name": "2ca5a3c2f2b6526d.jpg",
+    "delta_CIDEr": 0.011194191018676464,
+    "baseline_CIDEr": 0.005736631792626916,
+    "final_CIDEr": 0.01693082281130338,
+    "final_CHAIRi": 1.0,
+    "final_CHAIRs": 1,
+    "ocr_copy_ratio": 0.0,
+    "error_labels": "E6_possible_ocr_noise;E7_blip_ignored_ocr;E9_object_hallucination",
+    "references": [
+      "A postmarked letter displays the date of 3-10-70.",
+      "Outside of international air mail envelope marked with Asian Productivity Year 1970.",
+      "An envelope with Asian Productivity year written on it.",
+      "the front of a letter sent from saigon on the 10th of march, 1970",
+      "An envelope with red and white trim that has a postmark from Saigon."
+    ],
+    "ocr_texts": [
+      "NAM NANG-SUAT A-CHAU 1970",
+      "ASIAN PRODUCTIVITY YEAR 1970",
+      "HIRST DAY COVER"
+    ],
+    "prompt": "OCR in reading order: [1] text=\"NAM NANG-SUAT A-CHAU 1970\", position=top-left, confidence=high; [2] text=\"ASIAN PRODUCTIVITY YEAR 1970\", position=top-left, confidence=high; [3] text=\"HIRST DAY COVER\", position=bottom-left, confidence=high. Caption:",
+    "baseline_caption": "there is a postcard with a picture of a man on a bicycle",
+    "final_caption": "an orange and white postcard with a stamp that says namg suat suat suat on it",
+    "baseline_metrics": {
+      "BLEU-1": 0.3076923076449706,
+      "BLEU-2": 0.16012815377993891,
+      "BLEU-3": 1.3259105794675108e-06,
+      "BLEU-4": 3.907380248808901e-09,
+      "ROUGE-L": 0.2417437252311757,
+      "CIDEr": 0.005736631792626916,
+      "METEOR": 0.10638297872340426
+    },
+    "final_metrics": {
+      "BLEU-1": 0.4374999999726563,
+      "BLEU-2": 0.1707825127549637,
+      "BLEU-3": 1.2771823872371912e-06,
+      "BLEU-4": 3.5579828676919253e-09,
+      "ROUGE-L": 0.2932692307692307,
+      "CIDEr": 0.01693082281130338,
+      "METEOR": 0.30027386541471046
+    },
+    "baseline_CHAIR": {
+      "generated_objects": [
+        "postcard",
+        "adult",
+        "bicycle"
+      ],
+      "reference_objects": [
+        "air",
+        "date",
+        "envelope",
+        "letter",
+        "mail",
+        "march",
+        "postmark",
+        "productivity",
+        "saigon",
+        "sent",
+        "trim",
+        "year"
+      ],
+      "hallucinated_objects": [
+        "postcard",
+        "adult",
+        "bicycle"
+      ],
+      "CHAIRi": 1.0,
+      "CHAIRs": 1
+    },
+    "final_CHAIR": {
+      "generated_objects": [
+        "orange",
+        "postcard",
+        "stamp",
+        "suat",
+        "suat",
+        "suat"
+      ],
+      "reference_objects": [
+        "air",
+        "date",
+        "envelope",
+        "letter",
+        "mail",
+        "march",
+        "postmark",
+        "productivity",
+        "saigon",
+        "sent",
+        "trim",
+        "year"
+      ],
+      "hallucinated_objects": [
+        "orange",
+        "postcard",
+        "stamp",
+        "suat",
+        "suat",
+        "suat"
+      ],
+      "CHAIRi": 1.0,
+      "CHAIRs": 1
+    }
+  },
+  {
+    "image_id": "305937198eba13f0",
+    "image_name": "305937198eba13f0.jpg",
+    "delta_CIDEr": -0.17961616524739302,
+    "baseline_CIDEr": 0.18004467331845309,
+    "final_CIDEr": 0.0004285080710600823,
+    "final_CHAIRi": 1.0,
+    "final_CHAIRs": 1,
+    "ocr_copy_ratio": 0.0,
+    "error_labels": "E6_possible_ocr_noise;E7_blip_ignored_ocr;E9_object_hallucination",
+    "references": [
+      "A man in white holding a globe that says Zed.",
+      "Wall that has a screen and the word ZED on it.",
+      "A convention billboard that is titled Zed above red carpet",
+      "the name zed that is on the wall",
+      "a poster at a conference has the letters ZED on a ball held by a smiling person"
+    ],
+    "ocr_texts": [
+      "CROEDISIEL",
+      "ZED"
+    ],
+    "prompt": "OCR in reading order: [1] text=\"CROEDISIEL\", position=top-center, confidence=medium; [2] text=\"ZED\", position=top-left, confidence=high. Caption:",
+    "baseline_caption": "there is a large display of pictures on the wall of a building",
+    "final_caption": "a display with the number 35 on it",
+    "baseline_metrics": {
+      "BLEU-1": 0.46153846150295863,
+      "BLEU-2": 0.2773500980903911,
+      "BLEU-3": 0.19122939636501624,
+      "BLEU-4": 2.891784932978699e-05,
+      "ROUGE-L": 0.39804241435562804,
+      "CIDEr": 0.18004467331845309,
+      "METEOR": 0.4411764705882353
+    },
+    "final_metrics": {
+      "BLEU-1": 0.3749999999062502,
+      "BLEU-2": 7.319250545218839e-09,
+      "BLEU-3": 2.0745663328558084e-11,
+      "BLEU-4": 1.1559871144628244e-12,
+      "ROUGE-L": 0.3070469798657718,
+      "CIDEr": 0.0004285080710600823,
+      "METEOR": 0.2720905172413793
+    },
+    "baseline_CHAIR": {
+      "generated_objects": [
+        "display",
+        "wall",
+        "building"
+      ],
+      "reference_objects": [
+        "adult",
+        "ball",
+        "billboard",
+        "carpet",
+        "conference",
+        "convention",
+        "globe",
+        "letter",
+        "name",
+        "poster",
+        "screen",
+        "wall"
+      ],
+      "hallucinated_objects": [
+        "display",
+        "building"
+      ],
+      "CHAIRi": 0.6666666666666666,
+      "CHAIRs": 1
+    },
+    "final_CHAIR": {
+      "generated_objects": [
+        "display"
+      ],
+      "reference_objects": [
+        "adult",
+        "ball",
+        "billboard",
+        "carpet",
+        "conference",
+        "convention",
+        "globe",
+        "letter",
+        "name",
+        "poster",
+        "screen",
+        "wall"
+      ],
+      "hallucinated_objects": [
+        "display"
+      ],
+      "CHAIRi": 1.0,
+      "CHAIRs": 1
+    }
+  },
+  {
+    "image_id": "44582b003b93be6a",
+    "image_name": "44582b003b93be6a.jpg",
+    "delta_CIDEr": -0.07620223226515065,
+    "baseline_CIDEr": 0.11102311616097313,
+    "final_CIDEr": 0.03482088389582248,
+    "final_CHAIRi": 1.0,
+    "final_CHAIRs": 1,
+    "ocr_copy_ratio": 0.0,
+    "error_labels": "E6_possible_ocr_noise;E7_blip_ignored_ocr;E9_object_hallucination",
+    "references": [
+      "Paper about 2008 huskie cheerleading tryouts for athletics",
+      "Paper showing the huskie cheerleading tryouts on Sunday",
+      "An advertisement for cheer leading tryouts for the Huskie Cheerleader squad.",
+      "An advertisement for cheerleader tryouts for the University of Saskatchewan.",
+      "A 2008 tryouts flyer for Huskie Cheerleading team."
+    ],
+    "ocr_texts": [
+      "Are you athletic?",
+      "yourself?",
+      "3-5pm"
+    ],
+    "prompt": "OCR in reading order: [1] text=\"Are you athletic?\", position=top-right, confidence=high; [2] text=\"yourself?\", position=top-right, confidence=high; [3] text=\"3-5pm\", position=middle-right, confidence=high. Caption:",
+    "baseline_caption": "there is a poster with a picture of a cheer team on it",
+    "final_caption": "a poster for huske cheerleadering is on a blue background",
+    "baseline_metrics": {
+      "BLEU-1": 0.30769230766863914,
+      "BLEU-2": 5.063696835012589e-09,
+      "BLEU-3": 1.325910579569504e-11,
+      "BLEU-4": 6.948413844184121e-13,
+      "ROUGE-L": 0.09951060358890701,
+      "CIDEr": 0.11102311616097313,
+      "METEOR": 0.10638297872340426
+    },
+    "final_metrics": {
+      "BLEU-1": 0.29999999994000015,
+      "BLEU-2": 5.773502690709485e-09,
+      "BLEU-3": 1.60914897400152e-11,
+      "BLEU-4": 8.783602617783837e-13,
+      "ROUGE-L": 0.22676579925650556,
+      "CIDEr": 0.03482088389582248,
+      "METEOR": 0.1648351648351648
+    },
+    "baseline_CHAIR": {
+      "generated_objects": [
+        "poster",
+        "cheer",
+        "team"
+      ],
+      "reference_objects": [
+        "advertisement",
+        "athletics",
+        "cheer",
+        "cheerleader",
+        "cheerleading",
+        "flyer",
+        "huskie",
+        "paper",
+        "saskatchewan",
+        "squad",
+        "sunday",
+        "team",
+        "tryout",
+        "university"
+      ],
+      "hallucinated_objects": [
+        "poster"
+      ],
+      "CHAIRi": 0.3333333333333333,
+      "CHAIRs": 1
+    },
+    "final_CHAIR": {
+      "generated_objects": [
+        "poster",
+        "huske",
+        "cheerleadering",
+        "blue"
+      ],
+      "reference_objects": [
+        "advertisement",
+        "athletics",
+        "cheer",
+        "cheerleader",
+        "cheerleading",
+        "flyer",
+        "huskie",
+        "paper",
+        "saskatchewan",
+        "squad",
+        "sunday",
+        "team",
+        "tryout",
+        "university"
+      ],
+      "hallucinated_objects": [
+        "poster",
+        "huske",
+        "cheerleadering",
+        "blue"
+      ],
+      "CHAIRi": 1.0,
+      "CHAIRs": 1
+    }
+  },
+  {
+    "image_id": "65ab37dd3812c200",
+    "image_name": "65ab37dd3812c200.jpg",
+    "delta_CIDEr": -0.3163406578363598,
+    "baseline_CIDEr": 0.31957183730499894,
+    "final_CIDEr": 0.003231179468639149,
+    "final_CHAIRi": 1.0,
+    "final_CHAIRs": 1,
+    "ocr_copy_ratio": 0.0,
+    "error_labels": "E6_possible_ocr_noise;E7_blip_ignored_ocr;E9_object_hallucination",
+    "references": [
+      "The cell phone being charged is displaying a time of 8:52.",
+      "A cell phone laying on a wood table displays a time of 8:52.",
+      "the number 8 is on a phone item",
+      "Screen on a device that says the time is currently 8:52.",
+      "A device that is plugged in to a charger with the time of 8:52."
+    ],
+    "ocr_texts": [
+      "on your bucket list",
+      "Is Portlands",
+      "ChargePoint"
+    ],
+    "prompt": "OCR in reading order: [1] text=\"on your bucket list\", position=top-left, confidence=high; [2] text=\"Is Portlands\", position=top-left, confidence=high; [3] text=\"ChargePoint\", position=top-right, confidence=high. Caption:",
+    "baseline_caption": "there is a cell phone sitting on top of a toilet in a room",
+    "final_caption": "##ion : a tablet with the word portland on it",
+    "baseline_metrics": {
+      "BLEU-1": 0.6428571427653064,
+      "BLEU-2": 0.3144854509707852,
+      "BLEU-3": 0.20199469186850977,
+      "BLEU-4": 2.9420957076689466e-05,
+      "ROUGE-L": 0.4474327628361858,
+      "CIDEr": 0.31957183730499894,
+      "METEOR": 0.40889212827988336
+    },
+    "final_metrics": {
+      "BLEU-1": 0.3619349671419969,
+      "BLEU-2": 0.19075647683675923,
+      "BLEU-3": 1.6025553929818358e-06,
+      "BLEU-4": 4.802616575495893e-09,
+      "ROUGE-L": 0.2683284457478006,
+      "CIDEr": 0.003231179468639149,
+      "METEOR": 0.17857142857142858
+    },
+    "baseline_CHAIR": {
+      "generated_objects": [
+        "cell",
+        "cellphone",
+        "toilet",
+        "room"
+      ],
+      "reference_objects": [
+        "cell",
+        "cellphone",
+        "charger",
+        "device",
+        "item",
+        "screen",
+        "table",
+        "time",
+        "wood"
+      ],
+      "hallucinated_objects": [
+        "toilet",
+        "room"
+      ],
+      "CHAIRi": 0.5,
+      "CHAIRs": 1
+    },
+    "final_CHAIR": {
+      "generated_objects": [
+        "ion",
+        "tablet",
+        "portland"
+      ],
+      "reference_objects": [
+        "cell",
+        "cellphone",
+        "charger",
+        "device",
+        "item",
+        "screen",
+        "table",
+        "time",
+        "wood"
+      ],
+      "hallucinated_objects": [
+        "ion",
+        "tablet",
+        "portland"
+      ],
+      "CHAIRi": 1.0,
+      "CHAIRs": 1
+    }
+  },
+  {
+    "image_id": "7751d3a7ced10598",
+    "image_name": "7751d3a7ced10598.jpg",
+    "delta_CIDEr": 0.39811138288232817,
+    "baseline_CIDEr": 0.9637731778359262,
+    "final_CIDEr": 1.3618845607182544,
+    "final_CHAIRi": 1.0,
+    "final_CHAIRs": 1,
+    "ocr_copy_ratio": 1.0,
+    "error_labels": "E6_possible_ocr_noise;E8_over_copy_ocr;E9_object_hallucination",
+    "references": [
+      "A Sharp brand microwave is powered off on a countertop.",
+      "A silver microwave that says Sharp on the front is on a wooden counter.",
+      "Silver and black microwave which says \"SHARP\" on it.",
+      "A microwave which has the word Sharp in the left corner.",
+      "A SHARP brand microwave is on the counter."
+    ],
+    "ocr_texts": [
+      "SHARP Carousel"
+    ],
+    "prompt": "OCR in reading order: [1] text=\"SHARP Carousel\", position=center, confidence=high. Caption:",
+    "baseline_caption": "there is a microwave that is sitting on a table near a window",
+    "final_caption": "a sharp carousel microwave on a table",
+    "baseline_metrics": {
+      "BLEU-1": 0.42736665161532034,
+      "BLEU-2": 0.31453333910813797,
+      "BLEU-3": 2.0269567058839824e-06,
+      "BLEU-4": 5.26964716456695e-09,
+      "ROUGE-L": 0.4834874504623514,
+      "CIDEr": 0.9637731778359262,
+      "METEOR": 0.2881006006006006
+    },
+    "final_metrics": {
+      "BLEU-1": 0.6191984996446447,
+      "BLEU-2": 0.42299310267594614,
+      "BLEU-3": 3.142086712278532e-06,
+      "BLEU-4": 9.054992803586728e-09,
+      "ROUGE-L": 0.5700934579439253,
+      "CIDEr": 1.3618845607182544,
+      "METEOR": 0.4207547169811321
+    },
+    "baseline_CHAIR": {
+      "generated_objects": [
+        "microwave",
+        "table",
+        "window"
+      ],
+      "reference_objects": [
+        "brand",
+        "corner",
+        "counter",
+        "countertop",
+        "left",
+        "microwave",
+        "silver"
+      ],
+      "hallucinated_objects": [
+        "table",
+        "window"
+      ],
+      "CHAIRi": 0.6666666666666666,
+      "CHAIRs": 1
+    },
+    "final_CHAIR": {
+      "generated_objects": [
+        "carousel",
+        "table"
+      ],
+      "reference_objects": [
+        "brand",
+        "corner",
+        "counter",
+        "countertop",
+        "left",
+        "microwave",
+        "silver"
+      ],
+      "hallucinated_objects": [
+        "carousel",
+        "table"
+      ],
+      "CHAIRi": 1.0,
+      "CHAIRs": 1
+    }
+  },
+  {
+    "image_id": "7d1e78b95596a47f",
+    "image_name": "7d1e78b95596a47f.jpg",
+    "delta_CIDEr": -0.20807281849774828,
+    "baseline_CIDEr": 0.2084701991967628,
+    "final_CIDEr": 0.00039738069901451307,
+    "final_CHAIRi": 1.0,
+    "final_CHAIRs": 1,
+    "ocr_copy_ratio": 0.0,
+    "error_labels": "E1_no_selected_ocr;E9_object_hallucination",
+    "references": [
+      "A stand that has one leg pressing a letter above the \"N\" key.",
+      "the letter M that is on a laptop",
+      "A three pronged toy sits atop a keyboard near the N, B, and M keys.",
+      "A bendable black tripod is sitting on a keyboard with one foot right near the N key.",
+      "A shape stands over a keyboard; the letter M is visible."
+    ],
+    "ocr_texts": [],
+    "prompt": "Caption:",
+    "baseline_caption": "there is a laptop computer with a bead on the keyboard",
+    "final_caption": "a macbook computer with the word macbook written on it",
+    "baseline_metrics": {
+      "BLEU-1": 0.7272727271404961,
+      "BLEU-2": 0.2696799449350385,
+      "BLEU-3": 2.006711459311523e-06,
+      "BLEU-4": 5.6375603141449475e-09,
+      "ROUGE-L": 0.370257966616085,
+      "CIDEr": 0.2084701991967628,
+      "METEOR": 0.3012048192771084
+    },
+    "final_metrics": {
+      "BLEU-1": 0.3619349671419969,
+      "BLEU-2": 6.032249452333103e-09,
+      "BLEU-3": 1.6025553929818363e-11,
+      "BLEU-4": 8.540394170515986e-13,
+      "ROUGE-L": 0.2683284457478006,
+      "CIDEr": 0.00039738069901451307,
+      "METEOR": 0.18292682926829268
+    },
+    "baseline_CHAIR": {
+      "generated_objects": [
+        "computer",
+        "bead",
+        "keyboard"
+      ],
+      "reference_objects": [
+        "b",
+        "foot",
+        "key",
+        "keyboard",
+        "laptop",
+        "leg",
+        "letter",
+        "m",
+        "n",
+        "right",
+        "shape",
+        "stand",
+        "toy",
+        "tripod"
+      ],
+      "hallucinated_objects": [
+        "computer",
+        "bead"
+      ],
+      "CHAIRi": 0.6666666666666666,
+      "CHAIRs": 1
+    },
+    "final_CHAIR": {
+      "generated_objects": [
+        "macbook",
+        "computer",
+        "macbook"
+      ],
+      "reference_objects": [
+        "b",
+        "foot",
+        "key",
+        "keyboard",
+        "laptop",
+        "leg",
+        "letter",
+        "m",
+        "n",
+        "right",
+        "shape",
+        "stand",
+        "toy",
+        "tripod"
+      ],
+      "hallucinated_objects": [
+        "macbook",
+        "computer",
+        "macbook"
+      ],
+      "CHAIRi": 1.0,
+      "CHAIRs": 1
+    }
+  }
+]

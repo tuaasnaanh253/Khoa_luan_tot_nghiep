@@ -1,0 +1,23 @@
+{
+  "prompt_variant": "P4_text_spatial_conf",
+  "adapter_dir": "C:\\Image_Captioning\\Data\\week9_prompt_ablation\\full\\P4_text_spatial_conf\\best_adapter",
+  "selection_metric": "CIDEr",
+  "best": {
+    "key": "beam=3|lp=1.2|rp=1.1",
+    "generation_config": {
+      "max_new_tokens": 40,
+      "num_beams": 3,
+      "length_penalty": 1.2,
+      "repetition_penalty": 1.1,
+      "early_stopping": true
+    },
+    "predictions_path": "C:\\Image_Captioning\\Data\\week10_decoding_search\\full\\predictions_beam-3_lp-1.2_rp-1.1.json",
+    "num_images": 2532,
+    "BLEU-1": 0.6447315175097076,
+    "BLEU-2": 0.4613624400846483,
+    "BLEU-3": 0.3231714954967179,
+    "BLEU-4": 0.2239794900616698,
+    "ROUGE-L": 0.4457861909924947,
+    "CIDEr": 0.7772438381689616
+  }
+}

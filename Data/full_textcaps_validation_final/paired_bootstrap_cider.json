@@ -1,0 +1,24 @@
+{
+  "BLIP_OCR_Final_raw_vs_BLIP": {
+    "metric": "CIDEr",
+    "num_images": 3166,
+    "mean_per_image_delta": 0.3751021273340838,
+    "ci95_low": 0.3475109896578438,
+    "ci95_high": 0.40232774623476586,
+    "probability_delta_gt_0": 1.0,
+    "images_improved": 2042,
+    "images_equal": 0,
+    "images_worse": 1124
+  },
+  "BLIP_OCR_Final_system_vs_BLIP": {
+    "metric": "CIDEr",
+    "num_images": 3166,
+    "mean_per_image_delta": 0.3752858437042131,
+    "ci95_low": 0.3476944426001053,
+    "ci95_high": 0.4023921950138906,
+    "probability_delta_gt_0": 1.0,
+    "images_improved": 2042,
+    "images_equal": 3,
+    "images_worse": 1121
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "image_id": "000fd38f35d0ad0c",
+  "image_path": "C:\\Image_Captioning\\Datasets\\TextCaps\\images\\train_images\\000fd38f35d0ad0c.jpg",
+  "important_ocr": [
+    {
+      "text": "DeepQA: Incremental Progress in Precision and Confidence",
+      "confidence": 1.0,
+      "box": [
+        0.1016,
+        0.0717,
+        0.6934,
+        0.1772
+      ]
+    },
+    {
+      "text": "Now Playing in the",
+      "confidence": 1.0,
+      "box": [
+        0.5693,
+        0.1362,
+        0.7354,
+        0.1933
+      ]
+    },
+    {
+      "text": "6/2007-11/2010",
+      "confidence": 1.0,
+      "box": [
+        0.1035,
+        0.1611,
+        0.252,
+        0.2123
+      ]
+    },
+    {
+      "text": "Winners Cloud",
+      "confidence": 1.0,
+      "box": [
+        0.585,
+        0.1742,
+        0.7178,
+        0.2225
+      ]
+    },
+    {
+      "text": "100%",
+      "confidence": 1.0,
+      "box": [
+        0.1104,
+        0.2269,
+        0.1475,
+        0.2606
+      ]
+    }
+  ],
+  "blip_no_ocr_caption": "there is a man standing in front of a projection screen giving a presentation",
+  "reference_captions": [
+    "A chart with a graph and \"Now Playing in the Winners Cloud\" written on it.",
+    "Man giving a presentation in front of a screen that says DeepQA.",
+    "Man giving a speech with a screen that says \"Now playing in the winners cloud\".",
+    "Man giving a presentation in front of a screen that says IBM on top.",
+    "A man stands next to a display with a large graph the shows the trend of Incremental Progress in Precision and Confidence from 6/2007 to 11/2010."
+  ],
+  "figure_path": "C:\\Image_Captioning\\Data\\report_figures\\Hinh_1_1_TextCaps_BLIP_OCR.png"
+}

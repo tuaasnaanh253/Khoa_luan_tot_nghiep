@@ -1,0 +1,16 @@
+{
+  "variant": "P3_text_spatial",
+  "scores": {
+    "num_images": 128,
+    "BLEU-1": 0.6103646833009531,
+    "BLEU-2": 0.4104084942059345,
+    "BLEU-3": 0.27760144813806764,
+    "BLEU-4": 0.18239809702254195,
+    "ROUGE-L": 0.37960619471940016,
+    "CIDEr": 0.5661288624391476
+  },
+  "best_epoch": 1,
+  "best_monitor_cider": 0.5982785452318224,
+  "adapter_dir": "C:\\Image_Captioning\\Data\\week9_prompt_ablation\\smoke\\P3_text_spatial\\best_adapter",
+  "predictions_path": "C:\\Image_Captioning\\Data\\week9_prompt_ablation\\smoke\\P3_text_spatial\\predictions.json"
+}

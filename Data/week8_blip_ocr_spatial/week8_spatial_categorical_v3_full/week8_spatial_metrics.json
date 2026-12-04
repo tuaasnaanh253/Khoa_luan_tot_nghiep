@@ -1,0 +1,62 @@
+{
+  "experiment": "Week 8 - BLIP OCR Spatial Prompt LoRA",
+  "created_at_utc": "2026-10-15T13:15:56.658362+00:00",
+  "run_mode": "week8_spatial_categorical_v3_full",
+  "split": "val_dev",
+  "num_images": 2532,
+  "scores": {
+    "BLIP_no_OCR": {
+      "num_images": 2532,
+      "BLEU-1": 0.593144983288119,
+      "BLEU-2": 0.3965858976649212,
+      "BLEU-3": 0.2619031103928834,
+      "BLEU-4": 0.17017852967014555,
+      "ROUGE-L": 0.3774132278563745,
+      "CIDEr": 0.5179381623481641
+    },
+    "Week8_Spatial_Raw": {
+      "num_images": 2532,
+      "BLEU-1": 0.5986290708812082,
+      "BLEU-2": 0.42325721616662626,
+      "BLEU-3": 0.29356958870421096,
+      "BLEU-4": 0.20074942270047597,
+      "ROUGE-L": 0.4231022613947071,
+      "CIDEr": 0.6693895103260785
+    },
+    "Week8_Spatial_Gated": {
+      "num_images": 2532,
+      "BLEU-1": 0.5990542037053487,
+      "BLEU-2": 0.42345564116745604,
+      "BLEU-3": 0.29367542340490643,
+      "BLEU-4": 0.20079980995247196,
+      "ROUGE-L": 0.4233146337362954,
+      "CIDEr": 0.6696818171575099
+    }
+  },
+  "delta_week8_minus_baseline": {
+    "BLEU-1": 0.0059092204172296325,
+    "BLEU-2": 0.02686974350253485,
+    "BLEU-3": 0.031772313012023046,
+    "BLEU-4": 0.030621280282326413,
+    "ROUGE-L": 0.04590140587992092,
+    "CIDEr": 0.1517436548093457
+  },
+  "best_monitor_cider": 0.7063831099965878,
+  "val_loss_at_best_epoch": 3.3846302508224997,
+  "best_epoch": 4,
+  "prompt_echo_count": 1147,
+  "prompt_echo_rate_percent": 45.300157977883096,
+  "empty_raw_prediction_count": 0,
+  "gated_fallback_count": 3,
+  "gated_fallback_rate_percent": 0.11848341232227488,
+  "box_coverage_audit": 1.0,
+  "flat_box_format": "xyxy",
+  "spatial_prompt_mode": "categorical",
+  "prediction_postprocess": "remove_leading_zero_artifact_then_invalid_caption_gate",
+  "generation_config": {
+    "max_new_tokens": 40,
+    "num_beams": 5,
+    "repetition_penalty": 1.2,
+    "early_stopping": true
+  }
+}

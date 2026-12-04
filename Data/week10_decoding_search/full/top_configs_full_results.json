@@ -1,0 +1,56 @@
+[
+  {
+    "key": "beam=8|lp=1.2|rp=1.2",
+    "generation_config": {
+      "max_new_tokens": 40,
+      "num_beams": 8,
+      "length_penalty": 1.2,
+      "repetition_penalty": 1.2,
+      "early_stopping": true
+    },
+    "predictions_path": "C:\\Image_Captioning\\Data\\week10_decoding_search\\full\\predictions_beam-8_lp-1.2_rp-1.2.json",
+    "num_images": 2532,
+    "BLEU-1": 0.629195751138069,
+    "BLEU-2": 0.44970774836698973,
+    "BLEU-3": 0.31585524971372747,
+    "BLEU-4": 0.21855882145918556,
+    "ROUGE-L": 0.4409759242690925,
+    "CIDEr": 0.7581835262235245
+  },
+  {
+    "key": "beam=3|lp=1.2|rp=1.1",
+    "generation_config": {
+      "max_new_tokens": 40,
+      "num_beams": 3,
+      "length_penalty": 1.2,
+      "repetition_penalty": 1.1,
+      "early_stopping": true
+    },
+    "predictions_path": "C:\\Image_Captioning\\Data\\week10_decoding_search\\full\\predictions_beam-3_lp-1.2_rp-1.1.json",
+    "num_images": 2532,
+    "BLEU-1": 0.6447315175097076,
+    "BLEU-2": 0.4613624400846483,
+    "BLEU-3": 0.3231714954967179,
+    "BLEU-4": 0.2239794900616698,
+    "ROUGE-L": 0.4457861909924947,
+    "CIDEr": 0.7772438381689616
+  },
+  {
+    "key": "beam=8|lp=1.0|rp=1.2",
+    "generation_config": {
+      "max_new_tokens": 40,
+      "num_beams": 8,
+      "length_penalty": 1.0,
+      "repetition_penalty": 1.2,
+      "early_stopping": true
+    },
+    "predictions_path": "C:\\Image_Captioning\\Data\\week10_decoding_search\\full\\predictions_beam-8_lp-1.0_rp-1.2.json",
+    "num_images": 2532,
+    "BLEU-1": 0.6016136859985258,
+    "BLEU-2": 0.4319446099693924,
+    "BLEU-3": 0.30441524180680285,
+    "BLEU-4": 0.2108874945450593,
+    "ROUGE-L": 0.43084131630812733,
+    "CIDEr": 0.712378984361378
+  }
+]

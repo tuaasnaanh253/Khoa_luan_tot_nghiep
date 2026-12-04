@@ -1,0 +1,63 @@
+{
+  "experiment": "hallucination_reranking_v1",
+  "created_at_utc": "2026-10-25T16:19:40.594186+00:00",
+  "stage": "holdout",
+  "max_samples": null,
+  "num_images": 2514,
+  "current": {
+    "config": "current_final",
+    "num_images": 2514,
+    "BLEU-1": 0.6771392485001365,
+    "BLEU-2": 0.4954175931979623,
+    "BLEU-3": 0.35460141366815234,
+    "BLEU-4": 0.25242509603898516,
+    "ROUGE-L": 0.4779261815745259,
+    "CIDEr": 0.9829419691984059,
+    "CHAIRi": 0.3557989049278248,
+    "CHAIRs": 0.7450278440731901,
+    "object_mentions": 10045,
+    "hallucinated_mentions": 3574,
+    "captions_with_hallucination": 1873
+  },
+  "baseline_chair": {
+    "CHAIRi": 0.3418928833455613,
+    "CHAIRs": 0.7255369928400954,
+    "object_mentions": 8178,
+    "hallucinated_mentions": 2796,
+    "captions_with_hallucination": 1824
+  },
+  "all_results": [
+    {
+      "config": "decoder_preserving",
+      "num_images": 2514,
+      "BLEU-1": 0.6977847094022313,
+      "BLEU-2": 0.5132323557806804,
+      "BLEU-3": 0.370490961969755,
+      "BLEU-4": 0.2653618980521932,
+      "ROUGE-L": 0.48583520864258045,
+      "CIDEr": 1.060087947449722,
+      "CHAIRi": 0.3151767151767152,
+      "CHAIRs": 0.6778042959427207,
+      "object_mentions": 9620,
+      "hallucinated_mentions": 3032,
+      "captions_with_hallucination": 1704
+    }
+  ],
+  "eligibility_rule": {
+    "chair_i_strictly_lower": true,
+    "chair_s_strictly_lower": true,
+    "max_cider_drop_raw": 0.02
+  },
+  "best_config": "decoder_preserving",
+  "best_weights": {
+    "decoder": 0.5,
+    "clip": 0.35,
+    "ocr_support": 0.1,
+    "unsupported_number": 0.2,
+    "repetition": 0.05,
+    "excessive_copy": 0.1,
+    "invalid": 1.0
+  },
+  "candidate_is_better": true,
+  "promotion_performed": false
+}

@@ -1,0 +1,46 @@
+{
+  "experiment": "Week 7 V2 - Clean OCR mixed training with LoRA",
+  "created_at_utc": "2026-10-09T18:10:46.180180+00:00",
+  "run_mode": "v2_clean_ocr_full",
+  "split": "val_dev",
+  "num_images": 2532,
+  "scores": {
+    "BLIP_no_OCR": {
+      "num_images": 2532,
+      "BLEU-1": 0.593144983288119,
+      "BLEU-2": 0.3965858976649212,
+      "BLEU-3": 0.2619031103928834,
+      "BLEU-4": 0.17017852967014555,
+      "ROUGE-L": 0.3774132278563745,
+      "CIDEr": 0.5179381623481641
+    },
+    "BLIP_OCR_LoRA_V2": {
+      "num_images": 2532,
+      "BLEU-1": 0.6206147833369329,
+      "BLEU-2": 0.4380236881847685,
+      "BLEU-3": 0.30521163333983475,
+      "BLEU-4": 0.2093827247389727,
+      "ROUGE-L": 0.42427379568900686,
+      "CIDEr": 0.6925926898327469
+    }
+  },
+  "delta_lora_minus_baseline": {
+    "BLEU-1": 0.02746980004881383,
+    "BLEU-2": 0.041437790519847306,
+    "BLEU-3": 0.04330852294695137,
+    "BLEU-4": 0.03920419506882716,
+    "ROUGE-L": 0.04686056783263237,
+    "CIDEr": 0.17465452748458277
+  },
+  "best_monitor_cider": 0.6657336772588727,
+  "val_loss_at_best_epoch": 3.312245236000555,
+  "best_epoch": 3,
+  "prompt_echo_count": 866,
+  "prompt_echo_rate_percent": 34.20221169036335,
+  "generation_config": {
+    "max_new_tokens": 40,
+    "num_beams": 5,
+    "repetition_penalty": 1.2,
+    "early_stopping": true
+  }
+}

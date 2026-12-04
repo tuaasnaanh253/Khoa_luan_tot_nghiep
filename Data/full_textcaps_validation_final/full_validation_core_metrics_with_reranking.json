@@ -1,0 +1,45 @@
+{
+  "metric_implementation": "pycocoevalcap + Stanford PTBTokenizer",
+  "scale": "0-1",
+  "reranked_predictions_path": "C:\\Image_Captioning\\Data\\experiments\\hallucination_reranking_v1\\full\\reranked_predictions.json",
+  "reranking_stage": "full",
+  "reranking_config": "decoder_preserving",
+  "scores": {
+    "BLIP_no_OCR": {
+      "num_images": 3166,
+      "BLEU-1": 0.6110086178573982,
+      "BLEU-2": 0.413786629886069,
+      "BLEU-3": 0.27619647583414486,
+      "BLEU-4": 0.18118227804416498,
+      "ROUGE-L": 0.3931805049036681,
+      "CIDEr": 0.5972793649757061
+    },
+    "BLIP_OCR_Final_raw": {
+      "num_images": 3166,
+      "BLEU-1": 0.67638491286222,
+      "BLEU-2": 0.49502081120386804,
+      "BLEU-3": 0.3535739017570865,
+      "BLEU-4": 0.2505851590061425,
+      "ROUGE-L": 0.4767393324000124,
+      "CIDEr": 0.9723814923097899
+    },
+    "BLIP_OCR_Final_system": {
+      "num_images": 3166,
+      "BLEU-1": 0.6768349373068152,
+      "BLEU-2": 0.49539171000133175,
+      "BLEU-3": 0.3538580829415791,
+      "BLEU-4": 0.25083424639650564,
+      "ROUGE-L": 0.47679577926577793,
+      "CIDEr": 0.9725652086799191
+    },
+    "Grounded_Candidate_Reranking": {
+      "num_images": 3166,
+      "BLEU-1": 0.6956686546042481,
+      "BLEU-2": 0.5109797176379847,
+      "BLEU-3": 0.36878145219195546,
+      "BLEU-4": 0.2641420399334315,
+      "ROUGE-L": 0.48490183450258495,
+      "CIDEr": 1.0498540595385226
+    }
+  }
+}

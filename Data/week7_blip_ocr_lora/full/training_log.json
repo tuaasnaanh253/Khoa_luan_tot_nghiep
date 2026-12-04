@@ -1,0 +1,86 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 3.462888017362632,
+    "val_loss": 3.2207558682720996,
+    "learning_rate": 4.824561403508772e-05,
+    "duration_seconds": 3915.4857115745544
+  },
+  {
+    "epoch": 2,
+    "train_loss": 3.0765852722384004,
+    "val_loss": 3.1065896083299207,
+    "learning_rate": 4.3859649122807014e-05,
+    "duration_seconds": 3268.786950111389
+  },
+  {
+    "epoch": 3,
+    "train_loss": 3.0021833626250767,
+    "val_loss": 3.0648413639968792,
+    "learning_rate": 3.9473684210526316e-05,
+    "duration_seconds": 3292.558481693268
+  },
+  {
+    "epoch": 4,
+    "train_loss": 2.958936071837621,
+    "val_loss": 3.0343723777581544,
+    "learning_rate": 3.508771929824561e-05,
+    "duration_seconds": 3384.9881267547607
+  },
+  {
+    "epoch": 5,
+    "train_loss": 2.930130091764734,
+    "val_loss": 3.0171421460489527,
+    "learning_rate": 3.0701754385964913e-05,
+    "duration_seconds": 3310.5579364299774
+  },
+  {
+    "epoch": 6,
+    "train_loss": 2.920319413585456,
+    "val_loss": 3.00393803039857,
+    "learning_rate": 2.6315789473684212e-05,
+    "duration_seconds": 3251.01984834671
+  },
+  {
+    "epoch": 7,
+    "train_loss": 2.8958654761211218,
+    "val_loss": 2.9954404766196134,
+    "learning_rate": 2.1929824561403507e-05,
+    "duration_seconds": 3268.2331347465515
+  },
+  {
+    "epoch": 8,
+    "train_loss": 2.880691391071882,
+    "val_loss": 2.9852854735902135,
+    "learning_rate": 1.7543859649122806e-05,
+    "duration_seconds": 3238.851727247238
+  },
+  {
+    "epoch": 9,
+    "train_loss": 2.8737939380542707,
+    "val_loss": 2.981038442531845,
+    "learning_rate": 1.3157894736842106e-05,
+    "duration_seconds": 3312.3795680999756
+  },
+  {
+    "epoch": 10,
+    "train_loss": 2.8801000401142143,
+    "val_loss": 2.975774985024526,
+    "learning_rate": 8.771929824561403e-06,
+    "duration_seconds": 3242.23442363739
+  },
+  {
+    "epoch": 11,
+    "train_loss": 2.8742528443485167,
+    "val_loss": 2.973818343774214,
+    "learning_rate": 4.3859649122807014e-06,
+    "duration_seconds": 3242.4451110363007
+  },
+  {
+    "epoch": 12,
+    "train_loss": 2.86924698460549,
+    "val_loss": 2.9720462877509344,
+    "learning_rate": 0.0,
+    "duration_seconds": 3265.1290736198425
+  }
+]

@@ -1,0 +1,461 @@
+{
+  "experiment": "Week 7 same-protocol BLIP baseline",
+  "model_name": "Salesforce/blip-image-captioning-large",
+  "split": "val_dev_smoke",
+  "generation_config": {
+    "max_new_tokens": 40,
+    "num_beams": 5,
+    "repetition_penalty": 1.2,
+    "early_stopping": true
+  },
+  "predictions": {
+    "1c43f6087c64dd3a": {
+      "image_id": "1c43f6087c64dd3a",
+      "image_name": "1c43f6087c64dd3a.jpg",
+      "prediction": "this is an image of the inside of a store with many items",
+      "prompt": null,
+      "ocr_texts": [],
+      "references": [
+        "A sign from the ceiling designates the greeting cards section.",
+        "a party supplies label that is in the store",
+        "A store has an aisle with fans in front it and a sign above that says new at Kmart.",
+        "A blue sign hanging from the ceiling says that something is new in this store.",
+        "the word cards can be seen above the store"
+      ]
+    },
+    "c9ec14611c1b5e46": {
+      "image_id": "c9ec14611c1b5e46",
+      "image_name": "c9ec14611c1b5e46.jpg",
+      "prediction": "several people sitting at a table with microphones in front of them",
+      "prompt": null,
+      "ocr_texts": [],
+      "references": [
+        "People sitting in front of a sign that says Phone is silent.",
+        "Bali Advertiser is one of the media partners of this conference.",
+        "A panel of speakers with a banner behind them featuring sponsors such as Bali Daily, and Mozaic among others.",
+        "people on a panel discussion talk in front of ads for Alila and Mansion",
+        "A sign behind people sitting at a table with microphones says COMMUNITY SPONSOR."
+      ]
+    },
+    "07b6a08b4f48ff23": {
+      "image_id": "07b6a08b4f48ff23",
+      "image_name": "07b6a08b4f48ff23.jpg",
+      "prediction": "there are three iphones sitting next to each other on a desk",
+      "prompt": null,
+      "ocr_texts": [],
+      "references": [
+        "Three Iphones are propped up next to each other and each have the time \"14:44\" at the top of the screens.",
+        "Three phones next to one another with one that says the time is 14:44.",
+        "three different sized white iphones with the middle one having 1 new mail message",
+        "many phones with one that has mail on it",
+        "Three phones side by side with one of the phones showing the time at 14:44."
+      ]
+    },
+    "28c7083ce0f7608f": {
+      "image_id": "28c7083ce0f7608f",
+      "image_name": "28c7083ce0f7608f.jpg",
+      "prediction": "this is an image of a measuring cup and a measuring spoon on a table",
+      "prompt": null,
+      "ocr_texts": [],
+      "references": [
+        "A pitcher with measurements on it sitting on a coffee placemat",
+        "large clear measuring cup with a blue lid on background that mentions coffee and cappuccino and has photos",
+        "Measuring cups on top of a peice of paper that has cappuccino and coffee written on it.",
+        "A paper placemat has the words coffee and cappuccino repeated again and again in different font styles.",
+        "A measuring jug and small container which has TSP written on it."
+      ]
+    },
+    "230a0d1914172390": {
+      "image_id": "230a0d1914172390",
+      "image_name": "230a0d1914172390.jpg",
+      "prediction": "there is a close up of a license plate on a car",
+      "prompt": null,
+      "ocr_texts": [],
+      "references": [
+        "A WASHINGTON STATE LICENCE PLATE NUMBER 7886 REGISTERED 2010",
+        "the word washington that is on a license plate",
+        "A Washington number plate with the name Ted Bundy above it.",
+        "a white washington state licence plate number 7886",
+        "A red Chevy has the license plate 7886 for the state of Washington."
+      ]
+    },
+    "f692dc5bea9a6b33": {
+      "image_id": "f692dc5bea9a6b33",
+      "image_name": "f692dc5bea9a6b33.jpg",
+      "prediction": "this is a picture of a bible sitting on top of a table",
+      "prompt": null,
+      "ocr_texts": [],
+      "references": [
+        "A box containing The Holy Bible's 1611 edition.",
+        "A copy of the 1611 edition of the Bible",
+        "the Holy Bible is on a brown table",
+        "Box for a book that says \"The Holy Bible\" on it.",
+        "The Holy Bible 16th Edition, which is the King James Version laying down on a wooden table."
+      ]
+    },
+    "8f57ce71836fef2d": {
+      "image_id": "8f57ce71836fef2d",
+      "image_name": "8f57ce71836fef2d.jpg",
+      "prediction": "several bottles of alcohol are lined up on a counter top",
+      "prompt": null,
+      "ocr_texts": [],
+      "references": [
+        "Four bottles of alcohol including a bottle of Croft's sherry are lined up on a countertop.",
+        "Four alcohol bottles on a granite bartop, labeled Black Bottle, Croft, Harveys.",
+        "a bottle that has the word croft on it",
+        "Several bottles, one of which has the word Croft on it.",
+        "A row of liquor bottles are on a counter and one of them says Croft."
+      ]
+    },
+    "125ddf42c7cbaa79": {
+      "image_id": "125ddf42c7cbaa79",
+      "image_name": "125ddf42c7cbaa79.jpg",
+      "prediction": "there is a close up of a htc phone on a table",
+      "prompt": null,
+      "ocr_texts": [],
+      "references": [
+        "An HTC brand cell phone laying face down on a wooden table.",
+        "The back of a phone displaying the letters HTC",
+        "A silver phone that says HTC is face down on a wooden table.",
+        "Silver phone that says HTC on the back.",
+        "A grey cell phone facing down that has the name HTC written on it."
+      ]
+    },
+    "015fc2723bbb4488": {
+      "image_id": "015fc2723bbb4488",
+      "image_name": "015fc2723bbb4488.jpg",
+      "prediction": "bottles of pepsi are lined up on a shelf in a store",
+      "prompt": null,
+      "ocr_texts": [],
+      "references": [
+        "Bunch of bottles of pepsi on a rack in a store",
+        "Five different varieties of Pepsi are displayed on a store shelf.",
+        "Pepsi shows several different brands of soda that have no caffeine.",
+        "Soda bottles next to one another with one that says PEPSI.",
+        "A row of bottles on a shelf say diet pepsi and pepsi max."
+      ]
+    },
+    "12b2042218a261bc": {
+      "image_id": "12b2042218a261bc",
+      "image_name": "12b2042218a261bc.jpg",
+      "prediction": "there is a watch that is sitting on top of a book",
+      "prompt": null,
+      "ocr_texts": [],
+      "references": [
+        "Silver and black Rolex watch on top of a book.",
+        "Black and silver watch that has the word ROLEX on the face.",
+        "A silver Rolex watch laying on a watch ad.",
+        "A silver Rolex brand watch with a black face.",
+        "A black and silver watch that says Rolex on the face of it."
+      ]
+    },
+    "2edfe070fbbce327": {
+      "image_id": "2edfe070fbbce327",
+      "image_name": "2edfe070fbbce327.jpg",
+      "prediction": "there is a bottle of beer next to a glass of beer",
+      "prompt": null,
+      "ocr_texts": [],
+      "references": [
+        "Slumbrew bottle with a brown meditating man sitting lotus next to a poured full beer glass.",
+        "Bottle of slumbrew happy sol beer next to a glass full of beer",
+        "A glass full with beer and a beer bottle next to it that says Happy Sol on the bottom.",
+        "A bottle of beer with slumbrew and happy sol on the label and a glass of orange liquid.",
+        "A bottle of Sunbrew Happy Sol next to a full glass."
+      ]
+    },
+    "ad5781b6c1545384": {
+      "image_id": "ad5781b6c1545384",
+      "image_name": "ad5781b6c1545384.jpg",
+      "prediction": "there are two boxers fighting in a boxing ring with each other",
+      "prompt": null,
+      "ocr_texts": [],
+      "references": [
+        "Two men are boxing and one guy has blue shorts from TWINS SPECIAL brand.",
+        "Two men are boxing and one man's shorts read \"TWINS.\"",
+        "Two boxers in the heat of battle, one of whom is wearing TWINS Special shorts.",
+        "a man wearing Twins shorts in a boxing game",
+        "A boxer is wearing shorts that say Twins on the waistband."
+      ]
+    },
+    "87b83cbdade3ab4d": {
+      "image_id": "87b83cbdade3ab4d",
+      "image_name": "87b83cbdade3ab4d.jpg",
+      "prediction": "there is a black and white photo of a baseball player throwing a ball",
+      "prompt": null,
+      "ocr_texts": [],
+      "references": [
+        "a baseball player in a 10 jersey taken by Michel Dangmann 2015",
+        "A photo by Michael Dangmann shows two people playing sports.",
+        "Baseball player wearing number 10 on her jersey throwing a ball.",
+        "The player that is pitching here is wearing number 10",
+        "A woman in a number 10 baseball jersey gets ready to throw a ball."
+      ]
+    },
+    "88862c0e1ee73585": {
+      "image_id": "88862c0e1ee73585",
+      "image_name": "88862c0e1ee73585.jpg",
+      "prediction": "there is a bottle of wine sitting on a table with a plaid tablecloth",
+      "prompt": null,
+      "ocr_texts": [],
+      "references": [
+        "A bottle of \"Deep Purple\" wine is on a red tablecloth.",
+        "A dark glass bottle of Deep Purple wine",
+        "A bottle of Deep Purple wine from the Tongue River Winery.",
+        "a bottle of deep purple red wine on a red and black flannel blanket",
+        "A bottle of Deep Purple wine sits on a red plaid cloth."
+      ]
+    },
+    "f77ae0bc1eb9aaba": {
+      "image_id": "f77ae0bc1eb9aaba",
+      "image_name": "f77ae0bc1eb9aaba.jpg",
+      "prediction": "there are two books that are on display in a room",
+      "prompt": null,
+      "ocr_texts": [],
+      "references": [
+        "A real life and virtual edition of Play Money",
+        "Box which says Play Money and says virtual Edition.",
+        "a play money book that is among other ones",
+        "The book Play Money is being offered in just the virtual addition or the real and virtual edition for two different prices.",
+        "A display that is showing both the RL edition and virtual edition of the book Play Money."
+      ]
+    },
+    "c2324e4b92563f9a": {
+      "image_id": "c2324e4b92563f9a",
+      "image_name": "c2324e4b92563f9a.jpg",
+      "prediction": "there is a close up of an open book on a table",
+      "prompt": null,
+      "ocr_texts": [],
+      "references": [
+        "A magazine is open to a clip entitled \"Stupid email of the week\".",
+        "a open book with topics including How Privacy Works, Stupid Email of the Week, and National Treasures.",
+        "a paper with National Treasures written in it",
+        "A printed newspaper contains many short stories, including \"stupid email of the week\"",
+        "the word IT that is on a white page"
+      ]
+    },
+    "a4dfd4dbffa11503": {
+      "image_id": "a4dfd4dbffa11503",
+      "image_name": "a4dfd4dbffa11503.jpg",
+      "prediction": "there are two baseball players that are playing a game of baseball",
+      "prompt": null,
+      "ocr_texts": [],
+      "references": [
+        "Baseball player wearing number 14 standing on the base.",
+        "Two baseball players take part in the game in front of the DOdgers dug out which is sponsored by New Era as a large crowd looks on.",
+        "A sports game and a man in a number 14 shirt.",
+        "Two baseball players dressed in white uniforms with number 14 on one of the players shirt.",
+        "two dodgers baseball players playing on the field"
+      ]
+    },
+    "0396372a872294c2": {
+      "image_id": "0396372a872294c2",
+      "image_name": "0396372a872294c2.jpg",
+      "prediction": "there is a red and white bus that is driving down the street",
+      "prompt": null,
+      "ocr_texts": [],
+      "references": [
+        "red city bus driving on the streets of a city",
+        "A red and white Citybus number 35 going to Mutley Peverell",
+        "A red and white Citybus that is currently on Route 35 towards Mutley Peverell.",
+        "the name on a bus that says citybus",
+        "Red and white bus that says \"Citybus\" on the road."
+      ]
+    },
+    "ea36655fdf84f6e6": {
+      "image_id": "ea36655fdf84f6e6",
+      "image_name": "ea36655fdf84f6e6.jpg",
+      "prediction": "there is a comic book page with a picture of a man and a woman",
+      "prompt": null,
+      "ocr_texts": [],
+      "references": [
+        "A close up view of a comic strip page with the caption \"In the fleeting few days since out lives became inter-twined.\"",
+        "Two superheroes whose lives have been intertwined only for a few days, are kissing.",
+        "Comic book showing two people kissing and says the word \"Intertwined\".",
+        "A comic book page has text about fleeting days.",
+        "the word fleeting that is on a comic"
+      ]
+    },
+    "1e829ff28332f23c": {
+      "image_id": "1e829ff28332f23c",
+      "image_name": "1e829ff28332f23c.jpg",
+      "prediction": "there is a road sign that says pedestrians crossing on the side of the road",
+      "prompt": null,
+      "ocr_texts": [],
+      "references": [
+        "A yellow sign warms of possible Pedestrian crossings.",
+        "A yellow sign says Pedestrians crossing and a forest is behind it.",
+        "a pedestrians crossing sign that is outside in day",
+        "a pedestrians crossing sign that is outside in daytime",
+        "Sign with an exclamation mark and says Pedestrians crossing."
+      ]
+    },
+    "c30804d873987754": {
+      "image_id": "c30804d873987754",
+      "image_name": "c30804d873987754.jpg",
+      "prediction": "there is a laptop computer that is open on a white surface",
+      "prompt": null,
+      "ocr_texts": [],
+      "references": [
+        "A Toshiba laptop is open and displays a picture of a green island surrounded by sapphire blue waters.",
+        "A toshiba laptop open with scenery of an island on the monitor.",
+        "a toshiba laptop with a home screen of an island",
+        "a Toshiba computer that has the screen on",
+        "The desktop image of a Toshiba laptop features an island and the ocean."
+      ]
+    },
+    "b10370e5b29e423f": {
+      "image_id": "b10370e5b29e423f",
+      "image_name": "b10370e5b29e423f.jpg",
+      "prediction": "there is a man and a woman sitting at a desk with a computer",
+      "prompt": null,
+      "ocr_texts": [],
+      "references": [
+        "Espressigo machine from Indigo with Silicon Graphics logo.",
+        "a person in front of a keyboard with all the letters on it",
+        "People using a computer with a purple desktop that says INDIGO2 on it.",
+        "An Espressigo machine is on a desktop next to a computer.",
+        "An Espressigo machine sits on a desk next to a computer."
+      ]
+    },
+    "26b61c42bfb9d9bc": {
+      "image_id": "26b61c42bfb9d9bc",
+      "image_name": "26b61c42bfb9d9bc.jpg",
+      "prediction": "there is a blue mug that has a design on it",
+      "prompt": null,
+      "ocr_texts": [],
+      "references": [
+        "A blue mug says Daytona Beach, Fla and is on a white background.",
+        "A  souvenir Tiki mug with etchings from Daytona beach FL",
+        "Blue cup that has the word \"Daytona Beach\" on it.",
+        "A ceramic mug that says \"Daytona Beach\" has patterns carved into it.",
+        "A blue ceramic mug has Daytona Beach written in the center."
+      ]
+    },
+    "fbac42c3a2ee2a21": {
+      "image_id": "fbac42c3a2ee2a21",
+      "image_name": "fbac42c3a2ee2a21.jpg",
+      "prediction": "there is a bottle of wine that is sitting on a table",
+      "prompt": null,
+      "ocr_texts": [],
+      "references": [
+        "A bottle of Double Love Trouble wine has cartoon women on it.",
+        "A bottle of Double Love Trouble Wine has a blue cap.",
+        "A bottle of Double Love Trouble wine with two women on the label.",
+        "the words double love are on a bottle",
+        "A bottle of wine called Double Love Trouble."
+      ]
+    },
+    "dbedbdc186534c76": {
+      "image_id": "dbedbdc186534c76",
+      "image_name": "dbedbdc186534c76.jpg",
+      "prediction": "there is a person holding a glass of beer in their hand",
+      "prompt": null,
+      "ocr_texts": [],
+      "references": [
+        "A person is holding a big glass of Ottakringer beer up against a mountain picture.",
+        "the word ottakringer that is on a glass",
+        "beer inside a ottakringer glass held up against the mountain range",
+        "A hand holds up Ottakringer glass of beer on the top of the mountain.",
+        "The glass with the number 1837 written on it."
+      ]
+    },
+    "8a0f072b70206a27": {
+      "image_id": "8a0f072b70206a27",
+      "image_name": "8a0f072b70206a27.jpg",
+      "prediction": "this is a picture of a storefront on a city street",
+      "prompt": null,
+      "ocr_texts": [],
+      "references": [
+        "A storefront of Perez with window decals written in a foreign language.",
+        "An exterior shot of a German shop called Perez.",
+        "the word perez is on the front of a building",
+        "store called perez with a pink advertising something for 50%-70%",
+        "Store front with yellow letters that say PEREZ."
+      ]
+    },
+    "c9271675f8fd3b88": {
+      "image_id": "c9271675f8fd3b88",
+      "image_name": "c9271675f8fd3b88.jpg",
+      "prediction": "there is a book sitting on top of a desk next to a keyboard",
+      "prompt": null,
+      "ocr_texts": [],
+      "references": [
+        "A book titled \"Neither Poverty nor Riches\" sits atop a black computer keyboard with other book and papers scattered about.",
+        "A book called Neither poverty nor riches on top of a keyboard.",
+        "A book titled Neither Poverty nor Riches lies on a keyboard.",
+        "Gray book titled \"Neither poverty nor riches\" by a keyboard.",
+        "Neither Poverty nor Riches book laying on a keyboard."
+      ]
+    },
+    "c6d9a9a9344e104e": {
+      "image_id": "c6d9a9a9344e104e",
+      "image_name": "c6d9a9a9344e104e.jpg",
+      "prediction": "several bottles of wine are lined up on a table",
+      "prompt": null,
+      "ocr_texts": [],
+      "references": [
+        "The bottle of wine next to each other and the middle bottle is called HSV.",
+        "the letters HSV are on a bottle of something",
+        "A bottle of Hawk's Shadow wine called HSV.",
+        "a wine bottle that is labeled 'hawk's shadow hsv 2011 estate'",
+        "A row of wine bottles say Hawk's Shadow HSV 2011 Estate."
+      ]
+    },
+    "5ec0ffdfeccccc28": {
+      "image_id": "5ec0ffdfeccccc28",
+      "image_name": "5ec0ffdfeccccc28.jpg",
+      "prediction": "there is a group of people that are standing on a field",
+      "prompt": null,
+      "ocr_texts": [],
+      "references": [
+        "Player number 9 is walking over to the kids who are on the baseball field.",
+        "The baseball player on the left, his blue short sleeve shirt has the number 9  on back.",
+        "Baseball players and young children stand on the field while a sign in the back ground says, \"since 1950.\"",
+        "A ball player with the number 9 on a blue shirt",
+        "A player in blue has the number 9 on the back of his jersey on the field."
+      ]
+    },
+    "931bb75b8740ae93": {
+      "image_id": "931bb75b8740ae93",
+      "image_name": "931bb75b8740ae93.jpg",
+      "prediction": "there is a box of electronic equipment sitting on a table",
+      "prompt": null,
+      "ocr_texts": [],
+      "references": [
+        "A box for a computer card called the Turbo 46c750.",
+        "the word turbo that is on a blue box",
+        "the word turbo that is on a blue background",
+        "A computer part box says Turbo 16C750 serial card.",
+        "A box for a turbo 16C750 serial card."
+      ]
+    },
+    "16c12e0d27099899": {
+      "image_id": "16c12e0d27099899",
+      "image_name": "16c12e0d27099899.jpg",
+      "prediction": "this is an image of a bottle of milk on a table",
+      "prompt": null,
+      "ocr_texts": [],
+      "references": [
+        "Clear bottle that says \"Ann Arbor, Mich\" in red.",
+        "a glass bottle with orange labeled words that say 'hirth bros dairy ann arbor, mich.'",
+        "a dairy item that has some liquid in it",
+        "A milk bottle displays the name of a dairy in Ann Arbor, Michigan.",
+        "A glass that says Hirth Broes dairy on the side."
+      ]
+    },
+    "a3f1fe4ebd510d4e": {
+      "image_id": "a3f1fe4ebd510d4e",
+      "image_name": "a3f1fe4ebd510d4e.jpg",
+      "prediction": "this is an image of a laptop screen with a message on it",
+      "prompt": null,
+      "ocr_texts": [],
+      "references": [
+        "A MacBook is showing open to a screen that says, 'Canadian English'.",
+        "the word MacBook is on a laptop with the ground under it",
+        "Computer screen that says \"Select\" on it and has a button as well.",
+        "Laptop screen for a Macbook showing a screen that lets you select something.",
+        "A Macbook is open and has a setup page on the screen asking the user to choose a language."
+      ]
+    }
+  }
+}

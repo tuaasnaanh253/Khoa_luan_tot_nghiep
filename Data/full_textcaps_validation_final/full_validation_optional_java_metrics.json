@@ -1,0 +1,18 @@
+{
+  "BLIP_no_OCR": {
+    "METEOR": 0.19535581099236718,
+    "SPICE": 0.15795954265956133
+  },
+  "BLIP_OCR_Final_raw": {
+    "METEOR": 0.23889796030666102,
+    "SPICE": 0.17811796684028194
+  },
+  "BLIP_OCR_Final_system": {
+    "METEOR": 0.2388986925716701,
+    "SPICE": 0.1781586283647868
+  },
+  "Grounded_Candidate_Reranking": {
+    "METEOR": 0.24405129839309025,
+    "SPICE": 0.1841258483828285
+  }
+}

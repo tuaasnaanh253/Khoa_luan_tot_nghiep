@@ -1,0 +1,50 @@
+{
+  "experiment": "Week 6 - BLIP + PaddleOCR zero-shot prompt injection",
+  "created_at_utc": "2026-10-01T13:30:12.748204+00:00",
+  "split": "val_dev",
+  "num_images": 2532,
+  "model_name": "Salesforce/blip-image-captioning-large",
+  "fine_tuned": false,
+  "ocr_config": {
+    "engine": "PaddleOCR cache",
+    "confidence_threshold": 0.45,
+    "max_regions": 10,
+    "prompt_template": "Text visible in the image: {ocr}. Describe the image in one sentence:"
+  },
+  "generation_config": {
+    "max_new_tokens": 40,
+    "num_beams": 5,
+    "repetition_penalty": 1.2,
+    "early_stopping": true
+  },
+  "scores": {
+    "BLIP_no_OCR": {
+      "num_images": 2532,
+      "BLEU-1": 0.593144983288119,
+      "BLEU-2": 0.3965858976649212,
+      "BLEU-3": 0.2619031103928834,
+      "BLEU-4": 0.17017852967014555,
+      "ROUGE-L": 0.3774132278563745,
+      "CIDEr": 0.5179381623481641,
+      "METEOR": null
+    },
+    "BLIP_OCR_ZeroShot": {
+      "num_images": 2532,
+      "BLEU-1": 0.1462694893854399,
+      "BLEU-2": 0.059867687440109514,
+      "BLEU-3": 0.028863350766142177,
+      "BLEU-4": 0.01570224597826302,
+      "ROUGE-L": 0.14365435560461878,
+      "CIDEr": 0.03337107204743299,
+      "METEOR": null
+    }
+  },
+  "delta_ocr_minus_baseline": {
+    "BLEU-1": -0.4468754939026791,
+    "BLEU-2": -0.3367182102248117,
+    "BLEU-3": -0.2330397596267412,
+    "BLEU-4": -0.15447628369188252,
+    "ROUGE-L": -0.2337588722517557,
+    "CIDEr": -0.48456709030073114
+  }
+}

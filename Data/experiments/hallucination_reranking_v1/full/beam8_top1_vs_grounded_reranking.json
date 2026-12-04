@@ -1,0 +1,95 @@
+{
+  "protocol": {
+    "same_image_ids": true,
+    "same_references": true,
+    "evaluator": "pycocoevalcap + Stanford PTBTokenizer",
+    "baseline_generation": {
+      "model": "Salesforce/blip-image-captioning-large",
+      "uses_ocr": false,
+      "num_beams": 3,
+      "num_return_sequences": 1,
+      "length_penalty": 1.2,
+      "repetition_penalty": 1.1,
+      "max_new_tokens": 40,
+      "early_stopping": true
+    },
+    "current_generation": {
+      "num_beams": 3,
+      "num_return_sequences": 1
+    },
+    "candidate_generation": {
+      "num_beams": 8,
+      "num_return_sequences": 5
+    },
+    "top1_rule": "Highest decoder_score among source=multi_beam",
+    "reranking_pool_note": "Pool contains multi-beam candidates and may also contain current_final when it is unique."
+  },
+  "results": {
+    "blip_no_ocr": {
+      "num_images": 3166,
+      "BLEU-1": 0.6110086178573982,
+      "BLEU-2": 0.413786629886069,
+      "BLEU-3": 0.27619647583414486,
+      "BLEU-4": 0.18118227804416498,
+      "ROUGE-L": 0.3931805049036681,
+      "CIDEr": 0.5972793649757061,
+      "CHAIRi": 0.339915925310392,
+      "CHAIRs": 0.7214150347441567,
+      "object_mentions": 10229,
+      "hallucinated_mentions": 3477,
+      "captions_with_hallucination": 2284
+    },
+    "current_3beam": {
+      "num_images": 3166,
+      "BLEU-1": 0.6768349373068152,
+      "BLEU-2": 0.49539171000133175,
+      "BLEU-3": 0.3538580829415791,
+      "BLEU-4": 0.25083424639650564,
+      "ROUGE-L": 0.47679577926577793,
+      "CIDEr": 0.9725652086799191,
+      "CHAIRi": 0.35820185522873227,
+      "CHAIRs": 0.7460518003790272,
+      "object_mentions": 12613,
+      "hallucinated_mentions": 4518,
+      "captions_with_hallucination": 2362
+    },
+    "top1_8beam": {
+      "num_images": 3166,
+      "BLEU-1": 0.6968177632251945,
+      "BLEU-2": 0.5114613875996336,
+      "BLEU-3": 0.3688764905009373,
+      "BLEU-4": 0.2639950183799984,
+      "ROUGE-L": 0.4836410252942813,
+      "CIDEr": 1.0389525715859964,
+      "CHAIRi": 0.31860958033064857,
+      "CHAIRs": 0.6702463676563487,
+      "object_mentions": 11795,
+      "hallucinated_mentions": 3758,
+      "captions_with_hallucination": 2122
+    },
+    "grounded_reranking": {
+      "num_images": 3166,
+      "BLEU-1": 0.6956686546042481,
+      "BLEU-2": 0.5109797176379847,
+      "BLEU-3": 0.36878145219195546,
+      "BLEU-4": 0.2641420399334315,
+      "ROUGE-L": 0.48490183450258495,
+      "CIDEr": 1.0498540595385226,
+      "CHAIRi": 0.3185723727693325,
+      "CHAIRs": 0.6819330385344283,
+      "object_mentions": 12104,
+      "hallucinated_mentions": 3856,
+      "captions_with_hallucination": 2159
+    }
+  },
+  "pool_size_distribution": {
+    "6": 1551,
+    "5": 1602,
+    "4": 10,
+    "3": 3
+  },
+  "winner_source_distribution": {
+    "multi_beam": 3016,
+    "current_final": 150
+  }
+}

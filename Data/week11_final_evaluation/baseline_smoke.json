@@ -1,0 +1,1156 @@
+{
+  "predictions": {
+    "bec0c224a292bacc": {
+      "image_id": "bec0c224a292bacc",
+      "image_name": "bec0c224a292bacc.jpg",
+      "prediction": "there are three men standing in a boxing ring holding up a sign",
+      "raw_prediction": "there are three men standing in a boxing ring holding up a sign",
+      "prediction_before_cleanup": "there are three men standing in a boxing ring holding up a sign",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "",
+      "ocr_texts": [],
+      "references": [
+        "Two boxers participate in a fight at River Rock Casino.",
+        "A sign on the boxing ring says River Rock Casino.",
+        "the words rock casino are on the item behind the people",
+        "Two boxers both have their hands held in the air in front of a sign that says River Rock Casino.",
+        "A referee raises the hands of two boxers at the River Rock Casino."
+      ]
+    },
+    "079e8c6c050b34f6": {
+      "image_id": "079e8c6c050b34f6",
+      "image_name": "079e8c6c050b34f6.jpg",
+      "prediction": "there is a man that is standing next to a trash can",
+      "raw_prediction": "there is a man that is standing next to a trash can",
+      "prediction_before_cleanup": "there is a man that is standing next to a trash can",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "",
+      "ocr_texts": [],
+      "references": [
+        "A man sprays the bricks in front of what is likely house number 25.",
+        "A man wearing camo trousers burns weeds off his drive as he leans against a fence housing rubbish bins including one which says Altpapier.",
+        "the word altpapier that is on a blue bin",
+        "A man wearing military pants is spraying the weeds near the recycling container with label \"altpapier\".",
+        "A man burns weeds from the drive near his bins, one of which says Altpapier."
+      ]
+    },
+    "0250b83132397ad1": {
+      "image_id": "0250b83132397ad1",
+      "image_name": "0250b83132397ad1.jpg",
+      "prediction": "there is a blue sign with japanese writing on it in a building",
+      "raw_prediction": "there is a blue sign with japanese writing on it in a building",
+      "prediction_before_cleanup": "there is a blue sign with japanese writing on it in a building",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "",
+      "ocr_texts": [],
+      "references": [
+        "An Airport in Japan with a large blue sign that says Kumamoto.",
+        "A blue sign at an airport says Kumamoto.",
+        "A sign directs people to Shin-Yatsushiro and Shin-Tamana.",
+        "A Japanese sign shows which direction Shin-Yatsushiro and Shin-Tamana are.",
+        "A blue sign with the word Kumamoto on it"
+      ]
+    },
+    "4979ef8ffddf3f51": {
+      "image_id": "4979ef8ffddf3f51",
+      "image_name": "4979ef8ffddf3f51.jpg",
+      "prediction": "there are many people running in a race on the street",
+      "raw_prediction": "there are many people running in a race on the street",
+      "prediction_before_cleanup": "there are many people running in a race on the street",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "",
+      "ocr_texts": [],
+      "references": [
+        "A boy wearing a Peachtree Road Race shirt bares the number 1509 on his red race bib",
+        "Runners in the Peachtree Road Race sprint down a road.",
+        "racers wearing bibs such as 37752 run along a road",
+        "A kid is running a with a shirt on that has the word peach tree across the front.",
+        "many people are running in a race, and number 1509 has a peachtree shirt"
+      ]
+    },
+    "95ae7cbb6bb7c860": {
+      "image_id": "95ae7cbb6bb7c860",
+      "image_name": "95ae7cbb6bb7c860.jpg",
+      "prediction": "there is a man that is standing on a baseball field",
+      "raw_prediction": "there is a man that is standing on a baseball field",
+      "prediction_before_cleanup": "there is a man that is standing on a baseball field",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "",
+      "ocr_texts": [],
+      "references": [
+        "an ad for supercuts that is on a wall",
+        "the title of supercuts that is on a sign",
+        "the word super cuts that is next to the field",
+        "An Oklahoma baseball player stands in front of a sign for Supercuts.",
+        "the label super cuts is on a wall"
+      ]
+    },
+    "eba183bd81ae10ca": {
+      "image_id": "eba183bd81ae10ca",
+      "image_name": "eba183bd81ae10ca.jpg",
+      "prediction": "there are many cars parked in front of a building on the street",
+      "raw_prediction": "there are many cars parked in front of a building on the street",
+      "prediction_before_cleanup": "there are many cars parked in front of a building on the street",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "",
+      "ocr_texts": [],
+      "references": [
+        "Several cars parked in front of Smoothie Shop that will be opening soon.",
+        "Cars are parked out in front of a shop to be opened soon.",
+        "Cars parked outside a building that says Smoothies on it.",
+        "A smoothies shop that will be opening soon with cars all around it.",
+        "Cars parked outside of a store that sells smoothies"
+      ]
+    },
+    "e422f1049201b0f8": {
+      "image_id": "e422f1049201b0f8",
+      "image_name": "e422f1049201b0f8.jpg",
+      "prediction": "there is a laptop computer sitting on a desk next to a printer",
+      "raw_prediction": "there is a laptop computer sitting on a desk next to a printer",
+      "prediction_before_cleanup": "there is a laptop computer sitting on a desk next to a printer",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "",
+      "ocr_texts": [],
+      "references": [
+        "Lg laptop that is black with intel on the screen showing",
+        "An Intel laptop sits on a desk near a box.",
+        "An LG laptop computer sits on a desk and the screen shows the Intel logo.",
+        "an intel sign that is on a computer",
+        "An intel laptop computer and an LG box beside it."
+      ]
+    },
+    "f4dc687a07426503": {
+      "image_id": "f4dc687a07426503",
+      "image_name": "f4dc687a07426503.jpg",
+      "prediction": "there are many people playing soccer in a stadium with many fans",
+      "raw_prediction": "there are many people playing soccer in a stadium with many fans",
+      "prediction_before_cleanup": "there are many people playing soccer in a stadium with many fans",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "",
+      "ocr_texts": [],
+      "references": [
+        "A soccer match that one of the teams are sponsored by Samsung",
+        "Cuellar, player number 24 holds the soccer ball in a game held in a stadium full of spectators.",
+        "a player that has the number 24 on it",
+        "A player is on the field with the number 24 on the back of his jersey.",
+        "Player number 24, Cuellar, is holding the soccer ball."
+      ]
+    },
+    "e081deec0d8211a0": {
+      "image_id": "e081deec0d8211a0",
+      "image_name": "e081deec0d8211a0.jpg",
+      "prediction": "there is a person holding a book with a picture of a group of people",
+      "raw_prediction": "there is a person holding a book with a picture of a group of people",
+      "prediction_before_cleanup": "there is a person holding a book with a picture of a group of people",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "",
+      "ocr_texts": [],
+      "references": [
+        "A booklet about Young Dubliners is being held up by someone.",
+        "A black and white book is entitled \"Young Dubliners\".",
+        "a booklet with several people playing guitar says it has high quality content",
+        "a booklet if high quality content has guys playing guitars on it",
+        "A person holds a book titled Young Dubliners."
+      ]
+    },
+    "655dcd26ef3108ff": {
+      "image_id": "655dcd26ef3108ff",
+      "image_name": "655dcd26ef3108ff.jpg",
+      "prediction": "there is an open book with a picture of harry potter on it",
+      "raw_prediction": "there is an open book with a picture of harry potter on it",
+      "prediction_before_cleanup": "there is an open book with a picture of harry potter on it",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "",
+      "ocr_texts": [],
+      "references": [
+        "The book \"King's Cross\" is open to a page with three paragraphs.",
+        "A book title King's Cross is open to a page.",
+        "Open book on a page that says \"King's Cross\" on the top",
+        "a page in a harry potter book titled 'king's cross'",
+        "Book open on a page that says King's Cross on top."
+      ]
+    },
+    "9c43d89c212f7455": {
+      "image_id": "9c43d89c212f7455",
+      "image_name": "9c43d89c212f7455.jpg",
+      "prediction": "there is a large clock with roman numerals on the face",
+      "raw_prediction": "there is a large clock with roman numerals on the face",
+      "prediction_before_cleanup": "there is a large clock with roman numerals on the face",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "",
+      "ocr_texts": [],
+      "references": [
+        "The object appears to be a brown and beige clock with the word 'Infinity' written on it.",
+        "The clock reads the time 10:10 with the short hand on the number 10 and the long hand on the number 2 indicating the time.",
+        "an Infinity analog clock set to 10 after 10",
+        "wooden infinity wall clock showing time at 10:10",
+        "an old fashioned clock with Infinity written on the face."
+      ]
+    },
+    "44582b003b93be6a": {
+      "image_id": "44582b003b93be6a",
+      "image_name": "44582b003b93be6a.jpg",
+      "prediction": "there is a poster with a picture of a cheer team on it",
+      "raw_prediction": "there is a poster with a picture of a cheer team on it",
+      "prediction_before_cleanup": "there is a poster with a picture of a cheer team on it",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "",
+      "ocr_texts": [],
+      "references": [
+        "Paper about 2008 huskie cheerleading tryouts for athletics",
+        "Paper showing the huskie cheerleading tryouts on Sunday",
+        "An advertisement for cheer leading tryouts for the Huskie Cheerleader squad.",
+        "An advertisement for cheerleader tryouts for the University of Saskatchewan.",
+        "A 2008 tryouts flyer for Huskie Cheerleading team."
+      ]
+    },
+    "c818f4769a432e6e": {
+      "image_id": "c818f4769a432e6e",
+      "image_name": "c818f4769a432e6e.jpg",
+      "prediction": "there is a man standing next to an airplane in a hangar",
+      "raw_prediction": "there is a man standing next to an airplane in a hangar",
+      "prediction_before_cleanup": "there is a man standing next to an airplane in a hangar",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "",
+      "ocr_texts": [],
+      "references": [
+        "The gray plane has the number 90 on the left side.",
+        "The single engine gray airplane has the number 90 on the side of it.",
+        "The number on the side of the plane is 90",
+        "A man stand by an old propeller plane with the number 90 on it.",
+        "the number 90 is on the plane that is silver"
+      ]
+    },
+    "c8d8ca60388bc975": {
+      "image_id": "c8d8ca60388bc975",
+      "image_name": "c8d8ca60388bc975.jpg",
+      "prediction": "there is a glass bottle with a label on it sitting on a table",
+      "raw_prediction": "there is a glass bottle with a label on it sitting on a table",
+      "prediction_before_cleanup": "there is a glass bottle with a label on it sitting on a table",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "",
+      "ocr_texts": [],
+      "references": [
+        "An empty glass bottle promotes Denmark's Legoland in vivid blue and red.",
+        "A glass bottle advertises Scandinavian Seaways and a cruise to Denmark.",
+        "A bottle contains an advertisement for Denmark's Legoland location.",
+        "A clear bottle featuring red and blue logo that reads: cruise to Denmark's Legoland a miniature world of family fun.",
+        "the word Denmark's is on the clear glass"
+      ]
+    },
+    "653215b5b06a2034": {
+      "image_id": "653215b5b06a2034",
+      "image_name": "653215b5b06a2034.jpg",
+      "prediction": "there are many people waiting to cross the street at the crosswalk",
+      "raw_prediction": "there are many people waiting to cross the street at the crosswalk",
+      "prediction_before_cleanup": "there are many people waiting to cross the street at the crosswalk",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "",
+      "ocr_texts": [],
+      "references": [
+        "Many people stand outside a store, which is displaying banners for 25% off.",
+        "Two white banners advertising 25% off are amongst many yellow banners hanging under a store sign.",
+        "People standing in front of a store sign that says 25% off.",
+        "A corner store has a sign that states some items are 25% off.",
+        "Groups of Japanese people stand at a crosswalk in front of a shop listing a sale for 25% off."
+      ]
+    },
+    "2fda7dceebdfd8f2": {
+      "image_id": "2fda7dceebdfd8f2",
+      "image_name": "2fda7dceebdfd8f2.jpg",
+      "prediction": "there is a flat screen tv sitting on top of a wooden cabinet",
+      "raw_prediction": "there is a flat screen tv sitting on top of a wooden cabinet",
+      "prediction_before_cleanup": "there is a flat screen tv sitting on top of a wooden cabinet",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "",
+      "ocr_texts": [],
+      "references": [
+        "Television screen that says the time is 9:25 AM",
+        "A flat screen TV on a wooden cabinet says Pioneer and shows the Nintendo Wii menu.",
+        "A computer screen shows the day as Wednesday and has several icons on it.",
+        "the time is 9:25 on the television screen",
+        "A tv shows that the day is Wed 3/17."
+      ]
+    },
+    "46093991ce4a09b0": {
+      "image_id": "46093991ce4a09b0",
+      "image_name": "46093991ce4a09b0.jpg",
+      "prediction": "there is a cell phone that is sitting on top of a table",
+      "raw_prediction": "there is a cell phone that is sitting on top of a table",
+      "prediction_before_cleanup": "there is a cell phone that is sitting on top of a table",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "",
+      "ocr_texts": [],
+      "references": [
+        "A cellphone is opened up to show its keyboard with the MENU key at the right of it.",
+        "Old phone with a keypad and a screen that says 11:32.",
+        "Phone with a screen that shows the time at 11:32.",
+        "a black slide opened phone with the menu button on the right hand side",
+        "A device has a menu button on the right side."
+      ]
+    },
+    "3b17d8cd174ce244": {
+      "image_id": "3b17d8cd174ce244",
+      "image_name": "3b17d8cd174ce244.jpg",
+      "prediction": "there is a sign that says customers information at the airport",
+      "raw_prediction": "there is a sign that says customers information at the airport",
+      "prediction_before_cleanup": "there is a sign that says customers information at the airport",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "",
+      "ocr_texts": [],
+      "references": [
+        "A sign is on the door with a funny joke on it about vegetarians.",
+        "A sign gives information on taking bicycles in London's underground railway",
+        "A London underground notice which reads Customer Information.",
+        "A whiteboard has hand writing that says Thought For Today.",
+        "A white board containing Customer Information for Monday July 25th 2011 is next to a London Underground sign about \"Taking your bicycle on the Tube\"."
+      ]
+    },
+    "9a56e4d24d9be240": {
+      "image_id": "9a56e4d24d9be240",
+      "image_name": "9a56e4d24d9be240.jpg",
+      "prediction": "this is a picture of a book on a wooden table",
+      "raw_prediction": "this is a picture of a book on a wooden table",
+      "prediction_before_cleanup": "this is a picture of a book on a wooden table",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "",
+      "ocr_texts": [],
+      "references": [
+        "A compact disc cover of Brahms Klavierkonzert nr. 1",
+        "Album cover with two men on it and the name \"Brahms\" on top.",
+        "Green cover that says \"Claudio Arrau\" in yellow.",
+        "A vinyl record on a wooden table says Brahms Klavierkonzert Nr. 1.",
+        "A vinyl cover by the ban Brahms on a table"
+      ]
+    },
+    "f87135cc1aef6c43": {
+      "image_id": "f87135cc1aef6c43",
+      "image_name": "f87135cc1aef6c43.jpg",
+      "prediction": "there is a close up of a white keyboard with the letters d and f",
+      "raw_prediction": "there is a close up of a white keyboard with the letters d and f",
+      "prediction_before_cleanup": "there is a close up of a white keyboard with the letters d and f",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "",
+      "ocr_texts": [],
+      "references": [
+        "A close up shot of a white keyboard with letter D and F closest in view.",
+        "Part of a keyboard showing W, E, R, and T as the top line of letters.",
+        "A keyboard is shown focused on the D and F keys",
+        "A white keyboard has keys that have letters like E, R and T on them.",
+        "key pads for s,e, r, d and f"
+      ]
+    },
+    "e4a557e886cf77ff": {
+      "image_id": "e4a557e886cf77ff",
+      "image_name": "e4a557e886cf77ff.jpg",
+      "prediction": "several soccer players are standing on the field in front of a crowd",
+      "raw_prediction": "several soccer players are standing on the field in front of a crowd",
+      "prediction_before_cleanup": "several soccer players are standing on the field in front of a crowd",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "",
+      "ocr_texts": [],
+      "references": [
+        "Tecate is the name of the home team on the field.",
+        "Sports people on a field with the numbers 24 and 14 visible",
+        "a player with 14 on his jersey is talking to others",
+        "a player that has the number 14 on their jersey",
+        "Soccer player wearing number 24 in a huddle with others."
+      ]
+    },
+    "06ef84b6db9ca86d": {
+      "image_id": "06ef84b6db9ca86d",
+      "image_name": "06ef84b6db9ca86d.jpg",
+      "prediction": "someone holding a can of beer in their hand on a desk",
+      "raw_prediction": "someone holding a can of beer in their hand on a desk",
+      "prediction_before_cleanup": "someone holding a can of beer in their hand on a desk",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "",
+      "ocr_texts": [],
+      "references": [
+        "A ALUMINUM CAN OF DRY ASAH KARAKUCE BEER",
+        "A Japanese brand of dry beer is held up in a can.",
+        "Person holding a beer from Asahi Breweries in front of a white keyboard.",
+        "A person is holding a silver beer can that says Super Dry.",
+        "A can of Asahi Breweries has Dry in red letters."
+      ]
+    },
+    "46759c073f68adb2": {
+      "image_id": "46759c073f68adb2",
+      "image_name": "46759c073f68adb2.jpg",
+      "prediction": "there is a laptop computer sitting on a table with a keyboard",
+      "raw_prediction": "there is a laptop computer sitting on a table with a keyboard",
+      "prediction_before_cleanup": "there is a laptop computer sitting on a table with a keyboard",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "",
+      "ocr_texts": [],
+      "references": [
+        "A monitor screen with the brand ATS and an American flag beside it.",
+        "Laptop screen that says the number 12 on it.",
+        "A Fujitsu Siemens laptop is opened to its desktop.",
+        "A Fujitsu Siemens laptop is open to its desktop.",
+        "A computer screen says ATS on it along with a small clock icon."
+      ]
+    },
+    "35cc1f087490d60a": {
+      "image_id": "35cc1f087490d60a",
+      "image_name": "35cc1f087490d60a.jpg",
+      "prediction": "there are a lot of beer taps lined up on the bar",
+      "raw_prediction": "there are a lot of beer taps lined up on the bar",
+      "prediction_before_cleanup": "there are a lot of beer taps lined up on the bar",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "",
+      "ocr_texts": [],
+      "references": [
+        "the words smoked goose is on the item",
+        "All of the goose tap labels are black except for Big Buff Ale.",
+        "Six beer taps have goose heads, and one of the beers is called Smoked Goose.",
+        "A bar tap that has geeseheads on it. The taps say Tripel on one of them.",
+        "A set of geeseheaded beer taps, one of them says the flavor is Tripel."
+      ]
+    },
+    "7751d3a7ced10598": {
+      "image_id": "7751d3a7ced10598",
+      "image_name": "7751d3a7ced10598.jpg",
+      "prediction": "there is a microwave that is sitting on a table near a window",
+      "raw_prediction": "there is a microwave that is sitting on a table near a window",
+      "prediction_before_cleanup": "there is a microwave that is sitting on a table near a window",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "",
+      "ocr_texts": [],
+      "references": [
+        "A Sharp brand microwave is powered off on a countertop.",
+        "A silver microwave that says Sharp on the front is on a wooden counter.",
+        "Silver and black microwave which says \"SHARP\" on it.",
+        "A microwave which has the word Sharp in the left corner.",
+        "A SHARP brand microwave is on the counter."
+      ]
+    },
+    "5a8c9df785b74297": {
+      "image_id": "5a8c9df785b74297",
+      "image_name": "5a8c9df785b74297.jpg",
+      "prediction": "there is a man that is standing on a field with a glove",
+      "raw_prediction": "there is a man that is standing on a field with a glove",
+      "prediction_before_cleanup": "there is a man that is standing on a field with a glove",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "",
+      "ocr_texts": [],
+      "references": [
+        "The Columbia baseball team goes through a line giving high fives.",
+        "Man wearing a pair of shorts with a letter H throwing a ball.",
+        "A person plays baseball, in the lower right is the today show logo.",
+        "A man is wearing a pair of Under Armour shorts.",
+        "the word media is on the text under the player"
+      ]
+    },
+    "041026a62ca6eb2e": {
+      "image_id": "041026a62ca6eb2e",
+      "image_name": "041026a62ca6eb2e.jpg",
+      "prediction": "there is a pink bus driving down the street in front of a store",
+      "raw_prediction": "there is a pink bus driving down the street in front of a store",
+      "prediction_before_cleanup": "there is a pink bus driving down the street in front of a store",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "",
+      "ocr_texts": [],
+      "references": [
+        "A pink Target Travel bus drives down the road in front of a Subway.",
+        "A purple colored bus with Target Travel on it, drives down the street.",
+        "A pink bus has Target Travel painted on it in several locations.",
+        "A pink Target Travel bus drives past a Subway.",
+        "Purple bus with a sign that says TARGET TRAVEL."
+      ]
+    },
+    "7a4e8a539464ccfd": {
+      "image_id": "7a4e8a539464ccfd",
+      "image_name": "7a4e8a539464ccfd.jpg",
+      "prediction": "there are two men standing next to each other in a basketball court",
+      "raw_prediction": "there are two men standing next to each other in a basketball court",
+      "prediction_before_cleanup": "there are two men standing next to each other in a basketball court",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "",
+      "ocr_texts": [],
+      "references": [
+        "A group of basketball players wearing red and white jerseys that say 10 and 5.",
+        "the player has the number 5 on their jersey",
+        "the number 5 is on the player in white",
+        "An athlete wears the number 5 in red on his uniform.",
+        "Man wearing a white and red jersey that says the number 5."
+      ]
+    },
+    "951184493cdcc5bb": {
+      "image_id": "951184493cdcc5bb",
+      "image_name": "951184493cdcc5bb.jpg",
+      "prediction": "yellow taxi cabs are parked in a busy city intersection",
+      "raw_prediction": "yellow taxi cabs are parked in a busy city intersection",
+      "prediction_before_cleanup": "yellow taxi cabs are parked in a busy city intersection",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "",
+      "ocr_texts": [],
+      "references": [
+        "The words, \"NYC TAXI,\" are painted on to the side of the yellow taxi.",
+        "the word taxi is on the side of a taxi",
+        "Yellow vehicle parked outdoors that says TAXI on the side.",
+        "A sign advertising The New Yorker Festival is on top of a NYC Taxi.",
+        "Several NYC Taxis sit in traffic on a sunny day."
+      ]
+    },
+    "c3a62d664dd65a7f": {
+      "image_id": "c3a62d664dd65a7f",
+      "image_name": "c3a62d664dd65a7f.jpg",
+      "prediction": "there is a book cover with a picture of an eye and feather",
+      "raw_prediction": "there is a book cover with a picture of an eye and feather",
+      "prediction_before_cleanup": "there is a book cover with a picture of an eye and feather",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "",
+      "ocr_texts": [],
+      "references": [
+        "The cover of a book by the author Carter Dickson",
+        "A book by Carter Dickson has a dark green cover and an eye in the center.",
+        "A green book by Carter Dickson called het Judasoog.",
+        "Book Title by Carter Dickson that says Het Judasoog.",
+        "A novel by Carter Dickson is called het judasoog and has an abstract eye on the cover."
+      ]
+    },
+    "1ef8743670718aa2": {
+      "image_id": "1ef8743670718aa2",
+      "image_name": "1ef8743670718aa2.jpg",
+      "prediction": "there is a book cover with a picture of a woman's face on it",
+      "raw_prediction": "there is a book cover with a picture of a woman's face on it",
+      "prediction_before_cleanup": "there is a book cover with a picture of a woman's face on it",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "",
+      "ocr_texts": [],
+      "references": [
+        "A book titled Komediantka by the author W. St. Reymont.",
+        "A book cover for Komediantka that has a black and white mask on it.",
+        "A book titled Komediantka by W.St.Reymont with abstract art on the cover.",
+        "Cover of a book that shows art and the name Komediantka on it.",
+        "the name Reymont is on the blue and red sign"
+      ]
+    },
+    "029ca9b64cfc78a4": {
+      "image_id": "029ca9b64cfc78a4",
+      "image_name": "029ca9b64cfc78a4.jpg",
+      "prediction": "there is a police car parked in front of a fountain",
+      "raw_prediction": "there is a police car parked in front of a fountain",
+      "prediction_before_cleanup": "there is a police car parked in front of a fountain",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "",
+      "ocr_texts": [],
+      "references": [
+        "A police car with license plate JJU7441 is parked",
+        "A police car reads \"POLICIA MILITAR\" across the back.",
+        "Black car that says Policia Militar on the back.",
+        "Number 721 of Policia Militar reads the back of this police cruiser.",
+        "a policia militar car is next to some waters"
+      ]
+    },
+    "e4f7cfae5984af81": {
+      "image_id": "e4f7cfae5984af81",
+      "image_name": "e4f7cfae5984af81.jpg",
+      "prediction": "there is a book with a tag that says shh to friend",
+      "raw_prediction": "there is a book with a tag that says shh to friend",
+      "prediction_before_cleanup": "there is a book with a tag that says shh to friend",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "",
+      "ocr_texts": [],
+      "references": [
+        "An open book has a book mark laying across he pages that reads, \"Shhh!.\"",
+        "White book mark that says Shh!on it inside abook.",
+        "White book mark that says SHH! in black letters on top of a book.",
+        "the word shh can be seen on the bookmark on the book",
+        "A book is open with a book  mark with the words I'm trying to read on it."
+      ]
+    },
+    "21403aae865540bd": {
+      "image_id": "21403aae865540bd",
+      "image_name": "21403aae865540bd.jpg",
+      "prediction": "there is a book open on a table with a basket full of books",
+      "raw_prediction": "there is a book open on a table with a basket full of books",
+      "prediction_before_cleanup": "there is a book open on a table with a basket full of books",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "",
+      "ocr_texts": [],
+      "references": [
+        "Open book with a paper that says \"El Tercer Ojito\" on it.",
+        "Just above an open book is a basket containing brochures on a sushi bar.",
+        "Open book under a sign taht says \"El Tercer Ojito\".",
+        "A book of photos is on a table, along with two baskets, one of which contains a menu and some fliers.",
+        "A restaursnt called El Tercer Ojito serves sushi."
+      ]
+    },
+    "e9e9d9b60db59083": {
+      "image_id": "e9e9d9b60db59083",
+      "image_name": "e9e9d9b60db59083.jpg",
+      "prediction": "there are a lot of cheerleaders that are performing on the court",
+      "raw_prediction": "there are a lot of cheerleaders that are performing on the court",
+      "prediction_before_cleanup": "there are a lot of cheerleaders that are performing on the court",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "",
+      "ocr_texts": [],
+      "references": [
+        "Kids at a sports game cheer in their Vikings uniforms.",
+        "Several cheerleaders for the Vikings are shown in different poses.",
+        "Vikings cheerleaders perform a cheer in their green and black uniforms in front of a crowd in the bleachers.",
+        "Cheerleaders for the Vikings are in the center of the gym, cheering for their team.",
+        "some girls with the name Vikings on their jerseys"
+      ]
+    },
+    "1e7f0ec1af5f7e90": {
+      "image_id": "1e7f0ec1af5f7e90",
+      "image_name": "1e7f0ec1af5f7e90.jpg",
+      "prediction": "clock with roman numerals and numeral numbers on a white background",
+      "raw_prediction": "clock with roman numerals and numeral numbers on a white background",
+      "prediction_before_cleanup": "clock with roman numerals and numeral numbers on a white background",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "",
+      "ocr_texts": [],
+      "references": [
+        "An old clock is stuck reading that it is 10 after 10.",
+        "An old worn clock face shows its date to be 1755.",
+        "A white and gold clock that is labeled with the words Place Danphine.",
+        "the number 12 is on a white clock with two arms",
+        "the number 4 is on the gray clock face"
+      ]
+    },
+    "995e9de69253e04d": {
+      "image_id": "995e9de69253e04d",
+      "image_name": "995e9de69253e04d.jpg",
+      "prediction": "lost in iran movie poster",
+      "raw_prediction": "lost in iran movie poster",
+      "prediction_before_cleanup": "lost in iran movie poster",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "",
+      "ocr_texts": [],
+      "references": [
+        "a poster of people on a shoreline for the movie lost in iran",
+        "A poster says Lost In Iran and shows a group of people standing by a river bank.",
+        "the word Lost can be found above the water",
+        "Poster for something that says the words \"Lost in Iran\".",
+        "Poster sign that says Lost in Iran with a group of people in the background."
+      ]
+    },
+    "a93c8fe0e15346d6": {
+      "image_id": "a93c8fe0e15346d6",
+      "image_name": "a93c8fe0e15346d6.jpg",
+      "prediction": "three men standing next to each other in front of a banner",
+      "raw_prediction": "three men standing next to each other in front of a banner",
+      "prediction_before_cleanup": "three men standing next to each other in front of a banner",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "",
+      "ocr_texts": [],
+      "references": [
+        "four team Angola participants are standing in front of a Microsoft background",
+        "Three men pose for a photo in front of a backdrop that is covered with Microsoft.",
+        "Four men stand in front of a wall that says \"Build it\" as part of the slogan.",
+        "Four young men pose in front of a Build It sign.",
+        "A group of three men wearing yellow shirts have the country Angola written on them."
+      ]
+    },
+    "350c3a5ace80b810": {
+      "image_id": "350c3a5ace80b810",
+      "image_name": "350c3a5ace80b810.jpg",
+      "prediction": "cars parked in a parking lot next to each other on a cloudy day",
+      "raw_prediction": "cars parked in a parking lot next to each other on a cloudy day",
+      "prediction_before_cleanup": "cars parked in a parking lot next to each other on a cloudy day",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "",
+      "ocr_texts": [],
+      "references": [
+        "A yellow car has the letter P on the back of it.",
+        "A Dodge Charger automobile has FAT on its plate.",
+        "A vehicle has tires labeled with the words RADIAL G/T.",
+        "A classic navy blue car has radial G/T tires.",
+        "a yellow car with a white sticker on the back that reads P is parked"
+      ]
+    },
+    "87c5b9b8eb339c17": {
+      "image_id": "87c5b9b8eb339c17",
+      "image_name": "87c5b9b8eb339c17.jpg",
+      "prediction": "there is a room with guitars, a drum, and a guitar stand in it",
+      "raw_prediction": "there is a room with guitars, a drum, and a guitar stand in it",
+      "prediction_before_cleanup": "there is a room with guitars, a drum, and a guitar stand in it",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "",
+      "ocr_texts": [],
+      "references": [
+        "An aparmtnet is decorated with small replica instruments of The Beatles.",
+        "A drum set with The Beatles on it in someones home.",
+        "A Beatles drum set sits below three guitars.",
+        "A drum set is under three electric guitars and says The Beatles on the bass drum.",
+        "A drumset has \"The Beatles\" written on it and sits in a corner."
+      ]
+    },
+    "22a3a4bbb363fb59": {
+      "image_id": "22a3a4bbb363fb59",
+      "image_name": "22a3a4bbb363fb59.jpg",
+      "prediction": "there is a white board that has a bunch of numbers on it",
+      "raw_prediction": "there is a white board that has a bunch of numbers on it",
+      "prediction_before_cleanup": "there is a white board that has a bunch of numbers on it",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "",
+      "ocr_texts": [],
+      "references": [
+        "Math is shown on a dry erase board.",
+        "Math equations on a white board with the words \"Identity Matrix\" near the btotom.",
+        "White board that says the words \"Identity Matrix\" on the bottom.",
+        "a white board that says 'identity matrix' in blue",
+        "whiteboard with equations such as x+y + z = 37 on it along with an identity matrix"
+      ]
+    },
+    "66ceb3371910d4f3": {
+      "image_id": "66ceb3371910d4f3",
+      "image_name": "66ceb3371910d4f3.jpg",
+      "prediction": "there is a box with a watch inside of it on a table",
+      "raw_prediction": "there is a box with a watch inside of it on a table",
+      "prediction_before_cleanup": "there is a box with a watch inside of it on a table",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "",
+      "ocr_texts": [],
+      "references": [
+        "the word tudor that is in a box",
+        "Gray and red box that shows a watch that says TUDOR on it.",
+        "the word tudor can be seen in the box",
+        "a Tudor watch with its box and certificates",
+        "A metal Tudor watch in the box that it comes in."
+      ]
+    },
+    "ebfaa564111cf51a": {
+      "image_id": "ebfaa564111cf51a",
+      "image_name": "ebfaa564111cf51a.jpg",
+      "prediction": "there is a large store filled with lots of different types of electronics",
+      "raw_prediction": "there is a large store filled with lots of different types of electronics",
+      "prediction_before_cleanup": "there is a large store filled with lots of different types of electronics",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "",
+      "ocr_texts": [],
+      "references": [
+        "The interior of a two level electronics store with signs for televisions, speakers, ranges, plus many more items.",
+        "An electronics store has many sections such as Navigation and Speakers.",
+        "a store with banners for car stereos and home theater",
+        "A store that has a bunch of items for sale, in the middle there is a sign that says Kitchen in green letters.",
+        "banners hung around the store promotion televisions and car stereos"
+      ]
+    },
+    "5fb9567d81e5d23b": {
+      "image_id": "5fb9567d81e5d23b",
+      "image_name": "5fb9567d81e5d23b.jpg",
+      "prediction": "there is a man that is standing in the street with a rope",
+      "raw_prediction": "there is a man that is standing in the street with a rope",
+      "prediction_before_cleanup": "there is a man that is standing in the street with a rope",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "",
+      "ocr_texts": [],
+      "references": [
+        "A man with a 10 flag covering his private parts.",
+        "A man only wearing a yellow, square flag like garment with the number 10 on it, hanging just below his hips, is standing in the middle of the street.",
+        "Man wearing a yellow flag that says number 10.",
+        "man wearing a yellow banner on his lower body that has a number 10.",
+        "an almost naked man wears a number 10 around his waist"
+      ]
+    },
+    "79a9c9b560926ba9": {
+      "image_id": "79a9c9b560926ba9",
+      "image_name": "79a9c9b560926ba9.jpg",
+      "prediction": "this is an image of a baseball game being played on a tv",
+      "raw_prediction": "this is an image of a baseball game being played on a tv",
+      "prediction_before_cleanup": "this is an image of a baseball game being played on a tv",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "",
+      "ocr_texts": [],
+      "references": [
+        "The score is KC 1 while SF are on 0.",
+        "A TV screen shows a baseball game where the score is 1-0 at the bottom of the second.",
+        "The score for the Kansas City, San Francisco game on the television is 1-0.",
+        "Screen showing a baseball game and the team KC with 1 point.",
+        "A World Series baseball game with KC versus SF."
+      ]
+    },
+    "dcda5e4f315f61eb": {
+      "image_id": "dcda5e4f315f61eb",
+      "image_name": "dcda5e4f315f61eb.jpg",
+      "prediction": "there are a lot of different types of doors in a warehouse",
+      "raw_prediction": "there are a lot of different types of doors in a warehouse",
+      "prediction_before_cleanup": "there are a lot of different types of doors in a warehouse",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "",
+      "ocr_texts": [],
+      "references": [
+        "White sign in the back of a room that says \"Bovis\".",
+        "Old doors are stored in numbered bay in a warehouse.",
+        "A sign reads \"Bovis Lend Lease\" next to some doors.",
+        "The sign on the right side of the building says Bovis Lend Lease.",
+        "a bunch of doors are lined up under a sign that says \"Bovis Lend Lease\""
+      ]
+    },
+    "174c9770bc42ddc6": {
+      "image_id": "174c9770bc42ddc6",
+      "image_name": "174c9770bc42ddc6.jpg",
+      "prediction": "there is a sign that says side show with mickey mouse on it",
+      "raw_prediction": "there is a sign that says side show with mickey mouse on it",
+      "prediction_before_cleanup": "there is a sign that says side show with mickey mouse on it",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "",
+      "ocr_texts": [],
+      "references": [
+        "The sideshow sign was expertly decorated that year.",
+        "a sideshow area that is outside in the daytime",
+        "A sign for Pete's silly Sideshow where you can meet Goofy.",
+        "The sign for a live show called Pete's Silly Sideshow.",
+        "A sign for a live show called Pete's Silly Sideshow."
+      ]
+    },
+    "ecb64a19c7398c8e": {
+      "image_id": "ecb64a19c7398c8e",
+      "image_name": "ecb64a19c7398c8e.jpg",
+      "prediction": "smiling woman sitting on a chair in front of a wall with cartoon characters",
+      "raw_prediction": "smiling woman sitting on a chair in front of a wall with cartoon characters",
+      "prediction_before_cleanup": "smiling woman sitting on a chair in front of a wall with cartoon characters",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "",
+      "ocr_texts": [],
+      "references": [
+        "A woman holding a microphone talks in front of an audience at Florida FSC Supercon.",
+        "A woman is sitting on the stage holding a mic in front of a sign that shows the name FSC.",
+        "A woman on a stage with a microphone at Florida Supercon.",
+        "A woman is on a stage, in front of a Florida Supercon background.",
+        "The name of the event is Florida Super Con"
+      ]
+    },
+    "0f960d238f151a0e": {
+      "image_id": "0f960d238f151a0e",
+      "image_name": "0f960d238f151a0e.jpg",
+      "prediction": "there is a bottle of liquor sitting on a wooden table",
+      "raw_prediction": "there is a bottle of liquor sitting on a wooden table",
+      "prediction_before_cleanup": "there is a bottle of liquor sitting on a wooden table",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "",
+      "ocr_texts": [],
+      "references": [
+        "A bottle of the coopers choice whisky is seen in its wooden presentation box.",
+        "A bottle of Coopers Choice Sherry sits on a wooden shelf.",
+        "A bottle has a label on it that says The Coopers Choice.",
+        "A bottle of liquor titled THE COOPERS CHOICE",
+        "Bottle with blue foil wrapped top from 1995 called The Coopers Choice"
+      ]
+    },
+    "58d543df7eab2bfc": {
+      "image_id": "58d543df7eab2bfc",
+      "image_name": "58d543df7eab2bfc.jpg",
+      "prediction": "there is a group of men that are posing for a picture",
+      "raw_prediction": "there is a group of men that are posing for a picture",
+      "prediction_before_cleanup": "there is a group of men that are posing for a picture",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "",
+      "ocr_texts": [],
+      "references": [
+        "Five people with the letter G on their shirts are wearing blue ribbons and medals.",
+        "The players are all wearing medals around their necks and their tops feature the letter G.",
+        "Five members of a sports team who have G written on their shirts.",
+        "Five young men each wearing white tops with red and black stripes and the letter G on them, all wear medals and celebrate a win.",
+        "many soccer players with the letter G on their shirts"
+      ]
+    },
+    "3c98cff1f31a0e0c": {
+      "image_id": "3c98cff1f31a0e0c",
+      "image_name": "3c98cff1f31a0e0c.jpg",
+      "prediction": "there are two green street signs on a pole in front of power lines",
+      "raw_prediction": "there are two green street signs on a pole in front of power lines",
+      "prediction_before_cleanup": "there are two green street signs on a pole in front of power lines",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "",
+      "ocr_texts": [],
+      "references": [
+        "A sign in multiple languages points to Rainbow street.",
+        "A street sign says AL-Rainbow St. with one below it that says 62 with an arrow pointing to the left.",
+        "Street signs in green with white letters, one sign reads Rainbow Street.",
+        "A green and white street sign for Al-Rainbow street.",
+        "A street sign in English and Arabic script marks the direction of Al-Rainbow St."
+      ]
+    },
+    "aff45eb75b9e7a6a": {
+      "image_id": "aff45eb75b9e7a6a",
+      "image_name": "aff45eb75b9e7a6a.jpg",
+      "prediction": "there is a bottle of wine that is sitting on a table",
+      "raw_prediction": "there is a bottle of wine that is sitting on a table",
+      "prediction_before_cleanup": "there is a bottle of wine that is sitting on a table",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "",
+      "ocr_texts": [],
+      "references": [
+        "A 2010 bottle of white wine made by Estandon.",
+        "A 2010 bottle of white wine from the Provence region.",
+        "the word estandon that is on a book",
+        "The award winning Estandon wine was bottle in 2010.",
+        "A bottle of Estandon from 2010 sits on a dark wood table."
+      ]
+    },
+    "c372e49d60216e8a": {
+      "image_id": "c372e49d60216e8a",
+      "image_name": "c372e49d60216e8a.jpg",
+      "prediction": "there are four clocks on the wall with the words completely london on them",
+      "raw_prediction": "there are four clocks on the wall with the words completely london on them",
+      "prediction_before_cleanup": "there are four clocks on the wall with the words completely london on them",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "",
+      "ocr_texts": [],
+      "references": [
+        "Four clocks are on a wall that says, 'Completely London'.",
+        "The text under the clocks read Completely London",
+        "All the clocks show the same time in the Completely London ad.",
+        "Clocks are shown with the words completely London under.",
+        "Completely London is painted on the wall below these four clocks."
+      ]
+    },
+    "c31085d8f3cde533": {
+      "image_id": "c31085d8f3cde533",
+      "image_name": "c31085d8f3cde533.jpg",
+      "prediction": "screenshot of a computer screen showing a flow diagram and a webpage",
+      "raw_prediction": "screenshot of a computer screen showing a flow diagram and a webpage",
+      "prediction_before_cleanup": "screenshot of a computer screen showing a flow diagram and a webpage",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "",
+      "ocr_texts": [],
+      "references": [
+        "An ARIS Express 2.1 Window is open with a flow chart.",
+        "A screen shot of a table in ARIS Express.",
+        "A computer window is running ARIS Express 2.",
+        "A computer screen shows the program ARIS running.",
+        "A computer program ARIS Express 2.1 that is untitled."
+      ]
+    },
+    "fd6c5bc5b97c539b": {
+      "image_id": "fd6c5bc5b97c539b",
+      "image_name": "fd6c5bc5b97c539b.jpg",
+      "prediction": "an image of a cell phone with a clock on the screen",
+      "raw_prediction": "an image of a cell phone with a clock on the screen",
+      "prediction_before_cleanup": "an image of a cell phone with a clock on the screen",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "",
+      "ocr_texts": [],
+      "references": [
+        "A phone showing a clock set to 9:00, a 100.27 ON and a JAZZ station that is playing.",
+        "Jazz is playing on my LG phone right now.",
+        "Cell phone screen that says the MHZ is at 100.27",
+        "An LG phone is currently playing jazz music.",
+        "An LG phone has a calendar, a clock, a Jazz radio station and four icons on its home screen."
+      ]
+    },
+    "0b800f1cafabd16c": {
+      "image_id": "0b800f1cafabd16c",
+      "image_name": "0b800f1cafabd16c.jpg",
+      "prediction": "there is a display of wood planks in a warehouse",
+      "raw_prediction": "there is a display of wood planks in a warehouse",
+      "prediction_before_cleanup": "there is a display of wood planks in a warehouse",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "",
+      "ocr_texts": [],
+      "references": [
+        "Wooden wall with a yellow sign that says \"The Urban Wood Marketplace\".",
+        "Inside a lumber warehouse, there is a display of lumber with the name the urban wood marketplace.",
+        "an item that has the word wood on it",
+        "A wooden display which reads The Urban Wood Marketplace on it.",
+        "A sign for the Urban Wood Marketplace is attached to some wooden boards."
+      ]
+    },
+    "3e0f91554117e4ab": {
+      "image_id": "3e0f91554117e4ab",
+      "image_name": "3e0f91554117e4ab.jpg",
+      "prediction": "there is a yellow poster with a drawing of a man and a woman",
+      "raw_prediction": "there is a yellow poster with a drawing of a man and a woman",
+      "prediction_before_cleanup": "there is a yellow poster with a drawing of a man and a woman",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "",
+      "ocr_texts": [],
+      "references": [
+        "A cartoon advert for the Bernard Pub with the date August 24th printed in the corner.",
+        "the words all ages that are on a piece of paper",
+        "Cover a a magazine by Leaping Lizards Productions and came out in August.",
+        "A flyer that says Government Issue advertises an event on August 24.",
+        "A yellow poster has the words Leaping Lizards in the top left"
+      ]
+    },
+    "a33f8844790a1af0": {
+      "image_id": "a33f8844790a1af0",
+      "image_name": "a33f8844790a1af0.jpg",
+      "prediction": "there is a bottle of beer and a glass of beer on a table",
+      "raw_prediction": "there is a bottle of beer and a glass of beer on a table",
+      "prediction_before_cleanup": "there is a bottle of beer and a glass of beer on a table",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "",
+      "ocr_texts": [],
+      "references": [
+        "Honey wheat beer in a glass and empty bottle of beer",
+        "A bottle of Honey Wheat Beez Neez branded beer on a counter.",
+        "a tall glass filled with beez neez honey wheat beer",
+        "a glass and bottle of Beez Neez beer on a table",
+        "A bottle of Beez Neez honey wheat beer next to a full glass."
+      ]
+    },
+    "b907e08fbf0e6897": {
+      "image_id": "b907e08fbf0e6897",
+      "image_name": "b907e08fbf0e6897.jpg",
+      "prediction": "there is an open book that has a bunch of words on it",
+      "raw_prediction": "there is an open book that has a bunch of words on it",
+      "prediction_before_cleanup": "there is an open book that has a bunch of words on it",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "",
+      "ocr_texts": [],
+      "references": [
+        "An open book displays biographies of multiple individuals.",
+        "Open book on a page that says 305 on the top.",
+        "a book opened up to page 305 titled 'Newcome'",
+        "A book that lists names is open to page 305, Neigh to Newcome.",
+        "Open book showing a page that says 305 on the top."
+      ]
+    },
+    "43142b9fa969ed5e": {
+      "image_id": "43142b9fa969ed5e",
+      "image_name": "43142b9fa969ed5e.jpg",
+      "prediction": "several people walking down a city street with a yellow bag",
+      "raw_prediction": "several people walking down a city street with a yellow bag",
+      "prediction_before_cleanup": "several people walking down a city street with a yellow bag",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "",
+      "ocr_texts": [],
+      "references": [
+        "A crowd of people walks down a sidewalk, a woman carrying an Aldo bag.",
+        "People walking in front of a store with a red sign saying UNIQLO.",
+        "A women holding a bag that says Aldo on it walks down a busy street.",
+        "A UNIQLO sign hangs over a busy city street.",
+        "A red sign on the building with the letters UNIQLQ"
+      ]
+    },
+    "79a426b4e73bfb17": {
+      "image_id": "79a426b4e73bfb17",
+      "image_name": "79a426b4e73bfb17.jpg",
+      "prediction": "there is a person with their feet on a table with a beer",
+      "raw_prediction": "there is a person with their feet on a table with a beer",
+      "prediction_before_cleanup": "there is a person with their feet on a table with a beer",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "",
+      "ocr_texts": [],
+      "references": [
+        "FEET UP ON A TABLE WITH A HARDCOVER BOOK AND A BOTTLE OF PUNK",
+        "Person sitting next to a bottle of alcohol that says PUNK.",
+        "Man sitting next to a bottle that says PUNK on it.",
+        "A person drinking from a bottle with the word Punk on it.",
+        "A foot and a bottle with the word Punk on it."
+      ]
+    },
+    "f15557381b898bb1": {
+      "image_id": "f15557381b898bb1",
+      "image_name": "f15557381b898bb1.jpg",
+      "prediction": "there is a box that has a picture of a tablet on it",
+      "raw_prediction": "there is a box that has a picture of a tablet on it",
+      "prediction_before_cleanup": "there is a box that has a picture of a tablet on it",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "",
+      "ocr_texts": [],
+      "references": [
+        "a grey but colorful cover for the nexus tablet",
+        "Box has a partial image of black frame with various colors within that frame and says nexus in the lower right corner.",
+        "A box for a Nexus brand tablet, showing the tablet with a colorful screen.",
+        "copper colored box showing the screen corner of a nexus",
+        "A box for a nexus device features a colorful letter X."
+      ]
+    },
+    "4b561f428b557af3": {
+      "image_id": "4b561f428b557af3",
+      "image_name": "4b561f428b557af3.jpg",
+      "prediction": "there is a woman that is sitting on top of a mail box",
+      "raw_prediction": "there is a woman that is sitting on top of a mail box",
+      "prediction_before_cleanup": "there is a woman that is sitting on top of a mail box",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "",
+      "ocr_texts": [],
+      "references": [
+        "Square garbage can that shows a dog and says \"Dog waste only\".",
+        "A trash can says \"dog waste only\" on the flap and has a little picture of a dog on it.",
+        "A special bin exists for the collection of dog poop.",
+        "A black bin which reads Dog waste only on it.",
+        "A black waste box has a sign saying it's for dog waste only."
+      ]
+    },
+    "ce31a028d8200064": {
+      "image_id": "ce31a028d8200064",
+      "image_name": "ce31a028d8200064.jpg",
+      "prediction": "there is a man that is standing on a baseball field",
+      "raw_prediction": "there is a man that is standing on a baseball field",
+      "prediction_before_cleanup": "there is a man that is standing on a baseball field",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "",
+      "ocr_texts": [],
+      "references": [
+        "Lincecum the baseball player winding up for a pitch overlooking Sante advertising banner.",
+        "A baseball player has the number 55 on the back of his jersey.",
+        "the word redefining that is in the outfield",
+        "Baseball player wearing number 55 pitching the ball.",
+        "A billboard that says \"redefining\" is at the edge of a baseball field."
+      ]
+    }
+  }
+}

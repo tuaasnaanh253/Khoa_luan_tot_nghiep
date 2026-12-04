@@ -1,0 +1,16 @@
+{
+  "variant": "P1_text",
+  "scores": {
+    "num_images": 2532,
+    "BLEU-1": 0.6144958311213623,
+    "BLEU-2": 0.43814237337685896,
+    "BLEU-3": 0.30661195151583553,
+    "BLEU-4": 0.21100930003306467,
+    "ROUGE-L": 0.43156181407164473,
+    "CIDEr": 0.7033965554901611
+  },
+  "best_epoch": 8,
+  "best_monitor_cider": 0.7554128357952028,
+  "adapter_dir": "C:\\Image_Captioning\\Data\\week9_prompt_ablation\\full\\P1_text\\best_adapter",
+  "predictions_path": "C:\\Image_Captioning\\Data\\week9_prompt_ablation\\full\\P1_text\\predictions.json"
+}

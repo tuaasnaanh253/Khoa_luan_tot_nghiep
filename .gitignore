@@ -7,7 +7,9 @@ __pycache__/
 .ipynb_checkpoints/
 
 # Du lieu lon
-Data/
+# Cache SPICE (~98GB, tu tao lai khi chay)
+**/spice_cache/
+*.mdb
 Datasets/
 
 # Trong so mo hinh / file lon
@@ -19,3 +21,7 @@ Datasets/
 *.zip
 *.tar
 *.gz
+
+# Ngoai le: giu LoRA adapter va file zip nho trong Data
+!Data/**/*.safetensors
+!Data/**/*.zip

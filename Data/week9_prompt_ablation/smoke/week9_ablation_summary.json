@@ -1,0 +1,100 @@
+{
+  "experiment": "Week 9 prompt ablation",
+  "created_at_utc": "2026-10-15T16:52:25.505631+00:00",
+  "run_mode": "smoke",
+  "protocol": "same split/model/LoRA/training/decoding; prompt only changes",
+  "best_variant": "P2_text_conf",
+  "baseline": {
+    "num_images": 128,
+    "BLEU-1": 0.6008827238331647,
+    "BLEU-2": 0.40296210613173516,
+    "BLEU-3": 0.2720947984455567,
+    "BLEU-4": 0.17881194267073772,
+    "ROUGE-L": 0.37772242308124215,
+    "CIDEr": 0.5594413791589941
+  },
+  "results": [
+    {
+      "variant": "P1_text",
+      "scores": {
+        "num_images": 128,
+        "BLEU-1": 0.6138107416875871,
+        "BLEU-2": 0.41245973483863163,
+        "BLEU-3": 0.27845465778437456,
+        "BLEU-4": 0.1827796418719696,
+        "ROUGE-L": 0.3812294329814182,
+        "CIDEr": 0.5669076569289307
+      },
+      "best_epoch": 1,
+      "best_monitor_cider": 0.6069508184877718,
+      "adapter_dir": "C:\\Image_Captioning\\Data\\week9_prompt_ablation\\smoke\\P1_text\\best_adapter",
+      "predictions_path": "C:\\Image_Captioning\\Data\\week9_prompt_ablation\\smoke\\P1_text\\predictions.json"
+    },
+    {
+      "variant": "P2_text_conf",
+      "scores": {
+        "num_images": 128,
+        "BLEU-1": 0.610298792116586,
+        "BLEU-2": 0.4099952900921414,
+        "BLEU-3": 0.27671116500757453,
+        "BLEU-4": 0.18157539902030703,
+        "ROUGE-L": 0.3807270690709781,
+        "CIDEr": 0.5669084828500153
+      },
+      "best_epoch": 1,
+      "best_monitor_cider": 0.6069508184877718,
+      "adapter_dir": "C:\\Image_Captioning\\Data\\week9_prompt_ablation\\smoke\\P2_text_conf\\best_adapter",
+      "predictions_path": "C:\\Image_Captioning\\Data\\week9_prompt_ablation\\smoke\\P2_text_conf\\predictions.json"
+    },
+    {
+      "variant": "P3_text_spatial",
+      "scores": {
+        "num_images": 128,
+        "BLEU-1": 0.6103646833009531,
+        "BLEU-2": 0.4104084942059345,
+        "BLEU-3": 0.27760144813806764,
+        "BLEU-4": 0.18239809702254195,
+        "ROUGE-L": 0.37960619471940016,
+        "CIDEr": 0.5661288624391476
+      },
+      "best_epoch": 1,
+      "best_monitor_cider": 0.5982785452318224,
+      "adapter_dir": "C:\\Image_Captioning\\Data\\week9_prompt_ablation\\smoke\\P3_text_spatial\\best_adapter",
+      "predictions_path": "C:\\Image_Captioning\\Data\\week9_prompt_ablation\\smoke\\P3_text_spatial\\predictions.json"
+    },
+    {
+      "variant": "P4_text_spatial_conf",
+      "scores": {
+        "num_images": 128,
+        "BLEU-1": 0.610298792116586,
+        "BLEU-2": 0.4099952900921414,
+        "BLEU-3": 0.27671116500757453,
+        "BLEU-4": 0.18157539902030703,
+        "ROUGE-L": 0.3807270690709781,
+        "CIDEr": 0.5669084828500153
+      },
+      "best_epoch": 1,
+      "best_monitor_cider": 0.6069508184877718,
+      "adapter_dir": "C:\\Image_Captioning\\Data\\week9_prompt_ablation\\smoke\\P4_text_spatial_conf\\best_adapter",
+      "predictions_path": "C:\\Image_Captioning\\Data\\week9_prompt_ablation\\smoke\\P4_text_spatial_conf\\predictions.json"
+    }
+  ],
+  "prompt_variants": {
+    "P1_text": {
+      "confidence": false,
+      "spatial": false
+    },
+    "P2_text_conf": {
+      "confidence": true,
+      "spatial": false
+    },
+    "P3_text_spatial": {
+      "confidence": false,
+      "spatial": true
+    },
+    "P4_text_spatial_conf": {
+      "confidence": true,
+      "spatial": true
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "best_epoch": 9,
+  "best_monitor_cider": 0.7354564117542256,
+  "val_loss_at_best_epoch": 3.2627286458796987,
+  "selection_metric": "CIDEr_monitor",
+  "monitor_images": 256,
+  "early_stopping_min_delta": 0.005,
+  "early_stopping_patience": 3,
+  "run_mode": "week8_spatial_full",
+  "ocr_config": {
+    "confidence": 0.8,
+    "max_regions": 2,
+    "max_words": 8,
+    "ocr_dropout_prob": 0.4,
+    "region_dropout_prob": 0.25,
+    "blacklist": [
+      "uploaded to",
+      "postmemes.com",
+      "imgur.com",
+      "facebook.com",
+      "instagram.com",
+      "watermark"
+    ],
+    "require_valid_box": true,
+    "prompt_schema": "order+text+normalized_box+confidence"
+  },
+  "lora_config": {
+    "r": 8,
+    "alpha": 16,
+    "dropout": 0.05,
+    "target_modules": [
+      "query",
+      "value"
+    ],
+    "learning_rate": 1e-05
+  }
+}

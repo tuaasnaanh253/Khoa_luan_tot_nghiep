@@ -1,0 +1,32 @@
+{
+  "seed": 42,
+  "dev_fraction": 0.2,
+  "counts": {
+    "holdout": 2514,
+    "dev": 652
+  },
+  "stage": "dev",
+  "max_samples": 20,
+  "image_ids": [
+    "00155bc9538a26ed",
+    "0017c0c45277ee1a",
+    "004cada0dea66c27",
+    "004e627c688b6000",
+    "00618561e219c7f8",
+    "0068742ad35c2586",
+    "00689c649b17c484",
+    "006f4870f0a038de",
+    "009e76edf23c89df",
+    "00c3108d5e110b8a",
+    "00c7f84d61adce05",
+    "00cbc381888d9ffb",
+    "00e69701a85ee1a3",
+    "00e9ff4c6baa2ab6",
+    "011e4cefd7a1f14c",
+    "015efa517e260a6c",
+    "015fc2723bbb4488",
+    "0160f87d5e672ea7",
+    "016b57639f13e1dc",
+    "0181953a3ab18ae3"
+  ]
+}

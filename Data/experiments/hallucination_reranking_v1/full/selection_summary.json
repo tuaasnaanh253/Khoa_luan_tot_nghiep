@@ -1,0 +1,78 @@
+{
+  "experiment": "hallucination_reranking_v1",
+  "created_at_utc": "2026-12-02T09:13:20.667490+00:00",
+  "stage": "full",
+  "max_samples": null,
+  "num_images": 3166,
+  "baseline_blip_no_ocr": {
+    "config": "blip_no_ocr",
+    "num_images": 3166,
+    "BLEU-1": 0.6110086178573982,
+    "BLEU-2": 0.413786629886069,
+    "BLEU-3": 0.27619647583414486,
+    "BLEU-4": 0.18118227804416498,
+    "ROUGE-L": 0.3931805049036681,
+    "CIDEr": 0.5972793649757061,
+    "CHAIRi": 0.339915925310392,
+    "CHAIRs": 0.7214150347441567,
+    "object_mentions": 10229,
+    "hallucinated_mentions": 3477,
+    "captions_with_hallucination": 2284
+  },
+  "current": {
+    "config": "current_final",
+    "num_images": 3166,
+    "BLEU-1": 0.6768349373068152,
+    "BLEU-2": 0.49539171000133175,
+    "BLEU-3": 0.3538580829415791,
+    "BLEU-4": 0.25083424639650564,
+    "ROUGE-L": 0.47679577926577793,
+    "CIDEr": 0.9725652086799191,
+    "CHAIRi": 0.35820185522873227,
+    "CHAIRs": 0.7460518003790272,
+    "object_mentions": 12613,
+    "hallucinated_mentions": 4518,
+    "captions_with_hallucination": 2362
+  },
+  "baseline_chair": {
+    "CHAIRi": 0.339915925310392,
+    "CHAIRs": 0.7214150347441567,
+    "object_mentions": 10229,
+    "hallucinated_mentions": 3477,
+    "captions_with_hallucination": 2284
+  },
+  "all_results": [
+    {
+      "config": "decoder_preserving",
+      "num_images": 3166,
+      "BLEU-1": 0.6956686546042481,
+      "BLEU-2": 0.5109797176379847,
+      "BLEU-3": 0.36878145219195546,
+      "BLEU-4": 0.2641420399334315,
+      "ROUGE-L": 0.48490183450258495,
+      "CIDEr": 1.0498540595385226,
+      "CHAIRi": 0.3185723727693325,
+      "CHAIRs": 0.6819330385344283,
+      "object_mentions": 12104,
+      "hallucinated_mentions": 3856,
+      "captions_with_hallucination": 2159
+    }
+  ],
+  "eligibility_rule": {
+    "chair_i_strictly_lower": true,
+    "chair_s_strictly_lower": true,
+    "max_cider_drop_raw": 0.02
+  },
+  "best_config": "decoder_preserving",
+  "best_weights": {
+    "decoder": 0.5,
+    "clip": 0.35,
+    "ocr_support": 0.1,
+    "unsupported_number": 0.2,
+    "repetition": 0.05,
+    "excessive_copy": 0.1,
+    "invalid": 1.0
+  },
+  "candidate_is_better": true,
+  "promotion_performed": false
+}

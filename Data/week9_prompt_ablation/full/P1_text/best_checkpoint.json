@@ -1,0 +1,5 @@
+{
+  "best_epoch": 8,
+  "best_monitor_cider": 0.7554128357952028,
+  "val_loss_at_best_epoch": 3.250116893300701
+}

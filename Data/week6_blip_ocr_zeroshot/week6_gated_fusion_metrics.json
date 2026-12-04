@@ -1,0 +1,103 @@
+{
+  "experiment": "Week 6 - BLIP + PaddleOCR Selective Gated Rule Fusion",
+  "created_at_utc": "2026-10-02T10:24:46.739788+00:00",
+  "split": "val_dev",
+  "num_images": 2532,
+  "model_name": "Salesforce/blip-image-captioning-large",
+  "fine_tuned": false,
+  "method": "Selective OCR Gated Rule Fusion",
+  "candidate_configs": {
+    "GF-A": {
+      "confidence": 0.6,
+      "max_regions": 1,
+      "max_words": 6
+    },
+    "GF-B": {
+      "confidence": 0.7,
+      "max_regions": 1,
+      "max_words": 6
+    },
+    "GF-C": {
+      "confidence": 0.7,
+      "max_regions": 2,
+      "max_words": 10
+    },
+    "GF-D": {
+      "confidence": 0.8,
+      "max_regions": 3,
+      "max_words": 12
+    }
+  },
+  "selected_config_name": "GF-B",
+  "selected_config": {
+    "confidence": 0.7,
+    "max_regions": 1,
+    "max_words": 6
+  },
+  "generation_config": {
+    "max_new_tokens": 40,
+    "num_beams": 5,
+    "repetition_penalty": 1.2,
+    "early_stopping": true
+  },
+  "scores": {
+    "BLIP_no_OCR": {
+      "num_images": 2532,
+      "BLEU-1": 0.593144983288119,
+      "BLEU-2": 0.3965858976649212,
+      "BLEU-3": 0.2619031103928834,
+      "BLEU-4": 0.17017852967014555,
+      "ROUGE-L": 0.3774132278563745,
+      "CIDEr": 0.5179381623481641,
+      "METEOR": null
+    },
+    "BLIP_OCR_GatedFusion_GF-A": {
+      "num_images": 2532,
+      "BLEU-1": 0.5452510760401565,
+      "BLEU-2": 0.36040697485620704,
+      "BLEU-3": 0.23568301883462095,
+      "BLEU-4": 0.1520249443769497,
+      "ROUGE-L": 0.36505636384444173,
+      "CIDEr": 0.4457791828689193,
+      "METEOR": null
+    },
+    "BLIP_OCR_GatedFusion_GF-B": {
+      "num_images": 2532,
+      "BLEU-1": 0.5454884735738942,
+      "BLEU-2": 0.36058027450564617,
+      "BLEU-3": 0.23580343320140437,
+      "BLEU-4": 0.1521069198743091,
+      "ROUGE-L": 0.36512632149798147,
+      "CIDEr": 0.4460650396289492,
+      "METEOR": null
+    },
+    "BLIP_OCR_GatedFusion_GF-C": {
+      "num_images": 2532,
+      "BLEU-1": 0.5236217260042831,
+      "BLEU-2": 0.3441567841898529,
+      "BLEU-3": 0.22406517125494863,
+      "BLEU-4": 0.14399972202364208,
+      "ROUGE-L": 0.35868718900235586,
+      "CIDEr": 0.4003703412402621,
+      "METEOR": null
+    },
+    "BLIP_OCR_GatedFusion_GF-D": {
+      "num_images": 2532,
+      "BLEU-1": 0.5104922688545148,
+      "BLEU-2": 0.33471379018885605,
+      "BLEU-3": 0.21737049211855078,
+      "BLEU-4": 0.13931050491795796,
+      "ROUGE-L": 0.3553405817557281,
+      "CIDEr": 0.3843977061849617,
+      "METEOR": null
+    }
+  },
+  "delta_best_fusion_minus_baseline": {
+    "BLEU-1": -0.04765650971422486,
+    "BLEU-2": -0.036005623159275024,
+    "BLEU-3": -0.026099677191479015,
+    "BLEU-4": -0.01807160979583644,
+    "ROUGE-L": -0.012286906358393024,
+    "CIDEr": -0.07187312271921492
+  }
+}

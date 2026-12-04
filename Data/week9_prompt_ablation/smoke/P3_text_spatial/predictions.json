@@ -1,0 +1,2753 @@
+{
+  "variant": "P3_text_spatial",
+  "generation_config": {
+    "max_new_tokens": 40,
+    "num_beams": 5,
+    "length_penalty": 1.0,
+    "repetition_penalty": 1.2,
+    "early_stopping": true
+  },
+  "predictions": {
+    "0396372a872294c2": {
+      "image_id": "0396372a872294c2",
+      "image_name": "0396372a872294c2.jpg",
+      "prediction": "there is a red and white bus that is driving down the street",
+      "raw_prediction": "",
+      "prediction_before_cleanup": "",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"HAM\", position=top-center; [2] text=\"ADULT\", position=center; [3] text=\"Plymouth\", position=middle-left. Caption:",
+      "ocr_texts": [
+        "HAM",
+        "ADULT",
+        "Plymouth"
+      ],
+      "references": [
+        "red city bus driving on the streets of a city",
+        "A red and white Citybus number 35 going to Mutley Peverell",
+        "A red and white Citybus that is currently on Route 35 towards Mutley Peverell.",
+        "the name on a bus that says citybus",
+        "Red and white bus that says \"Citybus\" on the road."
+      ]
+    },
+    "5ec0ffdfeccccc28": {
+      "image_id": "5ec0ffdfeccccc28",
+      "image_name": "5ec0ffdfeccccc28.jpg",
+      "prediction": "there is a group of people that are standing on a field",
+      "raw_prediction": "]",
+      "prediction_before_cleanup": "]",
+      "fallback_used": true,
+      "fallback_reason": "too_short",
+      "prompt": "OCR in reading order: [1] text=\"YORK\", position=top-left; [2] text=\"Ne\", position=top-left; [3] text=\"ha\", position=center. Caption:",
+      "ocr_texts": [
+        "YORK",
+        "Ne",
+        "ha"
+      ],
+      "references": [
+        "Player number 9 is walking over to the kids who are on the baseball field.",
+        "The baseball player on the left, his blue short sleeve shirt has the number 9  on back.",
+        "Baseball players and young children stand on the field while a sign in the back ground says, \"since 1950.\"",
+        "A ball player with the number 9 on a blue shirt",
+        "A player in blue has the number 9 on the back of his jersey on the field."
+      ]
+    },
+    "230a0d1914172390": {
+      "image_id": "230a0d1914172390",
+      "image_name": "230a0d1914172390.jpg",
+      "prediction": "there is a close up of a license plate on a car",
+      "raw_prediction": "",
+      "prediction_before_cleanup": "",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"WASHINGTON\", position=top-left; [2] text=\"MAY\", position=top-center; [3] text=\"WAS A HUSKY\", position=center. Caption:",
+      "ocr_texts": [
+        "WASHINGTON",
+        "MAY",
+        "WAS A HUSKY"
+      ],
+      "references": [
+        "A WASHINGTON STATE LICENCE PLATE NUMBER 7886 REGISTERED 2010",
+        "the word washington that is on a license plate",
+        "A Washington number plate with the name Ted Bundy above it.",
+        "a white washington state licence plate number 7886",
+        "A red Chevy has the license plate 7886 for the state of Washington."
+      ]
+    },
+    "b10370e5b29e423f": {
+      "image_id": "b10370e5b29e423f",
+      "image_name": "b10370e5b29e423f.jpg",
+      "prediction": "size = left, right",
+      "raw_prediction": "size = left, right",
+      "prediction_before_cleanup": ", size = left, right",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "OCR in reading order: [1] text=\"Espressigo\", position=middle-right; [2] text=\"INDIGO2\", position=center. Caption:",
+      "ocr_texts": [
+        "Espressigo",
+        "INDIGO2"
+      ],
+      "references": [
+        "Espressigo machine from Indigo with Silicon Graphics logo.",
+        "a person in front of a keyboard with all the letters on it",
+        "People using a computer with a purple desktop that says INDIGO2 on it.",
+        "An Espressigo machine is on a desktop next to a computer.",
+        "An Espressigo machine sits on a desk next to a computer."
+      ]
+    },
+    "87b83cbdade3ab4d": {
+      "image_id": "87b83cbdade3ab4d",
+      "image_name": "87b83cbdade3ab4d.jpg",
+      "prediction": "there is a black and white photo of a baseball player throwing a ball",
+      "raw_prediction": "",
+      "prediction_before_cleanup": ":",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"© Mchel Dangmann - 2015\", position=bottom-right. Caption:",
+      "ocr_texts": [
+        "© Mchel Dangmann - 2015"
+      ],
+      "references": [
+        "a baseball player in a 10 jersey taken by Michel Dangmann 2015",
+        "A photo by Michael Dangmann shows two people playing sports.",
+        "Baseball player wearing number 10 on her jersey throwing a ball.",
+        "The player that is pitching here is wearing number 10",
+        "A woman in a number 10 baseball jersey gets ready to throw a ball."
+      ]
+    },
+    "12b2042218a261bc": {
+      "image_id": "12b2042218a261bc",
+      "image_name": "12b2042218a261bc.jpg",
+      "prediction": "there is a watch that is sitting on top of a book",
+      "raw_prediction": "",
+      "prediction_before_cleanup": ":",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"SUBER\", position=center; [2] text=\"Oyster watches have been official\", position=bottom-left; [3] text=\"ment on rugged Himalayan expeditions\", position=bottom-left. Caption:",
+      "ocr_texts": [
+        "SUBER",
+        "Oyster watches have been official",
+        "ment on rugged Himalayan expeditions"
+      ],
+      "references": [
+        "Silver and black Rolex watch on top of a book.",
+        "Black and silver watch that has the word ROLEX on the face.",
+        "A silver Rolex watch laying on a watch ad.",
+        "A silver Rolex brand watch with a black face.",
+        "A black and silver watch that says Rolex on the face of it."
+      ]
+    },
+    "ad5781b6c1545384": {
+      "image_id": "ad5781b6c1545384",
+      "image_name": "ad5781b6c1545384.jpg",
+      "prediction": "there are two boxers fighting in a boxing ring with each other",
+      "raw_prediction": "",
+      "prediction_before_cleanup": ":?",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"DR\", position=middle-left; [2] text=\"TWINS\", position=bottom-right. Caption:",
+      "ocr_texts": [
+        "DR",
+        "TWINS"
+      ],
+      "references": [
+        "Two men are boxing and one guy has blue shorts from TWINS SPECIAL brand.",
+        "Two men are boxing and one man's shorts read \"TWINS.\"",
+        "Two boxers in the heat of battle, one of whom is wearing TWINS Special shorts.",
+        "a man wearing Twins shorts in a boxing game",
+        "A boxer is wearing shorts that say Twins on the waistband."
+      ]
+    },
+    "f77ae0bc1eb9aaba": {
+      "image_id": "f77ae0bc1eb9aaba",
+      "image_name": "f77ae0bc1eb9aaba.jpg",
+      "prediction": "there are two books that are on display in a room",
+      "raw_prediction": "",
+      "prediction_before_cleanup": ":",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"750L$\", position=top-center; [2] text=\"6250L$\", position=top-right; [3] text=\"and\", position=bottom-center. Caption:",
+      "ocr_texts": [
+        "750L$",
+        "6250L$",
+        "and"
+      ],
+      "references": [
+        "A real life and virtual edition of Play Money",
+        "Box which says Play Money and says virtual Edition.",
+        "a play money book that is among other ones",
+        "The book Play Money is being offered in just the virtual addition or the real and virtual edition for two different prices.",
+        "A display that is showing both the RL edition and virtual edition of the book Play Money."
+      ]
+    },
+    "c30804d873987754": {
+      "image_id": "c30804d873987754",
+      "image_name": "c30804d873987754.jpg",
+      "prediction": "there is a laptop computer that is open on a white surface",
+      "raw_prediction": "tosnib",
+      "prediction_before_cleanup": ": tosnib",
+      "fallback_used": true,
+      "fallback_reason": "too_short",
+      "prompt": "OCR in reading order: [1] text=\"TOSNIBA\", position=center. Caption:",
+      "ocr_texts": [
+        "TOSNIBA"
+      ],
+      "references": [
+        "A Toshiba laptop is open and displays a picture of a green island surrounded by sapphire blue waters.",
+        "A toshiba laptop open with scenery of an island on the monitor.",
+        "a toshiba laptop with a home screen of an island",
+        "a Toshiba computer that has the screen on",
+        "The desktop image of a Toshiba laptop features an island and the ocean."
+      ]
+    },
+    "fbac42c3a2ee2a21": {
+      "image_id": "fbac42c3a2ee2a21",
+      "image_name": "fbac42c3a2ee2a21.jpg",
+      "prediction": "there is a bottle of wine that is sitting on a table",
+      "raw_prediction": "",
+      "prediction_before_cleanup": ":",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"TROUBLE\", position=bottom-center; [2] text=\"DOUBLELOVE\", position=bottom-center. Caption:",
+      "ocr_texts": [
+        "TROUBLE",
+        "DOUBLELOVE"
+      ],
+      "references": [
+        "A bottle of Double Love Trouble wine has cartoon women on it.",
+        "A bottle of Double Love Trouble Wine has a blue cap.",
+        "A bottle of Double Love Trouble wine with two women on the label.",
+        "the words double love are on a bottle",
+        "A bottle of wine called Double Love Trouble."
+      ]
+    },
+    "015fc2723bbb4488": {
+      "image_id": "015fc2723bbb4488",
+      "image_name": "015fc2723bbb4488.jpg",
+      "prediction": "bottles of pepsi are lined up on a shelf in a store",
+      "raw_prediction": "",
+      "prediction_before_cleanup": ":",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"diet\", position=center; [2] text=\"calories\", position=bottom-center; [3] text=\"zero\", position=bottom-center. Caption:",
+      "ocr_texts": [
+        "diet",
+        "calories",
+        "zero"
+      ],
+      "references": [
+        "Bunch of bottles of pepsi on a rack in a store",
+        "Five different varieties of Pepsi are displayed on a store shelf.",
+        "Pepsi shows several different brands of soda that have no caffeine.",
+        "Soda bottles next to one another with one that says PEPSI.",
+        "A row of bottles on a shelf say diet pepsi and pepsi max."
+      ]
+    },
+    "c9ec14611c1b5e46": {
+      "image_id": "c9ec14611c1b5e46",
+      "image_name": "c9ec14611c1b5e46.jpg",
+      "prediction": "several people sitting at a table with microphones in front of them",
+      "raw_prediction": "",
+      "prediction_before_cleanup": ":",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"HATTE\", position=top-right; [2] text=\"NOW\", position=top-right; [3] text=\"mozaic\", position=top-right. Caption:",
+      "ocr_texts": [
+        "HATTE",
+        "NOW",
+        "mozaic"
+      ],
+      "references": [
+        "People sitting in front of a sign that says Phone is silent.",
+        "Bali Advertiser is one of the media partners of this conference.",
+        "A panel of speakers with a banner behind them featuring sponsors such as Bali Daily, and Mozaic among others.",
+        "people on a panel discussion talk in front of ads for Alila and Mansion",
+        "A sign behind people sitting at a table with microphones says COMMUNITY SPONSOR."
+      ]
+    },
+    "a3f1fe4ebd510d4e": {
+      "image_id": "a3f1fe4ebd510d4e",
+      "image_name": "a3f1fe4ebd510d4e.jpg",
+      "prediction": "this is an image of a laptop screen with a message on it",
+      "raw_prediction": "",
+      "prediction_before_cleanup": "",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"Go Back\", position=middle-left; [2] text=\"Continue\", position=center; [3] text=\"MacBook\", position=middle-left. Caption:",
+      "ocr_texts": [
+        "Go Back",
+        "Continue",
+        "MacBook"
+      ],
+      "references": [
+        "A MacBook is showing open to a screen that says, 'Canadian English'.",
+        "the word MacBook is on a laptop with the ground under it",
+        "Computer screen that says \"Select\" on it and has a button as well.",
+        "Laptop screen for a Macbook showing a screen that lets you select something.",
+        "A Macbook is open and has a setup page on the screen asking the user to choose a language."
+      ]
+    },
+    "ea36655fdf84f6e6": {
+      "image_id": "ea36655fdf84f6e6",
+      "image_name": "ea36655fdf84f6e6.jpg",
+      "prediction": "there is a comic book page with a picture of a man and a woman",
+      "raw_prediction": "",
+      "prediction_before_cleanup": "",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"FEW DAYS SINCE OUR\", position=middle-right; [2] text=\"LIVES BECAME INTER-\", position=middle-right; [3] text=\"TWINED...\", position=middle-right. Caption:",
+      "ocr_texts": [
+        "FEW DAYS SINCE OUR",
+        "LIVES BECAME INTER-",
+        "TWINED..."
+      ],
+      "references": [
+        "A close up view of a comic strip page with the caption \"In the fleeting few days since out lives became inter-twined.\"",
+        "Two superheroes whose lives have been intertwined only for a few days, are kissing.",
+        "Comic book showing two people kissing and says the word \"Intertwined\".",
+        "A comic book page has text about fleeting days.",
+        "the word fleeting that is on a comic"
+      ]
+    },
+    "88862c0e1ee73585": {
+      "image_id": "88862c0e1ee73585",
+      "image_name": "88862c0e1ee73585.jpg",
+      "prediction": "there is a bottle of wine sitting on a table with a plaid tablecloth",
+      "raw_prediction": "",
+      "prediction_before_cleanup": "",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"Tongue River Winery\", position=center; [2] text=\"Deep Purple\", position=center; [3] text=\"Produced and bottled by\", position=bottom-center. Caption:",
+      "ocr_texts": [
+        "Tongue River Winery",
+        "Deep Purple",
+        "Produced and bottled by"
+      ],
+      "references": [
+        "A bottle of \"Deep Purple\" wine is on a red tablecloth.",
+        "A dark glass bottle of Deep Purple wine",
+        "A bottle of Deep Purple wine from the Tongue River Winery.",
+        "a bottle of deep purple red wine on a red and black flannel blanket",
+        "A bottle of Deep Purple wine sits on a red plaid cloth."
+      ]
+    },
+    "dbedbdc186534c76": {
+      "image_id": "dbedbdc186534c76",
+      "image_name": "dbedbdc186534c76.jpg",
+      "prediction": "there is a person holding a glass of beer in their hand",
+      "raw_prediction": "right?",
+      "prediction_before_cleanup": "right?",
+      "fallback_used": true,
+      "fallback_reason": "too_short",
+      "prompt": "OCR in reading order: [1] text=\"Ottakringer\", position=middle-left. Caption:",
+      "ocr_texts": [
+        "Ottakringer"
+      ],
+      "references": [
+        "A person is holding a big glass of Ottakringer beer up against a mountain picture.",
+        "the word ottakringer that is on a glass",
+        "beer inside a ottakringer glass held up against the mountain range",
+        "A hand holds up Ottakringer glass of beer on the top of the mountain.",
+        "The glass with the number 1837 written on it."
+      ]
+    },
+    "a4dfd4dbffa11503": {
+      "image_id": "a4dfd4dbffa11503",
+      "image_name": "a4dfd4dbffa11503.jpg",
+      "prediction": "a baseball player throwing a pitch in front of a crowd",
+      "raw_prediction": "a baseball player throwing a pitch in front of a crowd",
+      "prediction_before_cleanup": "a baseball player throwing a pitch in front of a crowd",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "Caption:",
+      "ocr_texts": [],
+      "references": [
+        "Baseball player wearing number 14 standing on the base.",
+        "Two baseball players take part in the game in front of the DOdgers dug out which is sponsored by New Era as a large crowd looks on.",
+        "A sports game and a man in a number 14 shirt.",
+        "Two baseball players dressed in white uniforms with number 14 on one of the players shirt.",
+        "two dodgers baseball players playing on the field"
+      ]
+    },
+    "931bb75b8740ae93": {
+      "image_id": "931bb75b8740ae93",
+      "image_name": "931bb75b8740ae93.jpg",
+      "prediction": "there is a box of electronic equipment sitting on a table",
+      "raw_prediction": "",
+      "prediction_before_cleanup": "",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"settings\", position=middle-left; [2] text=\"High speed drivers included\", position=middle-left; [3] text=\"Turbo\", position=middle-right. Caption:",
+      "ocr_texts": [
+        "settings",
+        "High speed drivers included",
+        "Turbo"
+      ],
+      "references": [
+        "A box for a computer card called the Turbo 46c750.",
+        "the word turbo that is on a blue box",
+        "the word turbo that is on a blue background",
+        "A computer part box says Turbo 16C750 serial card.",
+        "A box for a turbo 16C750 serial card."
+      ]
+    },
+    "2edfe070fbbce327": {
+      "image_id": "2edfe070fbbce327",
+      "image_name": "2edfe070fbbce327.jpg",
+      "prediction": "there is a bottle of beer next to a glass of beer",
+      "raw_prediction": "",
+      "prediction_before_cleanup": "",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"Weihenstephan\", position=top-left; [2] text=\"slumbrew\", position=middle-right; [3] text=\"Happy-Sel\", position=bottom-right. Caption:",
+      "ocr_texts": [
+        "Weihenstephan",
+        "slumbrew",
+        "Happy-Sel"
+      ],
+      "references": [
+        "Slumbrew bottle with a brown meditating man sitting lotus next to a poured full beer glass.",
+        "Bottle of slumbrew happy sol beer next to a glass full of beer",
+        "A glass full with beer and a beer bottle next to it that says Happy Sol on the bottom.",
+        "A bottle of beer with slumbrew and happy sol on the label and a glass of orange liquid.",
+        "A bottle of Sunbrew Happy Sol next to a full glass."
+      ]
+    },
+    "07b6a08b4f48ff23": {
+      "image_id": "07b6a08b4f48ff23",
+      "image_name": "07b6a08b4f48ff23.jpg",
+      "prediction": "there are three iphones sitting next to each other on a desk",
+      "raw_prediction": "",
+      "prediction_before_cleanup": "",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"Photos\", position=center; [2] text=\"Reeder\", position=bottom-left; [3] text=\"Foursquare\", position=bottom-right. Caption:",
+      "ocr_texts": [
+        "Photos",
+        "Reeder",
+        "Foursquare"
+      ],
+      "references": [
+        "Three Iphones are propped up next to each other and each have the time \"14:44\" at the top of the screens.",
+        "Three phones next to one another with one that says the time is 14:44.",
+        "three different sized white iphones with the middle one having 1 new mail message",
+        "many phones with one that has mail on it",
+        "Three phones side by side with one of the phones showing the time at 14:44."
+      ]
+    },
+    "16c12e0d27099899": {
+      "image_id": "16c12e0d27099899",
+      "image_name": "16c12e0d27099899.jpg",
+      "prediction": "this is an image of a bottle of milk on a table",
+      "raw_prediction": "",
+      "prediction_before_cleanup": "",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"HIRTH BROS\", position=center; [2] text=\"-DAIRY-\", position=bottom-center; [3] text=\"ANN ARBOR. MICH.\", position=bottom-center. Caption:",
+      "ocr_texts": [
+        "HIRTH BROS",
+        "-DAIRY-",
+        "ANN ARBOR. MICH."
+      ],
+      "references": [
+        "Clear bottle that says \"Ann Arbor, Mich\" in red.",
+        "a glass bottle with orange labeled words that say 'hirth bros dairy ann arbor, mich.'",
+        "a dairy item that has some liquid in it",
+        "A milk bottle displays the name of a dairy in Ann Arbor, Michigan.",
+        "A glass that says Hirth Broes dairy on the side."
+      ]
+    },
+    "1c43f6087c64dd3a": {
+      "image_id": "1c43f6087c64dd3a",
+      "image_name": "1c43f6087c64dd3a.jpg",
+      "prediction": "this is an image of the inside of a store with many items",
+      "raw_prediction": "]",
+      "prediction_before_cleanup": "]",
+      "fallback_used": true,
+      "fallback_reason": "too_short",
+      "prompt": "OCR in reading order: [1] text=\"be\", position=top-right; [2] text=\"new\", position=top-center; [3] text=\"greeting cards\", position=top-right. Caption:",
+      "ocr_texts": [
+        "be",
+        "new",
+        "greeting cards"
+      ],
+      "references": [
+        "A sign from the ceiling designates the greeting cards section.",
+        "a party supplies label that is in the store",
+        "A store has an aisle with fans in front it and a sign above that says new at Kmart.",
+        "A blue sign hanging from the ceiling says that something is new in this store.",
+        "the word cards can be seen above the store"
+      ]
+    },
+    "8a0f072b70206a27": {
+      "image_id": "8a0f072b70206a27",
+      "image_name": "8a0f072b70206a27.jpg",
+      "prediction": "this is a picture of a storefront on a city street",
+      "raw_prediction": "",
+      "prediction_before_cleanup": "",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"Perez\", position=top-left; [2] text=\"Een wereldnaam in tapijten sinds 1919\", position=top-center; [3] text=\"KORTINGEN50%-70%\", position=center. Caption:",
+      "ocr_texts": [
+        "Perez",
+        "Een wereldnaam in tapijten sinds 1919",
+        "KORTINGEN50%-70%"
+      ],
+      "references": [
+        "A storefront of Perez with window decals written in a foreign language.",
+        "An exterior shot of a German shop called Perez.",
+        "the word perez is on the front of a building",
+        "store called perez with a pink advertising something for 50%-70%",
+        "Store front with yellow letters that say PEREZ."
+      ]
+    },
+    "26b61c42bfb9d9bc": {
+      "image_id": "26b61c42bfb9d9bc",
+      "image_name": "26b61c42bfb9d9bc.jpg",
+      "prediction": "there is a blue mug that has a design on it",
+      "raw_prediction": "",
+      "prediction_before_cleanup": "",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"DAYTONA BEACH. FLA.\", position=center. Caption:",
+      "ocr_texts": [
+        "DAYTONA BEACH. FLA."
+      ],
+      "references": [
+        "A blue mug says Daytona Beach, Fla and is on a white background.",
+        "A  souvenir Tiki mug with etchings from Daytona beach FL",
+        "Blue cup that has the word \"Daytona Beach\" on it.",
+        "A ceramic mug that says \"Daytona Beach\" has patterns carved into it.",
+        "A blue ceramic mug has Daytona Beach written in the center."
+      ]
+    },
+    "125ddf42c7cbaa79": {
+      "image_id": "125ddf42c7cbaa79",
+      "image_name": "125ddf42c7cbaa79.jpg",
+      "prediction": "there is a close up of a htc phone on a table",
+      "raw_prediction": "right?",
+      "prediction_before_cleanup": "right?",
+      "fallback_used": true,
+      "fallback_reason": "too_short",
+      "prompt": "OCR in reading order: [1] text=\"htc\", position=bottom-left. Caption:",
+      "ocr_texts": [
+        "htc"
+      ],
+      "references": [
+        "An HTC brand cell phone laying face down on a wooden table.",
+        "The back of a phone displaying the letters HTC",
+        "A silver phone that says HTC is face down on a wooden table.",
+        "Silver phone that says HTC on the back.",
+        "A grey cell phone facing down that has the name HTC written on it."
+      ]
+    },
+    "28c7083ce0f7608f": {
+      "image_id": "28c7083ce0f7608f",
+      "image_name": "28c7083ce0f7608f.jpg",
+      "prediction": "this is an image of a measuring cup and a measuring spoon on a table",
+      "raw_prediction": "",
+      "prediction_before_cleanup": "",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"Cups\", position=top-right; [2] text=\"TSP\", position=center; [3] text=\"Cappuccino\", position=middle-left. Caption:",
+      "ocr_texts": [
+        "Cups",
+        "TSP",
+        "Cappuccino"
+      ],
+      "references": [
+        "A pitcher with measurements on it sitting on a coffee placemat",
+        "large clear measuring cup with a blue lid on background that mentions coffee and cappuccino and has photos",
+        "Measuring cups on top of a peice of paper that has cappuccino and coffee written on it.",
+        "A paper placemat has the words coffee and cappuccino repeated again and again in different font styles.",
+        "A measuring jug and small container which has TSP written on it."
+      ]
+    },
+    "c9271675f8fd3b88": {
+      "image_id": "c9271675f8fd3b88",
+      "image_name": "c9271675f8fd3b88.jpg",
+      "prediction": "there is a book sitting on top of a desk next to a keyboard",
+      "raw_prediction": "",
+      "prediction_before_cleanup": "",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"Neither\", position=middle-right; [2] text=\"A biblical theology of possessions\", position=middle-right; [3] text=\"Riches\", position=middle-right. Caption:",
+      "ocr_texts": [
+        "Neither",
+        "A biblical theology of possessions",
+        "Riches"
+      ],
+      "references": [
+        "A book titled \"Neither Poverty nor Riches\" sits atop a black computer keyboard with other book and papers scattered about.",
+        "A book called Neither poverty nor riches on top of a keyboard.",
+        "A book titled Neither Poverty nor Riches lies on a keyboard.",
+        "Gray book titled \"Neither poverty nor riches\" by a keyboard.",
+        "Neither Poverty nor Riches book laying on a keyboard."
+      ]
+    },
+    "c2324e4b92563f9a": {
+      "image_id": "c2324e4b92563f9a",
+      "image_name": "c2324e4b92563f9a.jpg",
+      "prediction": "there is a close up of an open book on a table",
+      "raw_prediction": "",
+      "prediction_before_cleanup": "",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"with\", position=top-left; [2] text=\"was about £23m.\", position=top-left; [3] text=\"back by the dominance of\", position=top-right. Caption:",
+      "ocr_texts": [
+        "with",
+        "was about £23m.",
+        "back by the dominance of"
+      ],
+      "references": [
+        "A magazine is open to a clip entitled \"Stupid email of the week\".",
+        "a open book with topics including How Privacy Works, Stupid Email of the Week, and National Treasures.",
+        "a paper with National Treasures written in it",
+        "A printed newspaper contains many short stories, including \"stupid email of the week\"",
+        "the word IT that is on a white page"
+      ]
+    },
+    "1e829ff28332f23c": {
+      "image_id": "1e829ff28332f23c",
+      "image_name": "1e829ff28332f23c.jpg",
+      "prediction": "there is a road sign that says pedestrians crossing on the side of the road",
+      "raw_prediction": "##02",
+      "prediction_before_cleanup": "##02",
+      "fallback_used": true,
+      "fallback_reason": "too_short",
+      "prompt": "OCR in reading order: [1] text=\"Pedestrians\", position=bottom-center; [2] text=\"crossing\", position=bottom-center. Caption:",
+      "ocr_texts": [
+        "Pedestrians",
+        "crossing"
+      ],
+      "references": [
+        "A yellow sign warms of possible Pedestrian crossings.",
+        "A yellow sign says Pedestrians crossing and a forest is behind it.",
+        "a pedestrians crossing sign that is outside in day",
+        "a pedestrians crossing sign that is outside in daytime",
+        "Sign with an exclamation mark and says Pedestrians crossing."
+      ]
+    },
+    "8f57ce71836fef2d": {
+      "image_id": "8f57ce71836fef2d",
+      "image_name": "8f57ce71836fef2d.jpg",
+      "prediction": "several bottles of alcohol are lined up on a counter top",
+      "raw_prediction": "",
+      "prediction_before_cleanup": "",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"NO SMOKING\", position=middle-right; [2] text=\"Croft\", position=center; [3] text=\"HARVEYS\", position=center. Caption:",
+      "ocr_texts": [
+        "NO SMOKING",
+        "Croft",
+        "HARVEYS"
+      ],
+      "references": [
+        "Four bottles of alcohol including a bottle of Croft's sherry are lined up on a countertop.",
+        "Four alcohol bottles on a granite bartop, labeled Black Bottle, Croft, Harveys.",
+        "a bottle that has the word croft on it",
+        "Several bottles, one of which has the word Croft on it.",
+        "A row of liquor bottles are on a counter and one of them says Croft."
+      ]
+    },
+    "f692dc5bea9a6b33": {
+      "image_id": "f692dc5bea9a6b33",
+      "image_name": "f692dc5bea9a6b33.jpg",
+      "prediction": "this is a picture of a bible sitting on top of a table",
+      "raw_prediction": "]",
+      "prediction_before_cleanup": "]",
+      "fallback_used": true,
+      "fallback_reason": "too_short",
+      "prompt": "OCR in reading order: [1] text=\"The\", position=top-left; [2] text=\"BIBLE\", position=middle-left; [3] text=\"HARDCOVER\", position=bottom-center. Caption:",
+      "ocr_texts": [
+        "The",
+        "BIBLE",
+        "HARDCOVER"
+      ],
+      "references": [
+        "A box containing The Holy Bible's 1611 edition.",
+        "A copy of the 1611 edition of the Bible",
+        "the Holy Bible is on a brown table",
+        "Box for a book that says \"The Holy Bible\" on it.",
+        "The Holy Bible 16th Edition, which is the King James Version laying down on a wooden table."
+      ]
+    },
+    "c6d9a9a9344e104e": {
+      "image_id": "c6d9a9a9344e104e",
+      "image_name": "c6d9a9a9344e104e.jpg",
+      "prediction": "several bottles of wine are lined up on a table",
+      "raw_prediction": "",
+      "prediction_before_cleanup": "",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"HAWK'S\", position=center; [2] text=\"SHADOW\", position=center; [3] text=\"HSV\", position=center. Caption:",
+      "ocr_texts": [
+        "HAWK'S",
+        "SHADOW",
+        "HSV"
+      ],
+      "references": [
+        "The bottle of wine next to each other and the middle bottle is called HSV.",
+        "the letters HSV are on a bottle of something",
+        "A bottle of Hawk's Shadow wine called HSV.",
+        "a wine bottle that is labeled 'hawk's shadow hsv 2011 estate'",
+        "A row of wine bottles say Hawk's Shadow HSV 2011 Estate."
+      ]
+    },
+    "589173c36b15bb8f": {
+      "image_id": "589173c36b15bb8f",
+      "image_name": "589173c36b15bb8f.jpg",
+      "prediction": "there is a bottle of beer that is sitting on a table",
+      "raw_prediction": "",
+      "prediction_before_cleanup": "",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"Dubbel IPA\", position=center; [2] text=\"EXTRASTORHUMLEAR\", position=center; [3] text=\"UNASHAMNSANGBRYGGER\", position=bottom-center. Caption:",
+      "ocr_texts": [
+        "Dubbel IPA",
+        "EXTRASTORHUMLEAR",
+        "UNASHAMNSANGBRYGGER"
+      ],
+      "references": [
+        "A bottle of Dubbel IPA has a green label and sits on a wooden table.",
+        "A beer bottle that says Dubbel IPA is on a wooden table.",
+        "A bottle of beer has a label reading Dragets Dubbel IPA.",
+        "A bottle of beer contains IPA on its turquoise colored label.",
+        "A bottle of Dragets Kano Dubbel IPA with a green label."
+      ]
+    },
+    "e90a89c5d4a0779e": {
+      "image_id": "e90a89c5d4a0779e",
+      "image_name": "e90a89c5d4a0779e.jpg",
+      "prediction": "there are many dvd's on the shelves in the room",
+      "raw_prediction": "",
+      "prediction_before_cleanup": "",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"ERSON\", position=top-center; [2] text=\"action\", position=bottom-right; [3] text=\"LASTORDER\", position=bottom-right. Caption:",
+      "ocr_texts": [
+        "ERSON",
+        "action",
+        "LASTORDER"
+      ],
+      "references": [
+        "Several volumes of the Battle Angel Alita books sit lined up on shelves.",
+        "DVDs are lined up on a shelf including the Battle Angel Alita.",
+        "the numbers 1 to 5 that are on books",
+        "Several books are organized and neatly placed on a book shelf, including the complete series of Battle Angel Alita.",
+        "Many books and CDs sit on a shelf, one of which is Battle Angel Alita."
+      ]
+    },
+    "30e45da4d94b432d": {
+      "image_id": "30e45da4d94b432d",
+      "image_name": "30e45da4d94b432d.jpg",
+      "prediction": "several soccer players standing on a field during a game",
+      "raw_prediction": "right??",
+      "prediction_before_cleanup": "right??",
+      "fallback_used": true,
+      "fallback_reason": "too_short",
+      "prompt": "OCR in reading order: [1] text=\"arp\", position=middle-left. Caption:",
+      "ocr_texts": [
+        "arp"
+      ],
+      "references": [
+        "A man wearing a Caliente soccer jersey is walking on the field with men in suits.",
+        "Player number 9 wears a yellow vest as he walks with his teammates.",
+        "Three members of a football team with their coach and manager wearing jerseys 8, 15 and 18.",
+        "Sports players are on the field and one has the number 18 on his shorts.",
+        "the letters ar reside on the blue ad behind the players"
+      ]
+    },
+    "8b18730da2ae509d": {
+      "image_id": "8b18730da2ae509d",
+      "image_name": "8b18730da2ae509d.jpg",
+      "prediction": "this is a picture of a television and a radio in a room",
+      "raw_prediction": "",
+      "prediction_before_cleanup": "?",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"RECORDS\", position=middle-left; [2] text=\"ATTACK\", position=middle-left; [3] text=\"METER\", position=bottom-right. Caption:",
+      "ocr_texts": [
+        "RECORDS",
+        "ATTACK",
+        "METER"
+      ],
+      "references": [
+        "A set of audio equipment surrounds a Flatron monitor.",
+        "Screen showing a bottle and the word FLATRON on the side.",
+        "A dial on an electronic device has \"attack\" between three and five.",
+        "a wall of posters and bumper stickers for s oui oui records",
+        "Large radio box with the words Attack and Meter on it."
+      ]
+    },
+    "0927336eea258d3e": {
+      "image_id": "0927336eea258d3e",
+      "image_name": "0927336eea258d3e.jpg",
+      "prediction": "boxes of lunchboxs are stacked on a pallet in a store",
+      "raw_prediction": "",
+      "prediction_before_cleanup": "caption :",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"Price\", position=top-left; [2] text=\"LUNCHBOX\", position=top-center; [3] text=\"FAVORITE!\", position=top-center. Caption:",
+      "ocr_texts": [
+        "Price",
+        "LUNCHBOX",
+        "FAVORITE!"
+      ],
+      "references": [
+        "A display of pringles stix in a grocery store",
+        "A large display of assorted Pringles Stix in a store.",
+        "red and yellow store display of stix lunchbox favorite!",
+        "the word lunchbox that is on an orange stand",
+        "A grocery store display is full of Stix, which are a lunchbox favorite."
+      ]
+    },
+    "059d35bacca0bea4": {
+      "image_id": "059d35bacca0bea4",
+      "image_name": "059d35bacca0bea4.jpg",
+      "prediction": "there is a sign that says motor cars on the side of a building",
+      "raw_prediction": "",
+      "prediction_before_cleanup": "caption :",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"ESC\", position=bottom-right; [2] text=\"INST\", position=bottom-right; [3] text=\"SHEL\", position=bottom-right. Caption:",
+      "ocr_texts": [
+        "ESC",
+        "INST",
+        "SHEL"
+      ],
+      "references": [
+        "TWO GRAY SWINGING DOORS AT THE ENTRANCE OF MOTOR KARS",
+        "A set of grey double doors are under a sign that says Motor Kars Tire & Auto Care.",
+        "A sign over a set of double doors reads Motor Kars Tire & Auto Care.",
+        "the words motor kars is found above some double doors",
+        "the word motor can be seen above the double doors in the store"
+      ]
+    },
+    "eb38600d8a5ade9a": {
+      "image_id": "eb38600d8a5ade9a",
+      "image_name": "eb38600d8a5ade9a.jpg",
+      "prediction": "this is an image of a living room with toys and a tv",
+      "raw_prediction": "",
+      "prediction_before_cleanup": "caption :",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"details\", position=top-left. Caption:",
+      "ocr_texts": [
+        "details"
+      ],
+      "references": [
+        "A room includes a television and children's toys, and the word \"details\" is in the upper left corner.",
+        "A cluttered room with the word details in the corner",
+        "A very tidy children's room with a Samsung TV as the centerpiece being advertised by details.",
+        "A purple room with a television and children's toys, and the word \"details\" is in the upper left corner.",
+        "A room filled with lots of toys with the graphic details on the upper left of the screen"
+      ]
+    },
+    "0894dfcf5b32a4be": {
+      "image_id": "0894dfcf5b32a4be",
+      "image_name": "0894dfcf5b32a4be.jpg",
+      "prediction": "this is an image of a close up of a cell phone",
+      "raw_prediction": "",
+      "prediction_before_cleanup": "caption :",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"MEGA\", position=top-center; [2] text=\"doubleplay\", position=center; [3] text=\"DLG\", position=bottom-center. Caption:",
+      "ocr_texts": [
+        "MEGA",
+        "doubleplay",
+        "DLG"
+      ],
+      "references": [
+        "Double play LG black cellphone showing the back cover and camera",
+        "A black LG doubleplay device against a white backdrop.",
+        "A silver and grey LG doubleplay phone with a camera.",
+        "An LG doubleplay smartphone with a 5 megapixel camera",
+        "the letters LG are on the silver part of the phone"
+      ]
+    },
+    "325517b1f132e195": {
+      "image_id": "325517b1f132e195",
+      "image_name": "325517b1f132e195.jpg",
+      "prediction": "there is a woman that is standing at a podium giving a presentation",
+      "raw_prediction": "",
+      "prediction_before_cleanup": "caption :",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"Corinne Lepage\", position=top-center; [2] text=\"-Cap 21-\", position=top-center. Caption:",
+      "ocr_texts": [
+        "Corinne Lepage",
+        "-Cap 21-"
+      ],
+      "references": [
+        "A woman named Corinne Lepage gives a speech on a lit stage.",
+        "A woman named Corinne Lepage giving a lecture on stage.",
+        "Corrine Lepage is showing a slideshow during a presentation.",
+        "A woman named Connie Lepage gives a speech on a stage.",
+        "a lady is speaking at a podium in front of a screen with the name Connie on it"
+      ]
+    },
+    "08a649660a0306c3": {
+      "image_id": "08a649660a0306c3",
+      "image_name": "08a649660a0306c3.jpg",
+      "prediction": "this is a close up of a watch on a green surface",
+      "raw_prediction": "",
+      "prediction_before_cleanup": "caption :",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"OYSTER PERPETJAL\", position=center; [2] text=\"ROLEX\", position=center; [3] text=\"PRECISION\", position=center. Caption:",
+      "ocr_texts": [
+        "OYSTER PERPETJAL",
+        "ROLEX",
+        "PRECISION"
+      ],
+      "references": [
+        "A Rolex oyster perpetual Air King style watch without the band.",
+        "A Rolex oyster perpetual Air King on a green surface.",
+        "Face of a watch which shows a crown and the word ROLEX.",
+        "The date on the watch on the lower right reads 03032015",
+        "A classic Rolex Oyster Perpetual Air King wristwatch."
+      ]
+    },
+    "2b538a43dd933fc1": {
+      "image_id": "2b538a43dd933fc1",
+      "image_name": "2b538a43dd933fc1.jpg",
+      "prediction": "there is a bottle of beer sitting on a counter next to a spoon",
+      "raw_prediction": "",
+      "prediction_before_cleanup": "caption :",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"NINK\", position=top-left; [2] text=\"THE\", position=top-right; [3] text=\"ALE\", position=bottom-center. Caption:",
+      "ocr_texts": [
+        "NINK",
+        "THE",
+        "ALE"
+      ],
+      "references": [
+        "A few beers sitting on a kitchen counter one of them Stone IPA.",
+        "A bottle of Sublimely Self-Righteous Ale with a man with horns and wings on the label.",
+        "Bottle of alcohol showing a monster and the words\"Self-Righteous\".",
+        "the word self is on the bottle that says sublimely",
+        "A bottle of beer that says Sublimely SELF-RIGHTEOUS on the label"
+      ]
+    },
+    "62c415e7266fd14b": {
+      "image_id": "62c415e7266fd14b",
+      "image_name": "62c415e7266fd14b.jpg",
+      "prediction": "there is a shelf full of baby food and drinks in a store",
+      "raw_prediction": "",
+      "prediction_before_cleanup": "caption :",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"TANG\", position=top-left; [2] text=\"NAN\", position=center; [3] text=\"LACTOGEN\", position=center. Caption:",
+      "ocr_texts": [
+        "TANG",
+        "NAN",
+        "LACTOGEN"
+      ],
+      "references": [
+        "A store asile with several products such as KLIM and NAN by Nestle.",
+        "many boxes of food items with infacare on them",
+        "A shelf in a store has drinks like Tang and Tru Lem above two shelves of baby products like Nan, Klim and Infacare.",
+        "baby products by nan, infacare and klim on a store shelf",
+        "a store shelf holds many items inclusing Nan"
+      ]
+    },
+    "59ed3cbd7abaffc5": {
+      "image_id": "59ed3cbd7abaffc5",
+      "image_name": "59ed3cbd7abaffc5.jpg",
+      "prediction": "there are many bottles of alcohol sitting on a bar counter",
+      "raw_prediction": "]",
+      "prediction_before_cleanup": "]",
+      "fallback_used": true,
+      "fallback_reason": "too_short",
+      "prompt": "OCR in reading order: [1] text=\"COMFORT\", position=bottom-left; [2] text=\"KNOB\", position=bottom-center; [3] text=\"CREEK\", position=bottom-right. Caption:",
+      "ocr_texts": [
+        "COMFORT",
+        "KNOB",
+        "CREEK"
+      ],
+      "references": [
+        "Many bottles of hard liquor are on a shelf, Crown Royal,Southern Comfort, and Maker's Mark are some of the liquor names printed on the bottles.",
+        "Several bottles of liquor are displayed, including Maker's Mark Whisky, Knob Creek, Crown Royal and Southern Comfort.",
+        "Several bottles of alcohol including a bottle of Knob Creek bourbon whiskey.",
+        "collection of liquor including a bottle of Knob Creek whiskey",
+        "the word knob is on a bottle of alcohol"
+      ]
+    },
+    "0c7213bc3ba24e4e": {
+      "image_id": "0c7213bc3ba24e4e",
+      "image_name": "0c7213bc3ba24e4e.jpg",
+      "prediction": "this is new york's most exciting stairwell",
+      "raw_prediction": "",
+      "prediction_before_cleanup": "",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"THIS\", position=top-center; [2] text=\"NEWYORK'S\", position=center; [3] text=\"MOST\", position=center. Caption:",
+      "ocr_texts": [
+        "THIS",
+        "NEWYORK'S",
+        "MOST"
+      ],
+      "references": [
+        "Inside of a stairwell there is sign stating that it is New York's most exciting stairwell.",
+        "A sign on a door indicates it's for the most exciting stairwell in New York.",
+        "A door has black letters on it that say This Is New York's Most Exciting Stairwell.",
+        "Sign on a wall saying \"This is New York's most exciting stairwell\".",
+        "A sign on a door for an exciting stairwell."
+      ]
+    },
+    "cd3f9f7c7ccf7552": {
+      "image_id": "cd3f9f7c7ccf7552",
+      "image_name": "cd3f9f7c7ccf7552.jpg",
+      "prediction": "there is a display of posters on the wall of a museum",
+      "raw_prediction": "]",
+      "prediction_before_cleanup": "]",
+      "fallback_used": true,
+      "fallback_reason": "too_short",
+      "prompt": "OCR in reading order: [1] text=\"JAPAN\", position=center; [2] text=\"CAUGHT IN THE\", position=center; [3] text=\"SOLLY!\", position=bottom-center. Caption:",
+      "ocr_texts": [
+        "JAPAN",
+        "CAUGHT IN THE",
+        "SOLLY!"
+      ],
+      "references": [
+        "A cover with \"Made in Japan\" written on it.",
+        "Poster that says \"Made in Japan\" on it.",
+        "Red and orange poster that says \"So Silly\" on it.",
+        "A poster has picture of a Japanese man on it and saying So Solly.",
+        "Made in Japan reads the advert on this poster."
+      ]
+    },
+    "151baa8554a73267": {
+      "image_id": "151baa8554a73267",
+      "image_name": "151baa8554a73267.jpg",
+      "prediction": "there is a trash can sitting on the sidewalk next to a pole",
+      "raw_prediction": "",
+      "prediction_before_cleanup": "",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"general\", position=middle-left; [2] text=\"litter\", position=middle-left; [3] text=\"ecycle here\", position=middle-right. Caption:",
+      "ocr_texts": [
+        "general",
+        "litter",
+        "ecycle here"
+      ],
+      "references": [
+        "Trash and recycle here cans on a city street, with a Coca-Cola bumper sticker stuck on it.",
+        "a litter bin with a sign advertising coca-cola on the bottom.",
+        "A trash bin has the Coca Cola logo on it.",
+        "a garbage bin for General Litter is next to a Recycle Here bin",
+        "A trashcan sits outside on a sidewalk and has a coca cola sticker on it."
+      ]
+    },
+    "ee223ca336449259": {
+      "image_id": "ee223ca336449259",
+      "image_name": "ee223ca336449259.jpg",
+      "prediction": "there is a man standing in front of a display of candy and candy bars",
+      "raw_prediction": "",
+      "prediction_before_cleanup": ":",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"FIREWORKS\", position=top-center; [2] text=\"Standard\", position=middle-left; [3] text=\"EWORKS\", position=middle-left. Caption:",
+      "ocr_texts": [
+        "FIREWORKS",
+        "Standard",
+        "EWORKS"
+      ],
+      "references": [
+        "A man holds a wooden box with crayons and other colored writing instruments and another box in front of him reads, \"Standard.\"",
+        "A large collection of  fireworks includes Bangers.",
+        "several Lion Fireworks are on display on a table",
+        "A box of fireworks is made by the Standard company.",
+        "the word works is on a frame next to others"
+      ]
+    },
+    "121d24793f0ef1fd": {
+      "image_id": "121d24793f0ef1fd",
+      "image_name": "121d24793f0ef1fd.jpg",
+      "prediction": "image of a steam engine train pulling into a station",
+      "raw_prediction": "image of a steam engine train pulling into a station",
+      "prediction_before_cleanup": ": image of a steam engine train pulling into a station",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "Caption:",
+      "ocr_texts": [],
+      "references": [
+        "Train No. 34007 slows down to park at a train station.",
+        "A green engine with number 34007 is pulling into a station",
+        "A train with the number 34007 on its front.",
+        "A train with the number 34007 on its front.",
+        "A train engine with the number 34007 on the front"
+      ]
+    },
+    "af1a0c51c806719c": {
+      "image_id": "af1a0c51c806719c",
+      "image_name": "af1a0c51c806719c.jpg",
+      "prediction": "a group of wine bottles and a glass on a table",
+      "raw_prediction": "a group of wine bottles and a glass on a table",
+      "prediction_before_cleanup": ": a group of wine bottles and a glass on a table",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "Caption:",
+      "ocr_texts": [],
+      "references": [
+        "the letter M that is on a glass item",
+        "M is shown on the side of the glass sitting in front of the bottles.",
+        "The letter M is on a glass in front of bottles.",
+        "Several bottles are lined up next to a glass with a big M on it.",
+        "A glass with a large M on it sits near several dark-colored bottles."
+      ]
+    },
+    "753b097c94a2fb4d": {
+      "image_id": "753b097c94a2fb4d",
+      "image_name": "753b097c94a2fb4d.jpg",
+      "prediction": "there is a cover of a magazine with a woman flying through the air",
+      "raw_prediction": "",
+      "prediction_before_cleanup": ":",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"ANC\", position=top-left; [2] text=\"MAR.\", position=top-left; [3] text=\"FEATURING\", position=bottom-left. Caption:",
+      "ocr_texts": [
+        "ANC",
+        "MAR.",
+        "FEATURING"
+      ],
+      "references": [
+        "A magazine for Startling Stories that cost twenty-five cents.",
+        "Book that contains a story about Startling and the lady is a witch",
+        "An issue of Startling Stories magazine that features the story The Lady is a Witch.",
+        "a magazine titled Startling Stories with a half naked witch on the front.",
+        "A copy of STARTLING STORIES contains a story about a witch."
+      ]
+    },
+    "747b11a93ff71751": {
+      "image_id": "747b11a93ff71751",
+      "image_name": "747b11a93ff71751.jpg",
+      "prediction": "there is a clock that is sitting next to a stack of books",
+      "raw_prediction": "",
+      "prediction_before_cleanup": ":",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"ID\", position=top-right; [2] text=\"Note\", position=top-right; [3] text=\"New\", position=bottom-center. Caption:",
+      "ocr_texts": [
+        "ID",
+        "Note",
+        "New"
+      ],
+      "references": [
+        "A graphic meant to depict how lawyers bill hours featuring a stack of law books, a timer, and billing tracker",
+        "Books stacked with a stop watch and time and billing note",
+        "Four books lie on their side on top of one another beside a stopwatch and a screengrab of a check list.",
+        "the word evidence is on the side of a book",
+        "Books stacked on top of one another with one that says EVIDENCE on top."
+      ]
+    },
+    "d0faf2e155330bdc": {
+      "image_id": "d0faf2e155330bdc",
+      "image_name": "d0faf2e155330bdc.jpg",
+      "prediction": "there is a street sign on a pole in front of some houses",
+      "raw_prediction": "",
+      "prediction_before_cleanup": ":",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"Humps\", position=center. Caption:",
+      "ocr_texts": [
+        "Humps"
+      ],
+      "references": [
+        "a traffic sign showing where to go to get to the humps",
+        "green sign pointing to humps in the road in front of row of buildings",
+        "Road bumps on either side of the sign.",
+        "a triangular sign with a symbol for humps with arrows",
+        "A road sign that is warning people that there are Humps."
+      ]
+    },
+    "a6ba8a7b7f10f515": {
+      "image_id": "a6ba8a7b7f10f515",
+      "image_name": "a6ba8a7b7f10f515.jpg",
+      "prediction": "dynasty warriors gundam reborn playstation",
+      "raw_prediction": "",
+      "prediction_before_cleanup": ":",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"DYNASTYWARRIORS\", position=center; [2] text=\"REBORN\", position=bottom-center; [3] text=\"PLAYABLEATMCMLONDONCOMICCON!\", position=bottom-center. Caption:",
+      "ocr_texts": [
+        "DYNASTYWARRIORS",
+        "REBORN",
+        "PLAYABLEATMCMLONDONCOMICCON!"
+      ],
+      "references": [
+        "a ps3 game cover for dynasty warriors gundam reborn",
+        "Poster for a video game that says Dynasty Warriors on it.",
+        "A game poster for the video game Dynasty Warriors Gundam Reborn.",
+        "Robots are flying through space on a poster for Gundam Dynasty Warriors Reborn.",
+        "a poster that says Dynasty Warriors Gundam Reborn"
+      ]
+    },
+    "2beaf9db720c828e": {
+      "image_id": "2beaf9db720c828e",
+      "image_name": "2beaf9db720c828e.jpg",
+      "prediction": "there is a bottle of beer next to a glass on a table",
+      "raw_prediction": "",
+      "prediction_before_cleanup": ":",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"GUINNESS\", position=top-right; [2] text=\"GOUDENBAND\", position=center; [3] text=\"ALE\", position=center. Caption:",
+      "ocr_texts": [
+        "GUINNESS",
+        "GOUDENBAND",
+        "ALE"
+      ],
+      "references": [
+        "the word Guiness is on a glass on the table",
+        "A full glass next to a bottle of Liefmans beer",
+        "A bottle has the brand name Liefmans Goudenband  on it and is next to a glass.",
+        "The glass filled with beer is made by Guinness",
+        "A green bottle of Liefmans Goudenband and a glass of Guinness beside it."
+      ]
+    },
+    "1d46aaad25ddca64": {
+      "image_id": "1d46aaad25ddca64",
+      "image_name": "1d46aaad25ddca64.jpg",
+      "prediction": "there is a man that is standing in the grass with a soccer ball",
+      "raw_prediction": "##ion :",
+      "prediction_before_cleanup": "##ion :",
+      "fallback_used": true,
+      "fallback_reason": "too_short",
+      "prompt": "OCR in reading order: [1] text=\"TES\", position=top-left; [2] text=\"Ryman\", position=top-right; [3] text=\"ENT\", position=middle-left. Caption:",
+      "ocr_texts": [
+        "TES",
+        "Ryman",
+        "ENT"
+      ],
+      "references": [
+        "a macron name on the back of a jacket",
+        "the word macron that is on a person's back",
+        "The jacket with the team name Ryman Football League Macron written on the back of it.",
+        "A referee from the Ryman Football League is following players around the field.",
+        "A sign with green letters spelled Little is on a banner."
+      ]
+    },
+    "0d3eb38d0b288091": {
+      "image_id": "0d3eb38d0b288091",
+      "image_name": "0d3eb38d0b288091.jpg",
+      "prediction": "there is a close up of a license plate on a car",
+      "raw_prediction": "##ion :",
+      "prediction_before_cleanup": "##ion :",
+      "fallback_used": true,
+      "fallback_reason": "too_short",
+      "prompt": "OCR in reading order: [1] text=\"MAR\", position=center; [2] text=\"ALASKA\", position=center; [3] text=\"LITHIA\", position=center. Caption:",
+      "ocr_texts": [
+        "MAR",
+        "ALASKA",
+        "LITHIA"
+      ],
+      "references": [
+        "A yellow license plate from Alaska is seen close up.",
+        "An orange license plate is from Alaska and expires in March.",
+        "A yellow Alaska license plate reads \"GGT 986\".",
+        "A car has an Alaska license plate that expires in 2016.",
+        "A yellow Alaska license plate reads \"GGT 986\"."
+      ]
+    },
+    "6e42b7b3f9c17082": {
+      "image_id": "6e42b7b3f9c17082",
+      "image_name": "6e42b7b3f9c17082.jpg",
+      "prediction": "there is a cell phone that has a map on the screen",
+      "raw_prediction": "##ion :",
+      "prediction_before_cleanup": "##ion :",
+      "fallback_used": true,
+      "fallback_reason": "too_short",
+      "prompt": "OCR in reading order: [1] text=\"Sushi\", position=top-center; [2] text=\"Hello Sushi\", position=center; [3] text=\"Buscar\", position=bottom-center. Caption:",
+      "ocr_texts": [
+        "Sushi",
+        "Hello Sushi",
+        "Buscar"
+      ],
+      "references": [
+        "I need to find Hello Sushi on the maps app.",
+        "A phone showing a map with Hello Sushi as the pin on the bottom",
+        "A smartphone shows the location of Hello Sushi on a map.",
+        "A map on a phone marks a place called Hello Sushi.",
+        "A black phone is open to Google maps."
+      ]
+    },
+    "05fab8d9991ca41c": {
+      "image_id": "05fab8d9991ca41c",
+      "image_name": "05fab8d9991ca41c.jpg",
+      "prediction": "there is a traffic light that is on the side of a building",
+      "raw_prediction": "##ion :",
+      "prediction_before_cleanup": "##ion :",
+      "fallback_used": true,
+      "fallback_reason": "too_short",
+      "prompt": "OCR in reading order: [1] text=\"CUSHMAN&\", position=top-left; [2] text=\"WAKEFIELD\", position=top-left; [3] text=\"Substantial Shop Unit\", position=top-left. Caption:",
+      "ocr_texts": [
+        "CUSHMAN&",
+        "WAKEFIELD",
+        "Substantial Shop Unit"
+      ],
+      "references": [
+        "Woolworths store behind a traffic light on a sunny day.",
+        "An old building named Woolworths with a stoplight in front of it.",
+        "Underneath a store sign sticking out from a building is the name of another shop right on the strip called WoolWorths.",
+        "Building with a Woolworths sign over the door and ads in the window, also a Cushman & Wakefield shop to let sign.",
+        "A shop front with a sign saying it is to let."
+      ]
+    },
+    "f2f9b42a2b485ac6": {
+      "image_id": "f2f9b42a2b485ac6",
+      "image_name": "f2f9b42a2b485ac6.jpg",
+      "prediction": "there is a bottle of beer next to a glass on a table",
+      "raw_prediction": "",
+      "prediction_before_cleanup": "",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"RATOR\", position=top-center; [2] text=\"inger\", position=center; [3] text=\"e33cl\", position=bottom-center. Caption:",
+      "ocr_texts": [
+        "RATOR",
+        "inger",
+        "e33cl"
+      ],
+      "references": [
+        "A glass of wine next to a bottle of Brator wine",
+        "A glass of a German beer The Liberator is poured in a pint glass at a bar.",
+        "Bottle of wine and glass with text saying Starkbier.",
+        "A glass of dark liquid next to a bottle with 33Cl on the label.",
+        "The dark beer's bottle label says it's starkbier."
+      ]
+    },
+    "56a972ef480eb607": {
+      "image_id": "56a972ef480eb607",
+      "image_name": "56a972ef480eb607.jpg",
+      "prediction": "there is a picture of a picture of mark seo and armor ready to wear section",
+      "raw_prediction": "",
+      "prediction_before_cleanup": "",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"IAN\", position=top-right; [2] text=\"ANN ARBOR\", position=center; [3] text=\"Ready-to-Wear Sectior\", position=center. Caption:",
+      "ocr_texts": [
+        "IAN",
+        "ANN ARBOR",
+        "Ready-to-Wear Sectior"
+      ],
+      "references": [
+        "a mack and CO ann arbor sign in a frame",
+        "the words ready to wear that are on a frame",
+        "a framed label that says 'mack & co ann arbor ready-to-wear section'",
+        "A plague in a frame says Staebler Oil.",
+        "A plaque inside of a picture frame which reads Staebler Oil Company"
+      ]
+    },
+    "86fd4b9632b36493": {
+      "image_id": "86fd4b9632b36493",
+      "image_name": "86fd4b9632b36493.jpg",
+      "prediction": "there is a sign that says great web search and so much more",
+      "raw_prediction": "",
+      "prediction_before_cleanup": "",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"Communication\", position=top-center; [2] text=\"Great web search.\", position=top-left; [3] text=\"Magnets\", position=middle-left. Caption:",
+      "ocr_texts": [
+        "Communication",
+        "Great web search.",
+        "Magnets"
+      ],
+      "references": [
+        "A poster from Google describing other ventures they are a part of",
+        "A sign touts Google's various other aspects outside of web searches.",
+        "A large Google sign shows communication, Mobile & Local, Search, and Video.",
+        "A poster details the advantages of google web search.",
+        "a sign that says great web search on it has multicolored circles."
+      ]
+    },
+    "32164c537fd0817a": {
+      "image_id": "32164c537fd0817a",
+      "image_name": "32164c537fd0817a.jpg",
+      "prediction": "there are two baseball players standing on the field during a game",
+      "raw_prediction": "[ 2",
+      "prediction_before_cleanup": "[ 2",
+      "fallback_used": true,
+      "fallback_reason": "too_short",
+      "prompt": "OCR in reading order: [1] text=\"BELTRESTONE\", position=middle-left. Caption:",
+      "ocr_texts": [
+        "BELTRESTONE"
+      ],
+      "references": [
+        "a baseball player seemingly ready to throw the ball",
+        "A baseball game with a banner ad for keystonecountryclub.com displayed in front of the spectators. .",
+        "A country club url is visible behind a baseball pitcher standing on the mound.",
+        "Man wearing a number 29 jersey walking on the baseball field.",
+        "A baseball pitcher gives a look to his teammate Beltre with a smile."
+      ]
+    },
+    "f93af7a46db91ddb": {
+      "image_id": "f93af7a46db91ddb",
+      "image_name": "f93af7a46db91ddb.jpg",
+      "prediction": "there is a cup of coffee and a book sitting on a desk",
+      "raw_prediction": "",
+      "prediction_before_cleanup": ":",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"SMITH COLLEGE\", position=top-left; [2] text=\"hg\", position=bottom-center; [3] text=\"apr\", position=bottom-right. Caption:",
+      "ocr_texts": [
+        "SMITH COLLEGE",
+        "hg",
+        "apr"
+      ],
+      "references": [
+        "the name college that is on a black cup",
+        "the word colege is on a black cup",
+        "The mug owner is the mother of a student at Smith College.",
+        "black smith college mom coffee cup next to handwritten paper and a green square with writing on it",
+        "A mug advertising Smith College sits on a messy desk."
+      ]
+    },
+    "0a9e38ebdc5bbbf4": {
+      "image_id": "0a9e38ebdc5bbbf4",
+      "image_name": "0a9e38ebdc5bbbf4.jpg",
+      "prediction": "this is a close up of a computer keyboard with blue buttons",
+      "raw_prediction": "",
+      "prediction_before_cleanup": ":",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"Enter\", position=center; [2] text=\"Shift\", position=bottom-left. Caption:",
+      "ocr_texts": [
+        "Enter",
+        "Shift"
+      ],
+      "references": [
+        "Blue shift and enter keys are lit up on a black keyboard.",
+        "Seven keys of a keyboard seen close up are black, illuminated and include Enter and Shift.",
+        "The Enter and Shift keys of a backlit keyboard.",
+        "The enter and shift keys of a back lit keyboard.",
+        "A close up of a keyboard showing the shift and arrow keys."
+      ]
+    },
+    "dda00fdb71c2e986": {
+      "image_id": "dda00fdb71c2e986",
+      "image_name": "dda00fdb71c2e986.jpg",
+      "prediction": "there is a pile of boxes sitting on top of a counter",
+      "raw_prediction": "}",
+      "prediction_before_cleanup": ": }",
+      "fallback_used": true,
+      "fallback_reason": "too_short",
+      "prompt": "OCR in reading order: [1] text=\"EUCALYPTUS\", position=top-center. Caption:",
+      "ocr_texts": [
+        "EUCALYPTUS"
+      ],
+      "references": [
+        "A eucalyptus labeled box sits on top of a couple of crates.",
+        "Boxes that say \"EUCALYPTUS\" are stacked in the corner of the table.",
+        "A section of antiques in a room with stacked boxes labeled \"EUCALYPTUS\"",
+        "box with eucalyptus written on top and side next to some other boxes and an very old cash register",
+        "the word Eucalyptus that is on a box"
+      ]
+    },
+    "190d115c6f68ca26": {
+      "image_id": "190d115c6f68ca26",
+      "image_name": "190d115c6f68ca26.jpg",
+      "prediction": "the cover of a magazine with a bunch of cartoon characters on it",
+      "raw_prediction": "",
+      "prediction_before_cleanup": ":",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"CLONEWARS\", position=bottom-center; [2] text=\"HAVEA\", position=bottom-center; [3] text=\"HOLIDAY!\", position=bottom-center. Caption:",
+      "ocr_texts": [
+        "CLONEWARS",
+        "HAVEA",
+        "HOLIDAY!"
+      ],
+      "references": [
+        "A magazine cover for MadKids with cartoon characters on the front of it.",
+        "A Mad Kids graphic novel that says Have a clone wars holiday is signed on the front cover, in black ink.",
+        "A Mad Kids magazine has a Star Wars character on the front.",
+        "A magazine cover for the magazine MadKids is Star Wars themed.",
+        "A magazine with Star Wars characters on it that says Mad Kids."
+      ]
+    },
+    "638959deb5a9ee65": {
+      "image_id": "638959deb5a9ee65",
+      "image_name": "638959deb5a9ee65.jpg",
+      "prediction": "there is a mail box with graffiti written on it next to a bike",
+      "raw_prediction": "##ly",
+      "prediction_before_cleanup": "##ly",
+      "fallback_used": true,
+      "fallback_reason": "too_short",
+      "prompt": "OCR in reading order: [1] text=\"WW\", position=center. Caption:",
+      "ocr_texts": [
+        "WW"
+      ],
+      "references": [
+        "A coin operated Dog Box sits next to a bicycle.",
+        "An outdoor machine has Dogy Box written on it.",
+        "An item with a picture of a dog and  the words Dogy Box on it.",
+        "A doggy box vending machine is on the sidewalk next to a bicycle.",
+        "A box on a street with the word \"DOGY BOX\" on the side of it."
+      ]
+    },
+    "c179a1b614a28af0": {
+      "image_id": "c179a1b614a28af0",
+      "image_name": "c179a1b614a28af0.jpg",
+      "prediction": "there is a picture of a concert program on a wooden table",
+      "raw_prediction": "_",
+      "prediction_before_cleanup": "_",
+      "fallback_used": true,
+      "fallback_reason": "too_short",
+      "prompt": "OCR in reading order: [1] text=\"EMI\", position=top-left; [2] text=\"SCHUMANN\", position=top-center; [3] text=\"CARNEGIE\", position=center. Caption:",
+      "ocr_texts": [
+        "EMI",
+        "SCHUMANN",
+        "CARNEGIE"
+      ],
+      "references": [
+        "Album of Schumann and Mozart with the Phillippe entremont alban beg quartett.",
+        "A flyer for a classical music event at Carnegie Hall.",
+        "An old vinyl record shows a building that says Carnegie Hall.",
+        "the album cover for bands who played a carnegie hall",
+        "a poster that says 'philippe entremont alban berg quartett'"
+      ]
+    },
+    "83dfbda0ea56bb70": {
+      "image_id": "83dfbda0ea56bb70",
+      "image_name": "83dfbda0ea56bb70.jpg",
+      "prediction": "this is an image of a broken cell phone on the ground",
+      "raw_prediction": "size =",
+      "prediction_before_cleanup": ", size =",
+      "fallback_used": true,
+      "fallback_reason": "too_short",
+      "prompt": "OCR in reading order: [1] text=\"at&t\", position=top-right; [2] text=\"GALAXYIII\", position=middle-right. Caption:",
+      "ocr_texts": [
+        "at&t",
+        "GALAXYIII"
+      ],
+      "references": [
+        "The back cover of the Galaxy S III phone is opened.",
+        "The Galaxy S3 was broken into two pieces on the floor.",
+        "Cell phone on the ground that says ATT on the back.",
+        "Cellphone on  the ground with the back saying ATT on it.",
+        "an AT&T cell phone, battery, and back separated on the ground"
+      ]
+    },
+    "04076b0e2372aafb": {
+      "image_id": "04076b0e2372aafb",
+      "image_name": "04076b0e2372aafb.jpg",
+      "prediction": "there is a woman sitting in a shopping cart in a store",
+      "raw_prediction": "",
+      "prediction_before_cleanup": "",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"E15\", position=top-left; [2] text=\"NERF\", position=top-center. Caption:",
+      "ocr_texts": [
+        "E15",
+        "NERF"
+      ],
+      "references": [
+        "Woman in the toy section of a store that says \"E15\" on it.",
+        "A woman has \"Merry Christmas\" written on her leg cast.",
+        "A women in a cast sits in a motorized wheel chair near some Nerf guns.",
+        "A woman with a green and res cast on her leg, is signed by someone with the message Merry Christmas.",
+        "Somone wished the woman a Merry Christmas on her cast."
+      ]
+    },
+    "b6ab41bc68a00d27": {
+      "image_id": "b6ab41bc68a00d27",
+      "image_name": "b6ab41bc68a00d27.jpg",
+      "prediction": "this is an image of a smart watch on a wooden table",
+      "raw_prediction": "",
+      "prediction_before_cleanup": ":",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"SONY\", position=top-center; [2] text=\"decade city\", position=center; [3] text=\"blog\", position=bottom-center. Caption:",
+      "ocr_texts": [
+        "SONY",
+        "decade city",
+        "blog"
+      ],
+      "references": [
+        "A Sony brand smart watch sits on a wooden surface with the screen on.",
+        "sony smart watch with the display showing the number 10, a message from decade city, blog",
+        "Square stop watch which says the word SONY on the top.",
+        "the word Sony is at the top of a watch",
+        "the word sony is on the top of a watch"
+      ]
+    },
+    "9c8b5faa177f1f2d": {
+      "image_id": "9c8b5faa177f1f2d",
+      "image_name": "9c8b5faa177f1f2d.jpg",
+      "prediction": "this is an image of a collage of a woman in a costume",
+      "raw_prediction": "",
+      "prediction_before_cleanup": ":",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"Ph\", position=top-left; [2] text=\"Did you Shave?\", position=top-right; [3] text=\"Windows Open?\", position=middle-right. Caption:",
+      "ocr_texts": [
+        "Ph",
+        "Did you Shave?",
+        "Windows Open?"
+      ],
+      "references": [
+        "A novelty poster for a student lists humorous do's and don'ts while away from home.",
+        "A colorful homemade personalized checklist with a black and white picture of a man and a woman on it.",
+        "A page of text has the word \"checklist\" twice at the top.",
+        "A brightly colored leaflet with the word Checklist written twice on the top.",
+        "Be sure to take a pee is written on the very top of this checklist."
+      ]
+    },
+    "f861545168d6c88d": {
+      "image_id": "f861545168d6c88d",
+      "image_name": "f861545168d6c88d.jpg",
+      "prediction": "the lisa debaedects band - certing your town tonight",
+      "raw_prediction": "",
+      "prediction_before_cleanup": ":",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"The Lisa\", position=top-left; [2] text=\"town tonight\", position=bottom-right; [3] text=\"IMAGE:GURDONARK\", position=bottom-center. Caption:",
+      "ocr_texts": [
+        "The Lisa",
+        "town tonight",
+        "IMAGE:GURDONARK"
+      ],
+      "references": [
+        "A black poster of a spiral shape says The Lisa DeBenedictis Band.",
+        "the name Lisa that can be found on a poster",
+        "Poster showing a diagram and the words \"The Lisa DeBeredictis Band\".",
+        "Poster that shows a multicolored circle and the saying \"orbiting your town tonight\" on the bottom.",
+        "a band poster that is green and blue"
+      ]
+    },
+    "0e0b23621899e4fd": {
+      "image_id": "0e0b23621899e4fd",
+      "image_name": "0e0b23621899e4fd.jpg",
+      "prediction": "there is a piece of paper on the table next to scissors and glue",
+      "raw_prediction": "",
+      "prediction_before_cleanup": ":",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"Scotch\", position=bottom-left; [2] text=\"GlueStick\", position=bottom-left; [3] text=\"Permanent\", position=bottom-left. Caption:",
+      "ocr_texts": [
+        "Scotch",
+        "GlueStick",
+        "Permanent"
+      ],
+      "references": [
+        "A cute card being put into an envelope with a Scotch glue stick beside it.",
+        "Scotch Permanent Glue Stick reads the label on the item.",
+        "A glue stick with the name Scotch on it next to some pictures.",
+        "Opened card next to a tube of Scotch glue.",
+        "A piece of paper with small pictures and a tube of Permanent Glue Stick."
+      ]
+    },
+    "8254794b6d819b15": {
+      "image_id": "8254794b6d819b15",
+      "image_name": "8254794b6d819b15.jpg",
+      "prediction": "there is a bottle of beer, crackers, cheese and olives on a table",
+      "raw_prediction": "",
+      "prediction_before_cleanup": "",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"Fruit Paste\", position=middle-left; [2] text=\"PEAR\", position=bottom-left; [3] text=\"divine with blue cheese\", position=bottom-left. Caption:",
+      "ocr_texts": [
+        "Fruit Paste",
+        "PEAR",
+        "divine with blue cheese"
+      ],
+      "references": [
+        "The appetizer plate will go great with a stout beer.",
+        "A wine glass next to a bottole of Epic Stout, a dish of pear fruit paste, and a dish of crackers and Whitestone blue cheese.",
+        "A bottle of Epic Stout next to a quarter full glass and some snacks.",
+        "the word whitestone that is white in color",
+        "A bottle with a label that says Epic STOUT is on a table with other food items."
+      ]
+    },
+    "1d8052e9f0072638": {
+      "image_id": "1d8052e9f0072638",
+      "image_name": "1d8052e9f0072638.jpg",
+      "prediction": "a view of the dashboard of a train at night",
+      "raw_prediction": "a view of the dashboard of a train at night",
+      "prediction_before_cleanup": "a view of the dashboard of a train at night",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "Caption:",
+      "ocr_texts": [],
+      "references": [
+        "A dashboard in the dark has the number 19.3 lit up in red.",
+        "Front- Inside of a train traveling on the tracks, the number on the monitor shown is 19.3.",
+        "Car with a dashboard that reads 19.3 in red.",
+        "the number 193 can be seen on the dashboard",
+        "A car driving down a dark road, the numbers 193 are on the dashboard."
+      ]
+    },
+    "0ef6658f6d52d8f9": {
+      "image_id": "0ef6658f6d52d8f9",
+      "image_name": "0ef6658f6d52d8f9.jpg",
+      "prediction": "this is an image of a television screen showing the presidential debate",
+      "raw_prediction": "",
+      "prediction_before_cleanup": "",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"DEMOCRATS\", position=top-left; [2] text=\"PRYOR\", position=top-left; [3] text=\"RISCH\", position=top-right. Caption:",
+      "ocr_texts": [
+        "DEMOCRATS",
+        "PRYOR",
+        "RISCH"
+      ],
+      "references": [
+        "A Samsung tv display shows a live recording of The Senate against Obama and McCain",
+        "The Electoral Votes between Obama and Mccain show Obama in the lead",
+        "Obama has won the election 338 to 156.",
+        "A screen is shown with people on a stage and the words the senate across the bottom.",
+        "the senate is filled with an audience and others"
+      ]
+    },
+    "26c304814f9fb605": {
+      "image_id": "26c304814f9fb605",
+      "image_name": "26c304814f9fb605.jpg",
+      "prediction": "there is an old typewriter sitting on a table next to a magazine",
+      "raw_prediction": "",
+      "prediction_before_cleanup": "",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"holic\", position=bottom-left; [2] text=\"COC\", position=bottom-left; [3] text=\"5 Family\", position=bottom-left. Caption:",
+      "ocr_texts": [
+        "holic",
+        "COC",
+        "5 Family"
+      ],
+      "references": [
+        "A Monarch typewriter sits on table by some sheets of paper.",
+        "An old fashioned typewriter which has Remington written along the top",
+        "the word monarch is on the front of a typewriter",
+        "the word monarch that is on a typewriter",
+        "An old Monarch typewriter sits on a desk."
+      ]
+    },
+    "e8d4b34171630d37": {
+      "image_id": "e8d4b34171630d37",
+      "image_name": "e8d4b34171630d37.jpg",
+      "prediction": "there is a bottle of beer sitting next to a jar of liquid",
+      "raw_prediction": "1",
+      "prediction_before_cleanup": ":1",
+      "fallback_used": true,
+      "fallback_reason": "too_short",
+      "prompt": "OCR in reading order: [1] text=\"JEREMIAH\", position=middle-right; [2] text=\"WEED\", position=middle-right; [3] text=\"BOLD TASTE\", position=middle-right. Caption:",
+      "ocr_texts": [
+        "JEREMIAH",
+        "WEED",
+        "BOLD TASTE"
+      ],
+      "references": [
+        "A brown bottle, which is labelled Jeremiah Weed Root Brew, sits next to a handled jar.",
+        "A bottle of Jeremiah Weed root beer is next to a mug.",
+        "A bottle of Jeremiah weed root brew next to a half full glass.",
+        "Black bottle with a label that says \"Jeremiah Weed\" on it.",
+        "A bottle of Jeremiah Weed Root Brew is next to a jar with a handle that says Jeremiah Weed on it."
+      ]
+    },
+    "6826dfc884d7dea9": {
+      "image_id": "6826dfc884d7dea9",
+      "image_name": "6826dfc884d7dea9.jpg",
+      "prediction": "there is a motorcycle that is parked on the grass in the field",
+      "raw_prediction": "",
+      "prediction_before_cleanup": ":,",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"LFF 880\", position=bottom-center; [2] text=\"USA\", position=bottom-center; [3] text=\"WLA 45\", position=bottom-center. Caption:",
+      "ocr_texts": [
+        "LFF 880",
+        "USA",
+        "WLA 45"
+      ],
+      "references": [
+        "A motorcycle with stars on the side has the license plate LFF 880.",
+        "an LFF license plate that is on a machine",
+        "A motorcycle parked outside with a license plate that reads LFF880 on the back.",
+        "A motocycle with the license plate LFF880 on it.",
+        "A motorcycle with license plate LFF 880 is on grass."
+      ]
+    },
+    "16f467e6724072eb": {
+      "image_id": "16f467e6724072eb",
+      "image_name": "16f467e6724072eb.jpg",
+      "prediction": "there is a refrigerator filled with food and drinks inside of it",
+      "raw_prediction": "",
+      "prediction_before_cleanup": ":",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"NEW\", position=bottom-left; [2] text=\"Dreyers\", position=bottom-right; [3] text=\"samoas\", position=bottom-left. Caption:",
+      "ocr_texts": [
+        "NEW",
+        "Dreyers",
+        "samoas"
+      ],
+      "references": [
+        "A open freezer containing various ice cream such as Dreyers",
+        "A carton of Dreyers ice cream is in the freezer.",
+        "Inside a freezer with Dreyer's ice cream and other ice cream products.",
+        "A freezer is open, containing ice cream from Dreyer's, Haagen Daas, and Breyers.",
+        "A freezer with three tubs of ice cream on the shelf like Dreyers and Breyers brand."
+      ]
+    },
+    "d476739ccdbe9898": {
+      "image_id": "d476739ccdbe9898",
+      "image_name": "d476739ccdbe9898.jpg",
+      "prediction": "two girls in red and white pajamas posing for a picture",
+      "raw_prediction": "two girls in red and white pajamas posing for a picture",
+      "prediction_before_cleanup": ": two girls in red and white pajamas posing for a picture",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "Caption:",
+      "ocr_texts": [],
+      "references": [
+        "Two girls pose for the phot with the girls in white wearing a sweatshirt saying something \"awks\" but it's obscured.",
+        "A girl wears a white hoodie sweatshirt with letters WKS on the sleeve.",
+        "A girl with the letters wks visible on her sweatshirt posing with another girl.",
+        "A woman in a sweater that has Hawks printed on its arm.",
+        "A girl wears a white hoodie with the word \"hawks\" visible on one sleeve."
+      ]
+    },
+    "a0ef202f025bed32": {
+      "image_id": "a0ef202f025bed32",
+      "image_name": "a0ef202f025bed32.jpg",
+      "prediction": "there is a close up of an open book on a table",
+      "raw_prediction": "",
+      "prediction_before_cleanup": "",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"into his hand.\", position=bottom-left; [2] text=\"erally so much movement\", position=bottom-left; [3] text=\"eard was very slial\", position=bottom-left. Caption:",
+      "ocr_texts": [
+        "into his hand.",
+        "erally so much movement",
+        "eard was very slial"
+      ],
+      "references": [
+        "A close up is of a page in a book with the heading Dumbledore's Army.",
+        "A book that is opened to a page featuring Dumbledore's Army.",
+        "A book is open to a chapter titled Dumbledore's Army.",
+        "An open book showing chapter eighteen with the heading Dumbledore's Army.",
+        "A book is open to a title about dumbledore's army."
+      ]
+    },
+    "a85c9148747ada87": {
+      "image_id": "a85c9148747ada87",
+      "image_name": "a85c9148747ada87.jpg",
+      "prediction": "there is a can of beer that is sitting on a table",
+      "raw_prediction": "]",
+      "prediction_before_cleanup": "]",
+      "fallback_used": true,
+      "fallback_reason": "too_short",
+      "prompt": "OCR in reading order: [1] text=\"SAPPORON\", position=top-center; [2] text=\"CLASSIC\", position=center; [3] text=\"[麦芽100%]生ビール\", position=bottom-center. Caption:",
+      "ocr_texts": [
+        "SAPPORON",
+        "CLASSIC",
+        "[麦芽100%]生ビール"
+      ],
+      "references": [
+        "A can of Sapporo Classic, brewed in Hokkaido sits on a table.",
+        "A classic beer that was brewed in Hokkaido sits on a table.",
+        "A can of Sapporo Classic is sitting on a table.",
+        "A can of Sapporo classic brewed in hokkaido",
+        "A can of Sappro Classic, brewed in Hokkaido."
+      ]
+    },
+    "eff8b3f84f897a32": {
+      "image_id": "eff8b3f84f897a32",
+      "image_name": "eff8b3f84f897a32.jpg",
+      "prediction": "there are a group of young baseball players standing on a field",
+      "raw_prediction": "",
+      "prediction_before_cleanup": "",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"EKAS\", position=top-right; [2] text=\"RANI\", position=middle-right; [3] text=\"RANS\", position=middle-left. Caption:",
+      "ocr_texts": [
+        "EKAS",
+        "RANI",
+        "RANS"
+      ],
+      "references": [
+        "Texas Rangers little league team accepting their trophy from the coach.",
+        "A coach gives his players on the Rangers team high fives.",
+        "Baseball players wearing jerseys that says Rangers standing in a line.",
+        "the word Texas that is on a shirt",
+        "A group of young boys in Texas Rangers baseball uniforms."
+      ]
+    },
+    "036ca96be461e0e9": {
+      "image_id": "036ca96be461e0e9",
+      "image_name": "036ca96be461e0e9.jpg",
+      "prediction": "there is a red stop sign that is on top of a pole",
+      "raw_prediction": "##02",
+      "prediction_before_cleanup": "##02",
+      "fallback_used": true,
+      "fallback_reason": "too_short",
+      "prompt": "OCR in reading order: [1] text=\"STOP\", position=center; [2] text=\"3-WAY\", position=bottom-center. Caption:",
+      "ocr_texts": [
+        "STOP",
+        "3-WAY"
+      ],
+      "references": [
+        "Below the stop sign, the small sign clarifies that this is a 3-way stop.",
+        "A 3-way STOP sign in front of trees on a sunny day",
+        "A 3-way stop sign that is outside near some trees.",
+        "A stop sign has a smaller sign under it to indicate that this is a 3-way intersection.",
+        "Giant stop sign above another sign that says 3 way."
+      ]
+    },
+    "23bff5fa81c657ed": {
+      "image_id": "23bff5fa81c657ed",
+      "image_name": "23bff5fa81c657ed.jpg",
+      "prediction": "there is a woman that is standing in front of a podium",
+      "raw_prediction": "",
+      "prediction_before_cleanup": ":",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"campbelltown\", position=top-left; [2] text=\"city council\", position=top-left; [3] text=\"ITY\", position=top-right. Caption:",
+      "ocr_texts": [
+        "campbelltown",
+        "city council",
+        "ITY"
+      ],
+      "references": [
+        "A women wearing the number 477 holds a plaque trophy in her hands.",
+        "Among four people, a female in an athletic clothes with a bib number 417 holds a rectangular object.",
+        "a girl with the number 477 on her shirt",
+        "Girl holding an award while wearing the number 477.",
+        "The banner on the stage has CAM in black letters."
+      ]
+    },
+    "0024fa464b466993": {
+      "image_id": "0024fa464b466993",
+      "image_name": "0024fa464b466993.jpg",
+      "prediction": "this is an old photo of a man in a suit and tie",
+      "raw_prediction": "",
+      "prediction_before_cleanup": ":",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"Cabinet Picture of Henry D.Morse\", position=top-center; [2] text=\"Wae the first lo bach American\", position=bottom-center. Caption:",
+      "ocr_texts": [
+        "Cabinet Picture of Henry D.Morse",
+        "Wae the first lo bach American"
+      ],
+      "references": [
+        "A picture of Henry D. Morse, a diamond cutter from Boston Mass in 1860.",
+        "Old drawing of a man and cursive letters that say \"Henry D. Morse\".",
+        "An old time image features the likeness of Henry D. Morse.",
+        "Man's Portrait being shown with text on top saying: Cabinet Picture of Henry D. Morse.",
+        "The picture shows the face of Cabinet member Henry Morse."
+      ]
+    },
+    "1643223e99fad9fa": {
+      "image_id": "1643223e99fad9fa",
+      "image_name": "1643223e99fad9fa.jpg",
+      "prediction": "there is a blender sitting on a table with a lot of notes on it",
+      "raw_prediction": "",
+      "prediction_before_cleanup": ":",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"Defect\", position=center; [2] text=\"PHILIPS\", position=middle-right; [3] text=\"Lost\", position=bottom-center. Caption:",
+      "ocr_texts": [
+        "Defect",
+        "PHILIPS",
+        "Lost"
+      ],
+      "references": [
+        "A green note on a coffee pot says that it has a defect.",
+        "White notes in front of a machine that say LOST on it.",
+        "Silver and black coffee maker that says the word LOST near it.",
+        "on a desk there are post it notes like lost and old whale written on them",
+        "Some white papers with blue hand writing are on a table and one of them reads the word \"Lost\"."
+      ]
+    },
+    "1c419ba5057ba752": {
+      "image_id": "1c419ba5057ba752",
+      "image_name": "1c419ba5057ba752.jpg",
+      "prediction": "there are two coffee mugs sitting on a counter next to each other",
+      "raw_prediction": "",
+      "prediction_before_cleanup": ":",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"ADVENTURE\", position=top-center; [2] text=\"ncess\", position=middle-right; [3] text=\"ian Rockie\", position=bottom-left. Caption:",
+      "ocr_texts": [
+        "ADVENTURE",
+        "ncess",
+        "ian Rockie"
+      ],
+      "references": [
+        "A coffee mug for a fan of the Indiana Jones Adventure series.",
+        "Two coffee mugs side by side on a table in which one says Indiana Jones Adventure and the other says Indian Rockies.",
+        "White Indiana Jones adventure mug in between two other mugs.",
+        "An Indiana Jones coffee mug is on a counter top, between a coffee mug with mountains on it and another coffee mug with a ship on it.",
+        "A coffee mug about an Indiana Jones episode is on a counter."
+      ]
+    },
+    "1d3b2856f6220ba1": {
+      "image_id": "1d3b2856f6220ba1",
+      "image_name": "1d3b2856f6220ba1.jpg",
+      "prediction": "there is a close up of a bottle of beer on a table",
+      "raw_prediction": "",
+      "prediction_before_cleanup": "",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"Diamante\", position=center; [2] text=\"Villa\", position=top-center; [3] text=\"CRISTAL\", position=center. Caption:",
+      "ocr_texts": [
+        "Diamante",
+        "Villa",
+        "CRISTAL"
+      ],
+      "references": [
+        "Beer bottle with a label that says CRISTAL on it.",
+        "A bottle has the brand name Diamante on it.",
+        "A bottle of Villa Diamante has condensation dripping off of it, making it look cold.",
+        "Villa Diamante is a type of beer made by the company Cerveza Cristal.",
+        "the word cristal is on the front of the bottle"
+      ]
+    },
+    "0138cfa682ce8f81": {
+      "image_id": "0138cfa682ce8f81",
+      "image_name": "0138cfa682ce8f81.jpg",
+      "prediction": "a trash can sitting on the side of the road at night",
+      "raw_prediction": "a trash can sitting on the side of the road at night",
+      "prediction_before_cleanup": "a trash can sitting on the side of the road at night",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "Caption:",
+      "ocr_texts": [],
+      "references": [
+        "the letter M on the side of a bag",
+        "A trashcan has a trash bag with IPM printed on it inside.",
+        "A green rusty trashcan is on some pavement with a trash bag in it that says IPM.",
+        "a bag inside of a can with the label 'ipm' on the bag",
+        "A trash can with the letter Ipm on the side of it"
+      ]
+    },
+    "779b89a2cf8170e6": {
+      "image_id": "779b89a2cf8170e6",
+      "image_name": "779b89a2cf8170e6.jpg",
+      "prediction": "there are two men that are playing soccer on the field",
+      "raw_prediction": "",
+      "prediction_before_cleanup": "",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"TIGRES\", position=top-center; [2] text=\"/camax\", position=center; [3] text=\"Emele\", position=bottom-center. Caption:",
+      "ocr_texts": [
+        "TIGRES",
+        "/camax",
+        "Emele"
+      ],
+      "references": [
+        "a website ad below a man kicking a ball",
+        "Soccer player wearing a yellow jersey that says CGMEX watching another player.",
+        "Two men are playing soccer on an ad for \"www.emeleXista.com\".",
+        "A soccer player for the Tigres team runs after the player with the ball",
+        "soccor players playing ball in a picture for emele ista.com"
+      ]
+    },
+    "1a8a818d9135b1f8": {
+      "image_id": "1a8a818d9135b1f8",
+      "image_name": "1a8a818d9135b1f8.jpg",
+      "prediction": "this is a close up of a name tag on a computer keyboard",
+      "raw_prediction": "",
+      "prediction_before_cleanup": "",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"F8\", position=top-left; [2] text=\"Enter\", position=top-right; [3] text=\"Shift\", position=top-right. Caption:",
+      "ocr_texts": [
+        "F8",
+        "Enter",
+        "Shift"
+      ],
+      "references": [
+        "A regular raised key keyboard with a Clemson name tag laying over the bottom right of the keyboard.",
+        "A patch reading Clemson sits on top of a computer keyboard.",
+        "The word Clemson can be seen over a black keyboard.",
+        "a keyboard with a white name badge for clemsan",
+        "White and blue name tag that says Clemson on top of a keyboard."
+      ]
+    },
+    "d2af5ee28b5a79ce": {
+      "image_id": "d2af5ee28b5a79ce",
+      "image_name": "d2af5ee28b5a79ce.jpg",
+      "prediction": "there are many people sitting at tables in a conference room",
+      "raw_prediction": "",
+      "prediction_before_cleanup": ":",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"SALVA\", position=middle-left; [2] text=\"SHARED SERVICES\", position=middle-left; [3] text=\"Inversio\", position=center. Caption:",
+      "ocr_texts": [
+        "SALVA",
+        "SHARED SERVICES",
+        "Inversio"
+      ],
+      "references": [
+        "A man speaking at a podium near a giant screen about shared services in El Salvador.",
+        "A group of people in a conference with a large sign displayed that says, El Salvador Shared Services.",
+        "A person gives a lecture in front of a sign reading El Salvador shared services.",
+        "A speaker at a podium which features the Hackett group on a large monitor.",
+        "A man speaks at the El Salvador Shared Services conference."
+      ]
+    },
+    "526e3c0ff78404b5": {
+      "image_id": "526e3c0ff78404b5",
+      "image_name": "526e3c0ff78404b5.jpg",
+      "prediction": "two airplanes flying in the sky with smoke trailing behind them",
+      "raw_prediction": "two airplanes flying in the sky with smoke trailing behind them",
+      "prediction_before_cleanup": ": two airplanes flying in the sky with smoke trailing behind them",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "Caption:",
+      "ocr_texts": [],
+      "references": [
+        "Two biplanes that say TRIG are flying in unison in a clear blue sky.",
+        "Two G-IIIP airplaines doing trick moves in the sky.",
+        "Two small TRIG airplanes doing stunts in the sky",
+        "The 2 airplanes flying together have the word Trig on them.",
+        "Two blue and yellow planes with the letters TRIG on them fly upwards."
+      ]
+    },
+    "aead40683525340f": {
+      "image_id": "aead40683525340f",
+      "image_name": "aead40683525340f.jpg",
+      "prediction": "this is a close up of a license plate on a car",
+      "raw_prediction": "",
+      "prediction_before_cleanup": ":",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"AUG\", position=middle-left; [2] text=\"C0254271\", position=middle-right; [3] text=\"CANCALE\", position=bottom-center. Caption:",
+      "ocr_texts": [
+        "AUG",
+        "C0254271",
+        "CANCALE"
+      ],
+      "references": [
+        "The license plate on the Mercedes said CANCALE.",
+        "a cancale sign on the back of a car",
+        "A red Mercedes has a license plate that says California in red cursive letters.",
+        "The California license plate for a Mercedes Benz is CANCALE.",
+        "A California license plate reads \"CANCALE\" and \"YOSEMITE NATIONAL PARK.\""
+      ]
+    },
+    "78943eff6a2d1f45": {
+      "image_id": "78943eff6a2d1f45",
+      "image_name": "78943eff6a2d1f45.jpg",
+      "prediction": "the cover of iron maiden's killers album",
+      "raw_prediction": "",
+      "prediction_before_cleanup": ":",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"Killers\", position=top-right; [2] text=\"KII\", position=bottom-left; [3] text=\"SEX SHOP\", position=bottom-left. Caption:",
+      "ocr_texts": [
+        "Killers",
+        "KII",
+        "SEX SHOP"
+      ],
+      "references": [
+        "The cover for the album Killers by Iron Maiden features a monster with a gun.",
+        "A cover of a metal band's album called killers is shown.",
+        "Album cover showing a skeleton for Iron Maiden.",
+        "A poster titled Iron Maiden Killers featuring an image of a zombie",
+        "A cover for the Iron Maiden album Killers has a black and green zombie like creature on it."
+      ]
+    },
+    "8e767faa989e366d": {
+      "image_id": "8e767faa989e366d",
+      "image_name": "8e767faa989e366d.jpg",
+      "prediction": "there is a close up of a beer bottle with a light on it",
+      "raw_prediction": "",
+      "prediction_before_cleanup": ":",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"STAR\", position=center; [2] text=\"Lone\", position=center; [3] text=\"BEER\", position=bottom-left. Caption:",
+      "ocr_texts": [
+        "STAR",
+        "Lone",
+        "BEER"
+      ],
+      "references": [
+        "A can of Lone Star beer has condensation on it.",
+        "A can of Lone Star beer with a star on it.",
+        "The red label with gold writing says Lone Star Beer",
+        "A close view of the label on a can of Lone Star beer.",
+        "A can of Lone Star Beer features a red and gold logo."
+      ]
+    },
+    "0f509d64dd35f8b4": {
+      "image_id": "0f509d64dd35f8b4",
+      "image_name": "0f509d64dd35f8b4.jpg",
+      "prediction": "there is a laptop computer sitting on a desk next to a monitor",
+      "raw_prediction": "right",
+      "prediction_before_cleanup": ":, right",
+      "fallback_used": true,
+      "fallback_reason": "too_short",
+      "prompt": "OCR in reading order: [1] text=\"EDRADOU\", position=top-left; [2] text=\"CD-RW\", position=top-left; [3] text=\"WHISKY FUDG\", position=top-left. Caption:",
+      "ocr_texts": [
+        "EDRADOU",
+        "CD-RW",
+        "WHISKY FUDG"
+      ],
+      "references": [
+        "A container of whiskey fudge sits on a shelf above a laptop and monitor.",
+        "A laptop is hooked up to an LG display monitor.",
+        "a whisky bottle that is next to the laptops",
+        "A monitor by LG is to the right of the white laptop.",
+        "A bottle or jar on a shelf above a laptop has a label with the word whisky on it."
+      ]
+    },
+    "02d4ae02865321a3": {
+      "image_id": "02d4ae02865321a3",
+      "image_name": "02d4ae02865321a3.jpg",
+      "prediction": "there is a sign that says welcome to the deep space diner",
+      "raw_prediction": "",
+      "prediction_before_cleanup": ":",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"Welcome to the\", position=center; [2] text=\"Deep Space Diner\", position=center. Caption:",
+      "ocr_texts": [
+        "Welcome to the",
+        "Deep Space Diner"
+      ],
+      "references": [
+        "Type of restaurant that have Welcome to the Deep Space Diner wrote on a board",
+        "Coffee makers near a table behind a wall covered with a banner reading Welcome to the Deep Space Diner.",
+        "A table and two coffee pots sit in front of  a notice which says Welcome to the Deep Space Diner",
+        "A chalkboard says Welcome to the Deep Space Dinner in a classroom",
+        "A chalkboard states Welcome to the Deep Space Diner"
+      ]
+    },
+    "11a4f113703d12b6": {
+      "image_id": "11a4f113703d12b6",
+      "image_name": "11a4f113703d12b6.jpg",
+      "prediction": "there is a mail that is sitting on top of a wooden table",
+      "raw_prediction": "]",
+      "prediction_before_cleanup": ": ]",
+      "fallback_used": true,
+      "fallback_reason": "too_short",
+      "prompt": "OCR in reading order: [1] text=\"YEARS\", position=top-center; [2] text=\"from\", position=center; [3] text=\"COYNE\", position=bottom-left. Caption:",
+      "ocr_texts": [
+        "YEARS",
+        "from",
+        "COYNE"
+      ],
+      "references": [
+        "A large envelope has a red label that says First Class Mail.",
+        "An envelope from the Coyne Electrical School about practical home training.",
+        "the word tv is on the envelope of a Coyne School note",
+        "An envelope from Coyne Electrical School arrived via first class mail.",
+        "A package is sent from Coyne Electrical School in Chicago."
+      ]
+    },
+    "3a824834ad2ad774": {
+      "image_id": "3a824834ad2ad774",
+      "image_name": "3a824834ad2ad774.jpg",
+      "prediction": "there are many signs on the side of the road pointing in different directions",
+      "raw_prediction": "",
+      "prediction_before_cleanup": ":?",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"LOW\", position=top-right; [2] text=\"USE\", position=top-right; [3] text=\"GEAR\", position=top-right. Caption:",
+      "ocr_texts": [
+        "LOW",
+        "USE",
+        "GEAR"
+      ],
+      "references": [
+        "A jumble of road signs offer safety information about which gear to use and upcoming construction areas.",
+        "Deaths Corner lies 300 meters ahead and to the left.",
+        "the word lookout that is on a sign",
+        "A mountain hillside with a sign pointing to Viaduct Lookout.",
+        "A road sign warns vehicles to use low gear."
+      ]
+    },
+    "981633c755384f58": {
+      "image_id": "981633c755384f58",
+      "image_name": "981633c755384f58.jpg",
+      "prediction": "there is a man and woman standing next to each other in a room",
+      "raw_prediction": "",
+      "prediction_before_cleanup": ":",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"FAMILY MEMBERSHIP\", position=top-center; [2] text=\"JOIN\", position=top-center; [3] text=\"Private Coachin\", position=top-center. Caption:",
+      "ocr_texts": [
+        "FAMILY MEMBERSHIP",
+        "JOIN",
+        "Private Coachin"
+      ],
+      "references": [
+        "the word join that is on the board",
+        "two people in front of a board sign for family memberships",
+        "Man and woman standing in front of a green and yellow sign that tells people to join.",
+        "Two people in front of a Join the Family banner for a family membership.",
+        "A man holding a paper stands in front of a sign that says join."
+      ]
+    },
+    "34a5210f22cd7a16": {
+      "image_id": "34a5210f22cd7a16",
+      "image_name": "34a5210f22cd7a16.jpg",
+      "prediction": "there is a white board with writing on it in a room",
+      "raw_prediction": "1",
+      "prediction_before_cleanup": ":1",
+      "fallback_used": true,
+      "fallback_reason": "too_short",
+      "prompt": "OCR in reading order: [1] text=\"Patrick\", position=top-center; [2] text=\"ATKINSON\", position=middle-left; [3] text=\"Dise\", position=bottom-center. Caption:",
+      "ocr_texts": [
+        "Patrick",
+        "ATKINSON",
+        "Dise"
+      ],
+      "references": [
+        "A white board asks the question who is a professor that made a difference for you.",
+        "a white board with many things written on it, like 'who is a professor that made a difference for you?'",
+        "White board that says \"Who is a professor\" in the middle.",
+        "a white board asking people to write the answer to who is a professor that made a difference",
+        "A whiteboard asks about a professor that made a difference for us."
+      ]
+    },
+    "e9915e4011219b78": {
+      "image_id": "e9915e4011219b78",
+      "image_name": "e9915e4011219b78.jpg",
+      "prediction": "advertisement for a star club featuring a baseball game in progress",
+      "raw_prediction": "",
+      "prediction_before_cleanup": ":",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"ESTRAMURAS\", position=top-center; [2] text=\"STAR\", position=middle-left; [3] text=\"CLUB.\", position=middle-right. Caption:",
+      "ocr_texts": [
+        "ESTRAMURAS",
+        "STAR",
+        "CLUB."
+      ],
+      "references": [
+        "a picture of a star club with a golden star on it",
+        "a star club item that has a red border",
+        "A vintage advertisement for Habana Star Club Fabrica de Tobaccos de Las Mejores.",
+        "A poster for the Star Club includes a drawing of an old time baseball game.",
+        "An old fashioned poster has the word Star Club in both orange and black."
+      ]
+    },
+    "976d3326f2e08e56": {
+      "image_id": "976d3326f2e08e56",
+      "image_name": "976d3326f2e08e56.jpg",
+      "prediction": "there is a dell computer monitor and keyboard on a desk",
+      "raw_prediction": "",
+      "prediction_before_cleanup": "",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"DELL\", position=center; [2] text=\"Enter\", position=bottom-right; [3] text=\"Eclipse\", position=bottom-right. Caption:",
+      "ocr_texts": [
+        "DELL",
+        "Enter",
+        "Eclipse"
+      ],
+      "references": [
+        "Dell monitor next to a black keyboard for Eclipse.",
+        "Dell monitor next to an Eclipse keyboard on a table.",
+        "A dell monitor is powered off and not displaying anything on the screen.",
+        "A Dell computer sits with an Eclipse keyboard in front of it.",
+        "A monitor in front of a keyboard was made by Dell."
+      ]
+    },
+    "52c821c2fef04a00": {
+      "image_id": "52c821c2fef04a00",
+      "image_name": "52c821c2fef04a00.jpg",
+      "prediction": "there is a statue of a man on a horse in the middle of a street",
+      "raw_prediction": "",
+      "prediction_before_cleanup": "",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"MANZANA\", position=center; [2] text=\"LUCES\", position=center; [3] text=\"ALQUILO\", position=middle-left. Caption:",
+      "ocr_texts": [
+        "MANZANA",
+        "LUCES",
+        "ALQUILO"
+      ],
+      "references": [
+        "the name Manzana that is on a sign",
+        "A beautiful city square with a sign that says Alquilo Oficina to the left.",
+        "A red sign reading Alquilo Oficina is hanging near a store.",
+        "A city scene with a sign that says Alquilo Oficina hanging from a building.",
+        "Street with many cars and store front with a red sign saying Alquilo Oficina."
+      ]
+    },
+    "f4793ff4e283ba81": {
+      "image_id": "f4793ff4e283ba81",
+      "image_name": "f4793ff4e283ba81.jpg",
+      "prediction": "there is a person holding a cell phone with the word inblog on it",
+      "raw_prediction": "right",
+      "prediction_before_cleanup": ", right",
+      "fallback_used": true,
+      "fallback_reason": "too_short",
+      "prompt": "OCR in reading order: [1] text=\"Iniblog\", position=middle-left; [2] text=\"Blog\", position=bottom-left; [3] text=\"About\", position=bottom-center. Caption:",
+      "ocr_texts": [
+        "Iniblog",
+        "Blog",
+        "About"
+      ],
+      "references": [
+        "Cellphone screen showing a website that says \"Iniblog\".",
+        "A phone with a website that says Iniblog pulled up.",
+        "Phone screen that says the word \"Iniblog\" on there.",
+        "A mobile phone turned sideways at 5.44pm shows an app called Iniblog.",
+        "a cell phone screen on a page for INIBLOG"
+      ]
+    },
+    "ef8086221ab0e99f": {
+      "image_id": "ef8086221ab0e99f",
+      "image_name": "ef8086221ab0e99f.jpg",
+      "prediction": "bottles of hot sauce and condiments sit on a table",
+      "raw_prediction": "",
+      "prediction_before_cleanup": "",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"ATER\", position=center; [2] text=\"MADE IN TAIWAN\", position=bottom-right; [3] text=\"Hot Sauce\", position=bottom-center. Caption:",
+      "ocr_texts": [
+        "ATER",
+        "MADE IN TAIWAN",
+        "Hot Sauce"
+      ],
+      "references": [
+        "Two bottles of hot sauce and a bottle of Kimlan Soy Sauce sit on a table next to an orange wall.",
+        "A 10 ounce bottle of Tapato hot sauce with soy sauce and sriracha sauce.",
+        "A bottle of Tapatio Salsa Picante next to a bottle of soy sauce and a bottle of Siracha.",
+        "A bottle of hot sauce is next to a bottle of Sriracha and a bottle of Kimlan Soy Sauce.",
+        "Two bottles of hot sauce and a bottle of Kimlan Soy Sauce"
+      ]
+    },
+    "9a0ac78c6e914fc8": {
+      "image_id": "9a0ac78c6e914fc8",
+      "image_name": "9a0ac78c6e914fc8.jpg",
+      "prediction": "there is a man riding a bike in the middle of a busy city",
+      "raw_prediction": "",
+      "prediction_before_cleanup": "caption :",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"1:39 PM\", position=top-center; [2] text=\"CNNI\", position=top-center; [3] text=\"83°F\", position=top-center. Caption:",
+      "ocr_texts": [
+        "1:39 PM",
+        "CNNI",
+        "83°F"
+      ],
+      "references": [
+        "A large building has a sign that says CNN above it.",
+        "the word CNN at the top of a building",
+        "A high rise building with CNN written on it.",
+        "A streetscape with taxis and a building with a CNN sign on top if it.",
+        "A building has a huge sign on top that says CNN on it."
+      ]
+    },
+    "7398f2b42aaf44ab": {
+      "image_id": "7398f2b42aaf44ab",
+      "image_name": "7398f2b42aaf44ab.jpg",
+      "prediction": "there is a bottle of beer that is sitting on a table",
+      "raw_prediction": "",
+      "prediction_before_cleanup": "caption :",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"La Premn\", position=top-right; [2] text=\"Bière Françé\", position=top-right; [3] text=\"Kronenbo\", position=middle-right. Caption:",
+      "ocr_texts": [
+        "La Premn",
+        "Bière Françé",
+        "Kronenbo"
+      ],
+      "references": [
+        "a bottle that has 166 written on it",
+        "Green bottle with a blue label which says 166 on it.",
+        "A bottle of beer with the date 1664 on it sits on a ledge.",
+        "Kronenboug 1664 Beer Bottle with a Green Texture that is sitting on a table.",
+        "A bottle of Kronenborg 1664 on a counter looking over a boulevard."
+      ]
+    },
+    "9487ef37f745ca94": {
+      "image_id": "9487ef37f745ca94",
+      "image_name": "9487ef37f745ca94.jpg",
+      "prediction": "there is a bottle of perfume sitting on top of a table",
+      "raw_prediction": "",
+      "prediction_before_cleanup": "caption :",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"PLATINUM\", position=center; [2] text=\"CHANEL\", position=bottom-center; [3] text=\"PARIS\", position=bottom-center. Caption:",
+      "ocr_texts": [
+        "PLATINUM",
+        "CHANEL",
+        "PARIS"
+      ],
+      "references": [
+        "A bottle a Chanel Paris Eau De Toilette",
+        "A bottle of Chanel paris that is full to the top",
+        "A BOTTLE OF CHANEL PLATINUM EGOISTE PERFUME WITH A SILVER LID",
+        "Chanel Platinum eau de toilette comes in a clear bottle with solid lid.",
+        "A bottle of Platinum Egoiste Chanel Paris perfume."
+      ]
+    },
+    "7c6f093f0a065cb6": {
+      "image_id": "7c6f093f0a065cb6",
+      "image_name": "7c6f093f0a065cb6.jpg",
+      "prediction": "there is a black and white photo of a man with a cat",
+      "raw_prediction": "",
+      "prediction_before_cleanup": "caption :",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"—James Wong Howe\", position=bottom-left; [2] text=\"CHARLES GRAYSON\", position=bottom-center; [3] text=\"attended school there until, as a r\", position=bottom-center. Caption:",
+      "ocr_texts": [
+        "—James Wong Howe",
+        "CHARLES GRAYSON",
+        "attended school there until, as a r"
+      ],
+      "references": [
+        "The bio of Charles Grayson and featuring a picture taken by James Wong Howe.",
+        "A page from a book showing black and white picture of a man named James Wong Howe",
+        "A picture of a man is accompanied by the text  \"Charles Grayson\" and was taken by James Wong Howe.",
+        "A page from an old newspaper shows a picture of Charles Grayson above the beginning of an article about him.",
+        "A page from a book displays a photo of a man named Charles Grayson."
+      ]
+    },
+    "0632337aeecc9696": {
+      "image_id": "0632337aeecc9696",
+      "image_name": "0632337aeecc9696.jpg",
+      "prediction": "this is a close up of a digital scale on a table",
+      "raw_prediction": "",
+      "prediction_before_cleanup": "",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"DRETEC\", position=middle-left; [2] text=\"最大計量：2000g\", position=bottom-left; [3] text=\"0表示\", position=bottom-right. Caption:",
+      "ocr_texts": [
+        "DRETEC",
+        "最大計量：2000g",
+        "0表示"
+      ],
+      "references": [
+        "A scale with a tablet in a leather case on it that weighs 926 grams.",
+        "A digital scale that is weighing something that weighs 926 grams.",
+        "A scale reads 926 grams and has a black case on it.",
+        "the number 926 is on a white machine",
+        "A padfolio is weighed on a scale which says \"926g\" on the screen."
+      ]
+    },
+    "d5ccd36c19120929": {
+      "image_id": "d5ccd36c19120929",
+      "image_name": "d5ccd36c19120929.jpg",
+      "prediction": "there is a building that has a moon on the side of it",
+      "raw_prediction": "",
+      "prediction_before_cleanup": "",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"MOON BAR\", position=bottom-right. Caption:",
+      "ocr_texts": [
+        "MOON BAR"
+      ],
+      "references": [
+        "A small establishment called Moon Bar has a crescent shaped, illuminated moon above the entrance.",
+        "Dark store front with the name MOON BAR on the top.",
+        "A building has a sign on it that says Moon Bar.",
+        "The outside view of Moon Bar from the street.",
+        "Night time, street side view of the Moon Bar."
+      ]
+    },
+    "2f39a8f0171a2e82": {
+      "image_id": "2f39a8f0171a2e82",
+      "image_name": "2f39a8f0171a2e82.jpg",
+      "prediction": "there is a yellow taxi driving down the street in front of a store",
+      "raw_prediction": "",
+      "prediction_before_cleanup": ",",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"SHOEGASM\", position=center; [2] text=\"PIZZA\", position=middle-left; [3] text=\"AREHOUSE\", position=center. Caption:",
+      "ocr_texts": [
+        "SHOEGASM",
+        "PIZZA",
+        "AREHOUSE"
+      ],
+      "references": [
+        "A storefront of Shoegasm where they are having a warehouse sale.",
+        "Brown storefront with words that says Shoegasm on it.",
+        "Man walking outside a store that says Shoegasm.",
+        "Brown store front with the word Shoegasm above it.",
+        "A store called Shoegasm has a sign in the window advertising a warehouse sale."
+      ]
+    },
+    "32ef1c4fd6663175": {
+      "image_id": "32ef1c4fd6663175",
+      "image_name": "32ef1c4fd6663175.jpg",
+      "prediction": "this is a black and white photo of a man with dreadlocks",
+      "raw_prediction": "b & w",
+      "prediction_before_cleanup": "b & w",
+      "fallback_used": true,
+      "fallback_reason": "too_short",
+      "prompt": "OCR in reading order: [1] text=\"HBA\", position=center. Caption:",
+      "ocr_texts": [
+        "HBA"
+      ],
+      "references": [
+        "A man in dreadlocks wearing a white long sleeve shirt with an HBA logo on the top front and sleeve of the shirt.",
+        "the word hba that is on a shirt",
+        "A man stands with his arms crossed wearing a shirt with HBA on the arms and chest.",
+        "A young man with a shirt that says HBA.",
+        "a man wearing a long sleeve shirt with the HBA logo on his chest and arms."
+      ]
+    },
+    "0611069bfe97ef91": {
+      "image_id": "0611069bfe97ef91",
+      "image_name": "0611069bfe97ef91.jpg",
+      "prediction": "there are a lot of street signs on the side of the road",
+      "raw_prediction": "",
+      "prediction_before_cleanup": ":",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"Town Centre\", position=top-center; [2] text=\"Town Hall\", position=center; [3] text=\"Centru Comercial\", position=center. Caption:",
+      "ocr_texts": [
+        "Town Centre",
+        "Town Hall",
+        "Centru Comercial"
+      ],
+      "references": [
+        "The signs show where the center of town and the shopping area is.",
+        "Road sign that is giving directions to different locations with arrows pointing, and one of the signs says Town Centre.",
+        "A blue sign indicates that Town Hall is straight ahead.",
+        "A sign informs that the town center is straight ahead.",
+        "Everything is straight ahead except for Insula \"Cotu Mic\", which is to the right."
+      ]
+    },
+    "46715680cd7dd1b9": {
+      "image_id": "46715680cd7dd1b9",
+      "image_name": "46715680cd7dd1b9.jpg",
+      "prediction": "there are three cell phones sitting next to each other on display",
+      "raw_prediction": "[ 2",
+      "prediction_before_cleanup": ": [ 2",
+      "fallback_used": true,
+      "fallback_reason": "too_short",
+      "prompt": "OCR in reading order: [1] text=\"Googk\", position=top-center. Caption:",
+      "ocr_texts": [
+        "Googk"
+      ],
+      "references": [
+        "Screen of a foldable device that says Google on top.",
+        "Device with four screens with one that says Google on it.",
+        "Some electrical devices which have the word Google at the top left.",
+        "a Google icon that is on the phone",
+        "four 10 inch google tablets with desktop screens standing upright"
+      ]
+    },
+    "6521e28498876ca1": {
+      "image_id": "6521e28498876ca1",
+      "image_name": "6521e28498876ca1.jpg",
+      "prediction": "there is a close up of an open book on a table",
+      "raw_prediction": "",
+      "prediction_before_cleanup": ":",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"self-satisfaction, and from thence to gather promise of new\", position=center; [2] text=\"guage can describe.\", position=middle-left. Caption:",
+      "ocr_texts": [
+        "self-satisfaction, and from thence to gather promise of new",
+        "guage can describe."
+      ],
+      "references": [
+        "The text on the page of a book begins with one word, which is Nothing.",
+        "A book is open to a page that starts with the word nothing.",
+        "A book is open to a page that starts with Nothing is more painful.",
+        "The page of the novel starts with a large capital N.",
+        "A page from a book talks about the painfulness of inaction."
+      ]
+    },
+    "4134e276835f0bb7": {
+      "image_id": "4134e276835f0bb7",
+      "image_name": "4134e276835f0bb7.jpg",
+      "prediction": "star wars the new jedi order by sean williams and shane dix",
+      "raw_prediction": "]",
+      "prediction_before_cleanup": ": ]",
+      "fallback_used": true,
+      "fallback_reason": "too_short",
+      "prompt": "OCR in reading order: [1] text=\"STAR\", position=top-center; [2] text=\"WARS\", position=top-center; [3] text=\"FORCE\", position=middle-left. Caption:",
+      "ocr_texts": [
+        "STAR",
+        "WARS",
+        "FORCE"
+      ],
+      "references": [
+        "The Star Wars book with a Jedi on its cover was written by Sean Williams and Shane Dix.",
+        "Sean Williams and Shane Dix wrote the Star Wars the New Jedi Order book.",
+        "The Star Wars book was written by Sean Williams and Shane Dix.",
+        "a star wars book is not a hard back book",
+        "A green book about Star Wars is shown."
+      ]
+    },
+    "7b777cd4aec101e4": {
+      "image_id": "7b777cd4aec101e4",
+      "image_name": "7b777cd4aec101e4.jpg",
+      "prediction": "two baseball players in a dugout talking to each other",
+      "raw_prediction": "two baseball players in a dugout talking to each other",
+      "prediction_before_cleanup": "two baseball players in a dugout talking to each other",
+      "fallback_used": false,
+      "fallback_reason": null,
+      "prompt": "Caption:",
+      "ocr_texts": [],
+      "references": [
+        "Man holding a bat while wearing a Chargers jersey.",
+        "Two athletes smiling at one another with one in uniform and another with the NB logo on his sleeve.",
+        "Two baseball players talking from the Storm Chasers",
+        "a man has the letter C on his white jersey",
+        "the letters NB on the side of a shirt"
+      ]
+    },
+    "3f2d13c846eb4541": {
+      "image_id": "3f2d13c846eb4541",
+      "image_name": "3f2d13c846eb4541.jpg",
+      "prediction": "there is a yellow street sign on the side of the road",
+      "raw_prediction": "",
+      "prediction_before_cleanup": "",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"PROXIMIDAD\", position=middle-left; [2] text=\"DE SEMAFORO\", position=bottom-left; [3] text=\"A 100 m\", position=bottom-right. Caption:",
+      "ocr_texts": [
+        "PROXIMIDAD",
+        "DE SEMAFORO",
+        "A 100 m"
+      ],
+      "references": [
+        "A street scene with a sign reading Proximidad de Semaforo.",
+        "the word proximidad that is on a yellow sign",
+        "A street sign says Proximidad de semaforo on it.",
+        "A yellow, diamond shaped sign has the words traffic light proximity, written in Spanish, underneath it.",
+        "A crosswalk is on this street 100 meters up ahead."
+      ]
+    },
+    "8dc903eeab115200": {
+      "image_id": "8dc903eeab115200",
+      "image_name": "8dc903eeab115200.jpg",
+      "prediction": "there is a group of baseball players standing together in a huddle",
+      "raw_prediction": "##ly,",
+      "prediction_before_cleanup": "##ly,",
+      "fallback_used": true,
+      "fallback_reason": "too_short",
+      "prompt": "OCR in reading order: [1] text=\"MYERS\", position=middle-left; [2] text=\"EVANS\", position=center. Caption:",
+      "ocr_texts": [
+        "MYERS",
+        "EVANS"
+      ],
+      "references": [
+        "A man in a baseball uniform has the name Evans and the number 17 on it.",
+        "Some ball players celebrate, including people named Myers and Evans.",
+        "Baseball players, including Myers and Evans, stand together facing the crowd.",
+        "A baseball team is on the field including #8 MYERS AND #17 EVANS.",
+        "A baseball player with the last name Evans is celebrating with his team."
+      ]
+    },
+    "90ca854541e275bf": {
+      "image_id": "90ca854541e275bf",
+      "image_name": "90ca854541e275bf.jpg",
+      "prediction": "there are two women that are playing baseball on the field",
+      "raw_prediction": "",
+      "prediction_before_cleanup": "",
+      "fallback_used": true,
+      "fallback_reason": "empty",
+      "prompt": "OCR in reading order: [1] text=\"anD\", position=center. Caption:",
+      "ocr_texts": [
+        "anD"
+      ],
+      "references": [
+        "Women's softball with a girl wearing the number 2 jersey",
+        "Two softball players wearing their uniforms, with one of they having the number 2 on her jersey.",
+        "Women's Softball Team that play for San Diego #2 and #8.",
+        "Two female baseball players wearing blue tops one of whom is number two, look ready to play.",
+        "Player number 2 walks away from a teammate who is pointing to something."
+      ]
+    }
+  }
+}

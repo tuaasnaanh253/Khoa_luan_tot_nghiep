@@ -1,0 +1,16 @@
+{
+  "variant": "P1_text",
+  "scores": {
+    "num_images": 128,
+    "BLEU-1": 0.6138107416875871,
+    "BLEU-2": 0.41245973483863163,
+    "BLEU-3": 0.27845465778437456,
+    "BLEU-4": 0.1827796418719696,
+    "ROUGE-L": 0.3812294329814182,
+    "CIDEr": 0.5669076569289307
+  },
+  "best_epoch": 1,
+  "best_monitor_cider": 0.6069508184877718,
+  "adapter_dir": "C:\\Image_Captioning\\Data\\week9_prompt_ablation\\smoke\\P1_text\\best_adapter",
+  "predictions_path": "C:\\Image_Captioning\\Data\\week9_prompt_ablation\\smoke\\P1_text\\predictions.json"
+}

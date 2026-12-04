@@ -1,0 +1,24 @@
+{
+  "best_epoch": 11,
+  "best_val_loss": 2.973818343774214,
+  "selection_metric": "validation_loss",
+  "early_stopping_min_delta": 0.01,
+  "early_stopping_patience": 3,
+  "run_mode": "full",
+  "ocr_config": {
+    "confidence": 0.7,
+    "max_regions": 3,
+    "max_words": 12,
+    "ocr_dropout_prob": 0.1
+  },
+  "lora_config": {
+    "r": 8,
+    "alpha": 16,
+    "dropout": 0.05,
+    "target_modules": [
+      "query",
+      "key",
+      "value"
+    ]
+  }
+}

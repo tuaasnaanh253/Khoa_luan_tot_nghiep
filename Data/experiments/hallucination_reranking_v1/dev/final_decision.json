@@ -1,0 +1,50 @@
+{
+  "experiment": "hallucination_reranking_v1",
+  "stage": "dev",
+  "num_images": 652,
+  "best_config": "decoder_preserving",
+  "best_weights": {
+    "decoder": 0.5,
+    "clip": 0.35,
+    "ocr_support": 0.1,
+    "unsupported_number": 0.2,
+    "repetition": 0.05,
+    "excessive_copy": 0.1,
+    "invalid": 1.0
+  },
+  "current_metrics": {
+    "num_images": 652,
+    "BLEU-1": 0.675649070997825,
+    "BLEU-2": 0.4952904054972588,
+    "BLEU-3": 0.35092661632054273,
+    "BLEU-4": 0.24446454912941548,
+    "ROUGE-L": 0.4724371421427834,
+    "CIDEr": 0.9513870026372447,
+    "CHAIRi": 0.367601246105919,
+    "CHAIRs": 0.75,
+    "object_mentions": 2568,
+    "hallucinated_mentions": 944,
+    "captions_with_hallucination": 489
+  },
+  "candidate_metrics": {
+    "num_images": 652,
+    "BLEU-1": 0.6910139945984911,
+    "BLEU-2": 0.5061190658395434,
+    "BLEU-3": 0.3652020506006953,
+    "BLEU-4": 0.2600286950033287,
+    "ROUGE-L": 0.4822764423174386,
+    "CIDEr": 1.0356902042535616,
+    "CHAIRi": 0.3270237615787354,
+    "CHAIRs": 0.6993865030674846,
+    "object_mentions": 2483,
+    "hallucinated_mentions": 812,
+    "captions_with_hallucination": 456
+  },
+  "candidate_is_better": true,
+  "promotion_performed": false,
+  "current_files_untouched": [
+    "C:\\Image_Captioning\\Data\\full_textcaps_validation_final\\BLIP_no_OCR_full_validation_predictions.json",
+    "C:\\Image_Captioning\\Data\\full_textcaps_validation_final\\BLIP_OCR_Final_full_validation_predictions.json"
+  ],
+  "experiment_output": "C:\\Image_Captioning\\Data\\experiments\\hallucination_reranking_v1\\dev"
+}

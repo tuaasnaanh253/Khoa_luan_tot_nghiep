@@ -1,0 +1,42 @@
+{
+  "experiment": "Week 7 - Fine-tune BLIP text decoder with OCR text using LoRA",
+  "created_at_utc": "2026-10-09T10:01:39.766742+00:00",
+  "run_mode": "full",
+  "split": "val_dev",
+  "num_images": 2532,
+  "scores": {
+    "BLIP_no_OCR": {
+      "num_images": 2532,
+      "BLEU-1": 0.593144983288119,
+      "BLEU-2": 0.3965858976649212,
+      "BLEU-3": 0.2619031103928834,
+      "BLEU-4": 0.17017852967014555,
+      "ROUGE-L": 0.3774132278563745,
+      "CIDEr": 0.5179381623481641
+    },
+    "BLIP_OCR_LoRA": {
+      "num_images": 2532,
+      "BLEU-1": 0.6002334984907854,
+      "BLEU-2": 0.4270553022259578,
+      "BLEU-3": 0.3024220306213248,
+      "BLEU-4": 0.2116579509621007,
+      "ROUGE-L": 0.43548443932982356,
+      "CIDEr": 0.6978872947178745
+    }
+  },
+  "delta_lora_minus_baseline": {
+    "BLEU-1": 0.007088515202666401,
+    "BLEU-2": 0.030469404561036584,
+    "BLEU-3": 0.04051892022844139,
+    "BLEU-4": 0.04147942129195514,
+    "ROUGE-L": 0.05807121147344907,
+    "CIDEr": 0.17994913236971033
+  },
+  "best_val_loss": 2.973818343774214,
+  "generation_config": {
+    "max_new_tokens": 40,
+    "num_beams": 5,
+    "repetition_penalty": 1.2,
+    "early_stopping": true
+  }
+}

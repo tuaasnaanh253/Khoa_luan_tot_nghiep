@@ -1,0 +1,1023 @@
+{
+  "clip_model": "openai/clip-vit-base-patch32",
+  "stage": "dev",
+  "items": {
+    "00155bc9538a26ed": {
+      "image_id": "00155bc9538a26ed",
+      "image_name": "00155bc9538a26ed.jpg",
+      "prompt": "OCR in reading order: [1] text=\"CE\", position=middle-left, confidence=high; [2] text=\"BV4469\", position=middle-right, confidence=high; [3] text=\"ANTIQUE\", position=middle-right, confidence=high. Caption:",
+      "ocr_texts": [
+        "CE",
+        "BV4469",
+        "ANTIQUE"
+      ],
+      "references": [
+        "A yellow classic car has a Florida license plate.",
+        "A yellow car has a license plate that reads BV4469.",
+        "A yellow and black car with the license plate BV4 469.",
+        "Yellow car parked with a plate that reads BV4469.",
+        "A yellow vintage car has a blue license plate on the rear which reads BV4469."
+      ],
+      "candidates": [
+        {
+          "caption": "a yellow car is parked in a parking lot with other cars in the background",
+          "decoder_score": -0.4834546148777008,
+          "source": "multi_beam",
+          "clip_score": 28.246889114379883
+        },
+        {
+          "caption": "a yellow car is parked in a parking lot with other cars behind it",
+          "decoder_score": -0.5123733878135681,
+          "source": "multi_beam",
+          "clip_score": 26.42999839782715
+        },
+        {
+          "caption": "a yellow car is parked in a parking space with other cars in the background",
+          "decoder_score": -0.526174008846283,
+          "source": "multi_beam",
+          "clip_score": 27.920364379882812
+        },
+        {
+          "caption": "a yellow car is parked in a parking lot with other cars in the background and one has a license plate that says chevy",
+          "decoder_score": -0.5369568467140198,
+          "source": "multi_beam",
+          "clip_score": 27.950645446777344
+        },
+        {
+          "caption": "a yellow car is parked in a parking lot with other cars around it",
+          "decoder_score": -0.546363115310669,
+          "source": "multi_beam",
+          "clip_score": 26.284759521484375
+        },
+        {
+          "caption": "3 ] text = \" antique \", position = middle - right, confidence = high. caption : an old yellow car with a license plate that says chevy on it",
+          "decoder_score": null,
+          "source": "current_final",
+          "clip_score": 27.04645347595215
+        }
+      ]
+    },
+    "0017c0c45277ee1a": {
+      "image_id": "0017c0c45277ee1a",
+      "image_name": "0017c0c45277ee1a.jpg",
+      "prompt": "OCR in reading order: [1] text=\"DALAT\", position=center, confidence=high; [2] text=\"KONTUM\", position=center, confidence=high; [3] text=\"EN\", position=center, confidence=high. Caption:",
+      "ocr_texts": [
+        "DALAT",
+        "KONTUM",
+        "EN"
+      ],
+      "references": [
+        "Two people on ladders fix a sign labeled Lien Dahn I, II, and III",
+        "Two men climb ladders near a big list that includes 1961-1966.",
+        "Two men climb ladders in front of a large wall that says Lien Dahn and then two columns of words.",
+        "Some men on ladders in front of a giant poster, the city Saigon is mentioned.",
+        "Two men on ladders are in front of a huge sign that starts with the word KET."
+      ],
+      "candidates": [
+        {
+          "caption": "a man climbing a ladder to the top of a sign that says ket oua tam",
+          "decoder_score": -0.5225896239280701,
+          "source": "multi_beam",
+          "clip_score": 33.2913818359375
+        },
+        {
+          "caption": "a man climbing up a ladder next to a sign that says ket oua tam",
+          "decoder_score": -0.5230342745780945,
+          "source": "multi_beam",
+          "clip_score": 34.99468994140625
+        },
+        {
+          "caption": "a man climbing a ladder to the top of a sign that says ket oua tam in white letters",
+          "decoder_score": -0.5656346082687378,
+          "source": "multi_beam",
+          "clip_score": 35.74113082885742
+        },
+        {
+          "caption": "a man climbing a ladder to the top of a sign that says ket oua tam hich choi choi choi - choi - choi - choi - ti",
+          "decoder_score": -0.6921960711479187,
+          "source": "multi_beam",
+          "clip_score": 32.274723052978516
+        },
+        {
+          "caption": "a man climbing a ladder to the top of a sign that says ket oua tam hich choi choi choi - choi - choi - choi - ton - tai -",
+          "decoder_score": -0.6949431896209717,
+          "source": "multi_beam",
+          "clip_score": 32.04963684082031
+        },
+        {
+          "caption": "[ 3 ] text = \" en \", position = center, confidence = high. caption : a man climbing a ladder to the top of a sign that says ket oua tam",
+          "decoder_score": null,
+          "source": "current_final",
+          "clip_score": 30.81888771057129
+        }
+      ]
+    },
+    "004cada0dea66c27": {
+      "image_id": "004cada0dea66c27",
+      "image_name": "004cada0dea66c27.jpg",
+      "prompt": "OCR in reading order: [1] text=\"ONE\", position=top-right, confidence=high; [2] text=\"SOAP\", position=middle-right, confidence=high; [3] text=\"CONCENTRATED\", position=bottom-right, confidence=high. Caption:",
+      "ocr_texts": [
+        "ONE",
+        "SOAP",
+        "CONCENTRATED"
+      ],
+      "references": [
+        "Ad for an event with the words \"Pure White Rock Potash\" in the middle.",
+        "Pure white rock Potash sign that is blue and white",
+        "The name on the old soap package is Pure White Rock Potash.",
+        "A blue and white poster reading Pure White Rock Potash.",
+        "\"Pure White Rock Potash\" is printed on an advertisement."
+      ],
+      "candidates": [
+        {
+          "caption": "an advertisement for pure white rock potato",
+          "decoder_score": -0.5315850377082825,
+          "source": "multi_beam",
+          "clip_score": 37.37968826293945
+        },
+        {
+          "caption": "a poster for pure white rock potato",
+          "decoder_score": -0.5453418493270874,
+          "source": "multi_beam",
+          "clip_score": 37.139400482177734
+        },
+        {
+          "caption": "a vintage advertisement for pure white rock potato",
+          "decoder_score": -0.5736565589904785,
+          "source": "multi_beam",
+          "clip_score": 38.72990798950195
+        },
+        {
+          "caption": "a poster for pure white rock potash",
+          "decoder_score": -0.5818027257919312,
+          "source": "multi_beam",
+          "clip_score": 37.76060485839844
+        },
+        {
+          "caption": "an advertisement for pure white rock potash",
+          "decoder_score": -0.584013819694519,
+          "source": "multi_beam",
+          "clip_score": 40.479408264160156
+        }
+      ]
+    },
+    "004e627c688b6000": {
+      "image_id": "004e627c688b6000",
+      "image_name": "004e627c688b6000.jpg",
+      "prompt": "Caption:",
+      "ocr_texts": [],
+      "references": [
+        "The walls is covered in graffiti with one of the tags reading 4ES,UP.",
+        "Abandoned building with graffiti including one that says Mesup.",
+        "Wall full of graffiti and the name MES-UP on the wall.'",
+        "A heavily grafittied building has words like Mes Up and Riser spray painted on it,",
+        "A lot of graffiti on a wall - one logo says 4ES.UP"
+      ],
+      "candidates": [
+        {
+          "caption": "a building with graffiti on the walls and a tree in front of it",
+          "decoder_score": -0.5383943915367126,
+          "source": "multi_beam",
+          "clip_score": 31.7257137298584
+        },
+        {
+          "caption": "a building with graffiti on the side of it has a tree in front of it",
+          "decoder_score": -0.5445967316627502,
+          "source": "multi_beam",
+          "clip_score": 28.45444679260254
+        },
+        {
+          "caption": "a building with graffiti on the side of it and a tree in front of it",
+          "decoder_score": -0.5507605671882629,
+          "source": "multi_beam",
+          "clip_score": 30.0322265625
+        },
+        {
+          "caption": "a building with graffiti on it has a tree in front of it",
+          "decoder_score": -0.5614005923271179,
+          "source": "multi_beam",
+          "clip_score": 28.94614028930664
+        },
+        {
+          "caption": "a building with graffiti on the walls has a tree in front of it",
+          "decoder_score": -0.5629697442054749,
+          "source": "multi_beam",
+          "clip_score": 29.66146469116211
+        }
+      ]
+    },
+    "00618561e219c7f8": {
+      "image_id": "00618561e219c7f8",
+      "image_name": "00618561e219c7f8.jpg",
+      "prompt": "OCR in reading order: [1] text=\"THE ORNAMENT\", position=middle-left, confidence=high; [2] text=\"DAY 66\", position=middle-left, confidence=high. Caption:",
+      "ocr_texts": [
+        "THE ORNAMENT",
+        "DAY 66"
+      ],
+      "references": [
+        "an ornament on a tree reading Day 66 The ornament",
+        "A Christmas bauble and a sign reading Day 66, the Ornament.",
+        "Ornament hanging on a tree and the word Day 66 on there.",
+        "Golden ornament hanging on a tree and says \"The ornament\" next to it.",
+        "A silver ornament hanging on a tree is meant to represent day 66."
+      ],
+      "candidates": [
+        {
+          "caption": "a shiny christmas ornament hangs on a christmas tree",
+          "decoder_score": -0.5129534602165222,
+          "source": "multi_beam",
+          "clip_score": 28.909360885620117
+        },
+        {
+          "caption": "a shiny ornament hangs on a christmas tree",
+          "decoder_score": -0.5136095285415649,
+          "source": "multi_beam",
+          "clip_score": 28.89458465576172
+        },
+        {
+          "caption": "a shiny ornament hangs on a christmas tree with the city in the background",
+          "decoder_score": -0.5263544917106628,
+          "source": "multi_beam",
+          "clip_score": 28.50530242919922
+        },
+        {
+          "caption": "a shiny christmas ornament hangs on a christmas tree with the city in the background",
+          "decoder_score": -0.5290453433990479,
+          "source": "multi_beam",
+          "clip_score": 28.361495971679688
+        },
+        {
+          "caption": "a christmas ornament hangs on a christmas tree with the city in the background",
+          "decoder_score": -0.5292108654975891,
+          "source": "multi_beam",
+          "clip_score": 28.18577003479004
+        },
+        {
+          "caption": "a christmas ornament hangs on a tree with the city of new york in the background",
+          "decoder_score": null,
+          "source": "current_final",
+          "clip_score": 27.610525131225586
+        }
+      ]
+    },
+    "0068742ad35c2586": {
+      "image_id": "0068742ad35c2586",
+      "image_name": "0068742ad35c2586.jpg",
+      "prompt": "OCR in reading order: [1] text=\"X38\", position=middle-left, confidence=high; [2] text=\"TRAM\", position=bottom-left, confidence=high. Caption:",
+      "ocr_texts": [
+        "X38",
+        "TRAM"
+      ],
+      "references": [
+        "the word tram that is on the street",
+        "the word tram is on the street that is outside",
+        "An accident between two vehicles and a firetruck where the word tram can be seen on the road.",
+        "The word TRAM is on the street in white lettering.",
+        "The fire trick is parked at the Tram station with several fireman standing by."
+      ],
+      "candidates": [
+        {
+          "caption": "a group of people standing in front of a train that has the word ram on it",
+          "decoder_score": -0.5910131335258484,
+          "source": "multi_beam",
+          "clip_score": 18.821760177612305
+        },
+        {
+          "caption": "a group of people standing in front of a train that says ram on it",
+          "decoder_score": -0.6074866056442261,
+          "source": "multi_beam",
+          "clip_score": 19.081098556518555
+        },
+        {
+          "caption": "a group of people standing in front of a bus that says ram on it",
+          "decoder_score": -0.6151080131530762,
+          "source": "multi_beam",
+          "clip_score": 20.376585006713867
+        },
+        {
+          "caption": "a group of people standing in front of a train that says ram on the side",
+          "decoder_score": -0.6192212700843811,
+          "source": "multi_beam",
+          "clip_score": 18.567285537719727
+        },
+        {
+          "caption": "a group of people standing in front of a bus that says ram on the side",
+          "decoder_score": -0.6276769638061523,
+          "source": "multi_beam",
+          "clip_score": 20.26129722595215
+        }
+      ]
+    },
+    "00689c649b17c484": {
+      "image_id": "00689c649b17c484",
+      "image_name": "00689c649b17c484.jpg",
+      "prompt": "Caption:",
+      "ocr_texts": [],
+      "references": [
+        "Black and red keyboard that says the NUM LOCK key in purple.",
+        "A orange illuminated keyboard has an asterisk key above the 9 key.",
+        "Black keyboard that has a number 8 next to the number 7 key.",
+        "The caps lock button on the key board is colored in purple.",
+        "A black keyboard shows the letters a, s, d, and f in pink writing on the keys."
+      ],
+      "candidates": [
+        {
+          "caption": "a black keyboard with red letters on it",
+          "decoder_score": -0.6168469786643982,
+          "source": "multi_beam",
+          "clip_score": 31.456666946411133
+        },
+        {
+          "caption": "a black keyboard with a red glow on it",
+          "decoder_score": -0.6485442519187927,
+          "source": "multi_beam",
+          "clip_score": 33.23640060424805
+        },
+        {
+          "caption": "a black keyboard with red letters on the keys",
+          "decoder_score": -0.6791334748268127,
+          "source": "multi_beam",
+          "clip_score": 30.6458740234375
+        },
+        {
+          "caption": "a black keyboard with a red glow on the key board",
+          "decoder_score": -0.6856585144996643,
+          "source": "multi_beam",
+          "clip_score": 33.14214324951172
+        },
+        {
+          "caption": "a black keyboard with a red glow on the keys",
+          "decoder_score": -0.6875434517860413,
+          "source": "multi_beam",
+          "clip_score": 32.02157974243164
+        }
+      ]
+    },
+    "006f4870f0a038de": {
+      "image_id": "006f4870f0a038de",
+      "image_name": "006f4870f0a038de.jpg",
+      "prompt": "OCR in reading order: [1] text=\"OS\", position=top-center, confidence=high; [2] text=\"OSCARS\", position=middle-right, confidence=high; [3] text=\"THE\", position=middle-right, confidence=high. Caption:",
+      "ocr_texts": [
+        "OS",
+        "OSCARS",
+        "THE"
+      ],
+      "references": [
+        "Anne Hathaway showing off her dress at the Oscars red carpet.",
+        "an oscars sign that is next to a lady",
+        "Celebrity wearing a dress in front of a sign that says OSCARS.",
+        "A celebrity poses next to a sign that says \"The Oscars\" on it.",
+        "A woman stands for pictures at the Oscars."
+      ],
+      "candidates": [
+        {
+          "caption": "two pictures of a woman wearing a pink dress with the word oscars on it",
+          "decoder_score": -0.5183542966842651,
+          "source": "multi_beam",
+          "clip_score": 34.90046691894531
+        },
+        {
+          "caption": "two photos of a woman wearing a pink dress with the word oscars on it",
+          "decoder_score": -0.5193485617637634,
+          "source": "multi_beam",
+          "clip_score": 35.35224914550781
+        },
+        {
+          "caption": "two pictures of a woman wearing a pink dress with the words oscars on it",
+          "decoder_score": -0.5294190049171448,
+          "source": "multi_beam",
+          "clip_score": 33.8224983215332
+        },
+        {
+          "caption": "two photos of a woman in a pink dress with the word oscars on it",
+          "decoder_score": -0.5346588492393494,
+          "source": "multi_beam",
+          "clip_score": 35.03331756591797
+        },
+        {
+          "caption": "two photos of anne hatley on the oscars red carpet",
+          "decoder_score": -0.5348544716835022,
+          "source": "multi_beam",
+          "clip_score": 32.238800048828125
+        }
+      ]
+    },
+    "009e76edf23c89df": {
+      "image_id": "009e76edf23c89df",
+      "image_name": "009e76edf23c89df.jpg",
+      "prompt": "OCR in reading order: [1] text=\"TOTO\", position=top-left, confidence=high; [2] text=\"STOP\", position=middle-right, confidence=high; [3] text=\"SPRAY\", position=middle-right, confidence=high. Caption:",
+      "ocr_texts": [
+        "TOTO",
+        "STOP",
+        "SPRAY"
+      ],
+      "references": [
+        "A remote for a Toto system is displayed next to instructions for it.",
+        "A remote control has the \"STOP\" button at the very top.",
+        "a remote has the word stop at the top",
+        "A remote next to a sticker with the word TOTO in the top left.",
+        "A white piece of paper which has the word toto on it in pale blue."
+      ],
+      "candidates": [
+        {
+          "caption": "a close up of a remote control that says toto on the back of it",
+          "decoder_score": -0.5613584518432617,
+          "source": "multi_beam",
+          "clip_score": 27.4149112701416
+        },
+        {
+          "caption": "a close up of a remote control that says toto on the side of it",
+          "decoder_score": -0.5655171871185303,
+          "source": "multi_beam",
+          "clip_score": 27.11723518371582
+        },
+        {
+          "caption": "a close up of a remote control that says toto on it",
+          "decoder_score": -0.5895653963088989,
+          "source": "multi_beam",
+          "clip_score": 27.475749969482422
+        },
+        {
+          "caption": "a close up of a remote control that says toto on the front of it",
+          "decoder_score": -0.5917130708694458,
+          "source": "multi_beam",
+          "clip_score": 27.346086502075195
+        },
+        {
+          "caption": "a close up of a remote control that says toto on the top of it",
+          "decoder_score": -0.6170021295547485,
+          "source": "multi_beam",
+          "clip_score": 27.52671241760254
+        },
+        {
+          "caption": "= high. caption : a remote control that is next to a sign that says toto",
+          "decoder_score": null,
+          "source": "current_final",
+          "clip_score": 26.46299934387207
+        }
+      ]
+    },
+    "00c3108d5e110b8a": {
+      "image_id": "00c3108d5e110b8a",
+      "image_name": "00c3108d5e110b8a.jpg",
+      "prompt": "OCR in reading order: [1] text=\"XCRC\", position=middle-right, confidence=medium; [2] text=\"SD\", position=bottom-center, confidence=high. Caption:",
+      "ocr_texts": [
+        "XCRC",
+        "SD"
+      ],
+      "references": [
+        "A basketball player in a red #50 jersey takes a shot that is blocked by a player in a white jersey.",
+        "Number 50 tries to guard number 42, who shoots the ball.",
+        "a basketball game, with one of the players wearing red jersey number 50",
+        "A basketball player wearing red and the number 50 is outjumped at the hoop by his opponent wearing white.",
+        "Player number 50 is trying to block the ball."
+      ],
+      "candidates": [
+        {
+          "caption": "a basketball player has the number 60 on his jersey",
+          "decoder_score": -0.4966183304786682,
+          "source": "multi_beam",
+          "clip_score": 25.918289184570312
+        },
+        {
+          "caption": "a basketball player with the number 60 on his jersey is going up for a shot",
+          "decoder_score": -0.5182499885559082,
+          "source": "multi_beam",
+          "clip_score": 27.170785903930664
+        },
+        {
+          "caption": "a basketball player has the number 50 on his jersey",
+          "decoder_score": -0.5258810520172119,
+          "source": "multi_beam",
+          "clip_score": 26.182695388793945
+        },
+        {
+          "caption": "a basketball player with the number 60 on his jersey is going to the hoop",
+          "decoder_score": -0.5302441716194153,
+          "source": "multi_beam",
+          "clip_score": 26.255298614501953
+        },
+        {
+          "caption": "a basketball player with the number 50 on his jersey is going up for a shot",
+          "decoder_score": -0.5337400436401367,
+          "source": "multi_beam",
+          "clip_score": 27.26009750366211
+        }
+      ]
+    },
+    "00c7f84d61adce05": {
+      "image_id": "00c7f84d61adce05",
+      "image_name": "00c7f84d61adce05.jpg",
+      "prompt": "OCR in reading order: [1] text=\"PRODUCTO:\", position=middle-right, confidence=high; [2] text=\"RA2250\", position=bottom-right, confidence=high; [3] text=\"Ligero\", position=bottom-center, confidence=high. Caption:",
+      "ocr_texts": [
+        "PRODUCTO:",
+        "RA2250",
+        "Ligero"
+      ],
+      "references": [
+        "A bottle which is labled in Spanish reads, \"Realyt's\".",
+        "Orange jar with a white label that says REALYTS on it.",
+        "an amber bottle with a white lid is from Realy's",
+        "A white and brown bottle with the word Realty's on label.",
+        "A brown bottle with a white top which has the word Producto on it."
+      ],
+      "candidates": [
+        {
+          "caption": "a bottle of planty's is sitting on a table",
+          "decoder_score": -0.6145612001419067,
+          "source": "multi_beam",
+          "clip_score": 24.805641174316406
+        },
+        {
+          "caption": "a bottle of planty's products sits on a table",
+          "decoder_score": -0.6371000409126282,
+          "source": "multi_beam",
+          "clip_score": 27.90747833251953
+        },
+        {
+          "caption": "a bottle of planty's is on a table",
+          "decoder_score": -0.655570387840271,
+          "source": "multi_beam",
+          "clip_score": 24.14924430847168
+        },
+        {
+          "caption": "a bottle of planty's is sitting on a shelf",
+          "decoder_score": -0.6606337428092957,
+          "source": "multi_beam",
+          "clip_score": 26.327043533325195
+        },
+        {
+          "caption": "a bottle of planty's producto is on a table",
+          "decoder_score": -0.6610433459281921,
+          "source": "multi_beam",
+          "clip_score": 27.255626678466797
+        },
+        {
+          "caption": "a bottle of plant's producto is sitting on a table",
+          "decoder_score": null,
+          "source": "current_final",
+          "clip_score": 28.420766830444336
+        }
+      ]
+    },
+    "00cbc381888d9ffb": {
+      "image_id": "00cbc381888d9ffb",
+      "image_name": "00cbc381888d9ffb.jpg",
+      "prompt": "Caption:",
+      "ocr_texts": [],
+      "references": [
+        "The clock on the side of a row of wooden panels shows the time as 10:52.",
+        "Number two wrote on the banner sign that is blue, white, and red.",
+        "White and black clock with the hands pointing to the 10 and 11.",
+        "The clock on the wall displays a time of 10:52.",
+        "A clock is displayed and off in the distance, the number 2 is written sideways on the wall."
+      ],
+      "candidates": [
+        {
+          "caption": "a clock is on the side of a building",
+          "decoder_score": -0.6145337224006653,
+          "source": "multi_beam",
+          "clip_score": 29.157743453979492
+        },
+        {
+          "caption": "a clock is on the side of a building with a red and white face",
+          "decoder_score": -0.633933424949646,
+          "source": "multi_beam",
+          "clip_score": 31.235050201416016
+        },
+        {
+          "caption": "a clock is on the outside of a building",
+          "decoder_score": -0.6388304829597473,
+          "source": "multi_beam",
+          "clip_score": 29.357511520385742
+        },
+        {
+          "caption": "a clock is on the side of a building that says it's time to go",
+          "decoder_score": -0.6813538074493408,
+          "source": "multi_beam",
+          "clip_score": 29.199127197265625
+        },
+        {
+          "caption": "a clock is on the side of a building with a red and white number on it",
+          "decoder_score": -0.6917890906333923,
+          "source": "multi_beam",
+          "clip_score": 30.260282516479492
+        },
+        {
+          "caption": "a clock with the time of 11 o'clock is hanging on a wall",
+          "decoder_score": null,
+          "source": "current_final",
+          "clip_score": 29.095272064208984
+        }
+      ]
+    },
+    "00e69701a85ee1a3": {
+      "image_id": "00e69701a85ee1a3",
+      "image_name": "00e69701a85ee1a3.jpg",
+      "prompt": "OCR in reading order: [1] text=\"Information\", position=middle-left, confidence=high. Caption:",
+      "ocr_texts": [
+        "Information"
+      ],
+      "references": [
+        "A sign board for information in an empty train station.",
+        "A train with a yellow car is stopped at a station, there are two people waiting at the station and there is a sign with information listed on it.",
+        "Yellow train arriving at a station with a sign that says Information.",
+        "Yellow and green train going to a stop which says \"Information\" in white letters.",
+        "An information sign is posted on a train station platform."
+      ],
+      "candidates": [
+        {
+          "caption": "a yellow train is pulling into a train station",
+          "decoder_score": -0.6619251370429993,
+          "source": "multi_beam",
+          "clip_score": 29.7646484375
+        },
+        {
+          "caption": "a yellow train is pulling into a train station with a sign that says 1 on it",
+          "decoder_score": -0.6924859285354614,
+          "source": "multi_beam",
+          "clip_score": 29.6018009185791
+        },
+        {
+          "caption": "a yellow train is pulling into a train station with a sign that says on it",
+          "decoder_score": -0.707278847694397,
+          "source": "multi_beam",
+          "clip_score": 29.672348022460938
+        },
+        {
+          "caption": "a yellow train is pulling into a train station with a sign that says 1 on the side",
+          "decoder_score": -0.7080458402633667,
+          "source": "multi_beam",
+          "clip_score": 29.857816696166992
+        },
+        {
+          "caption": "a yellow train is pulling into a train station with a sign that says 1 on the platform",
+          "decoder_score": -0.7133450508117676,
+          "source": "multi_beam",
+          "clip_score": 31.315258026123047
+        },
+        {
+          "caption": "a yellow train at a train station with a sign that says station 1 on it",
+          "decoder_score": null,
+          "source": "current_final",
+          "clip_score": 29.391469955444336
+        }
+      ]
+    },
+    "00e9ff4c6baa2ab6": {
+      "image_id": "00e9ff4c6baa2ab6",
+      "image_name": "00e9ff4c6baa2ab6.jpg",
+      "prompt": "OCR in reading order: [1] text=\"BREAKFAST\", position=top-center, confidence=high; [2] text=\"ONE\", position=top-left, confidence=high; [3] text=\"WAY\", position=top-center, confidence=high. Caption:",
+      "ocr_texts": [
+        "BREAKFAST",
+        "ONE",
+        "WAY"
+      ],
+      "references": [
+        "A street corner with a restaurant or bar called the Corner La Esquina",
+        "Corner store with the sign saying \"The Corner\".",
+        "Cars parked outside of a store which says \"The Corner\".",
+        "An alley corner, that has a sign that has a store called The Corner on it.",
+        "la esquina the corner diner is on a corner"
+      ],
+      "candidates": [
+        {
+          "caption": "a corner restaurant on the corner of a street with cars parked in front of it",
+          "decoder_score": -0.5708435773849487,
+          "source": "multi_beam",
+          "clip_score": 29.68979835510254
+        },
+        {
+          "caption": "a corner restaurant on the corner of a city street",
+          "decoder_score": -0.6225138306617737,
+          "source": "multi_beam",
+          "clip_score": 28.629440307617188
+        },
+        {
+          "caption": "a corner restaurant on the corner of a city street with cars parked on the sidewalk",
+          "decoder_score": -0.6292924880981445,
+          "source": "multi_beam",
+          "clip_score": 30.057815551757812
+        },
+        {
+          "caption": "a corner restaurant on the corner of a city street with cars parked in front",
+          "decoder_score": -0.6305975914001465,
+          "source": "multi_beam",
+          "clip_score": 29.400691986083984
+        },
+        {
+          "caption": "a corner restaurant on the corner of a city street with cars parked on the road",
+          "decoder_score": -0.6479305624961853,
+          "source": "multi_beam",
+          "clip_score": 29.122892379760742
+        },
+        {
+          "caption": "a corner restaurant is on the corner of a street with cars parked in front of it",
+          "decoder_score": null,
+          "source": "current_final",
+          "clip_score": 30.28924560546875
+        }
+      ]
+    },
+    "011e4cefd7a1f14c": {
+      "image_id": "011e4cefd7a1f14c",
+      "image_name": "011e4cefd7a1f14c.jpg",
+      "prompt": "OCR in reading order: [1] text=\"inInn\", position=top-left, confidence=high; [2] text=\"CHICKEN\", position=top-center, confidence=high; [3] text=\"COFFEE LOUNGE\", position=top-center, confidence=high. Caption:",
+      "ocr_texts": [
+        "inInn",
+        "CHICKEN",
+        "COFFEE LOUNGE"
+      ],
+      "references": [
+        "A silver car's license plate is CYJ650 in black lettering.",
+        "A store with the word Inn on the sign says they have specialty groceries.",
+        "An old grey car with the license plate of CYJ650.",
+        "Old cars in a parking lot with the grey car plate reading \"CY J650\"",
+        "A grey car in front of a series a store front, one of which is advertising Spicy Thai food."
+      ],
+      "candidates": [
+        {
+          "caption": "a silver car is parked in a parking lot with other cars in the background",
+          "decoder_score": -0.4579774737358093,
+          "source": "multi_beam",
+          "clip_score": 27.08021354675293
+        },
+        {
+          "caption": "a silver car is parked in a parking lot with other cars in front of it",
+          "decoder_score": -0.49917683005332947,
+          "source": "multi_beam",
+          "clip_score": 25.538803100585938
+        },
+        {
+          "caption": "a car is parked in a parking lot with other cars in the background",
+          "decoder_score": -0.49928125739097595,
+          "source": "multi_beam",
+          "clip_score": 24.20592498779297
+        },
+        {
+          "caption": "a silver car is parked in a parking lot with other cars behind it",
+          "decoder_score": -0.5105333924293518,
+          "source": "multi_beam",
+          "clip_score": 25.654157638549805
+        },
+        {
+          "caption": "a silver car is parked in a parking lot with other cars and people in the background",
+          "decoder_score": -0.5181697607040405,
+          "source": "multi_beam",
+          "clip_score": 27.35539436340332
+        },
+        {
+          "caption": "##ion : a silver car is parked in a parking lot with other cars in the background",
+          "decoder_score": null,
+          "source": "current_final",
+          "clip_score": 26.28382110595703
+        }
+      ]
+    },
+    "015efa517e260a6c": {
+      "image_id": "015efa517e260a6c",
+      "image_name": "015efa517e260a6c.jpg",
+      "prompt": "OCR in reading order: [1] text=\"PETROBRAS\", position=top-center, confidence=high; [2] text=\"viva\", position=middle-left, confidence=high; [3] text=\"QUINAS\", position=center, confidence=high. Caption:",
+      "ocr_texts": [
+        "PETROBRAS",
+        "viva",
+        "QUINAS"
+      ],
+      "references": [
+        "Number 10 in a soccer match is behind the other players",
+        "Soccer players playing in a stadium that says Petrobras there.",
+        "Soccer players playing in a stadium that says VIVA on the side.",
+        "2 teams going after soccer ball with a wall behind them that has petrobras on it",
+        "Petrobras is one of the sponsors of a soccer match being played."
+      ],
+      "candidates": [
+        {
+          "caption": "a group of people playing soccer in front of a sign that says petrobras",
+          "decoder_score": -0.4028906524181366,
+          "source": "multi_beam",
+          "clip_score": 31.850210189819336
+        },
+        {
+          "caption": "a group of people playing soccer in front of a banner that says petrobras",
+          "decoder_score": -0.4153454601764679,
+          "source": "multi_beam",
+          "clip_score": 32.372230529785156
+        },
+        {
+          "caption": "a group of people playing soccer in front of a wall that says petrobras",
+          "decoder_score": -0.42403528094291687,
+          "source": "multi_beam",
+          "clip_score": 29.989036560058594
+        },
+        {
+          "caption": "a group of people playing soccer in front of a wall with the words petrobras on it",
+          "decoder_score": -0.42961326241493225,
+          "source": "multi_beam",
+          "clip_score": 32.91690444946289
+        },
+        {
+          "caption": "a group of men playing soccer in front of a wall that says petrobras",
+          "decoder_score": -0.4419086277484894,
+          "source": "multi_beam",
+          "clip_score": 31.393596649169922
+        }
+      ]
+    },
+    "015fc2723bbb4488": {
+      "image_id": "015fc2723bbb4488",
+      "image_name": "015fc2723bbb4488.jpg",
+      "prompt": "OCR in reading order: [1] text=\"diet\", position=center, confidence=high; [2] text=\"calories\", position=bottom-center, confidence=high; [3] text=\"zero\", position=bottom-center, confidence=high. Caption:",
+      "ocr_texts": [
+        "diet",
+        "calories",
+        "zero"
+      ],
+      "references": [
+        "Bunch of bottles of pepsi on a rack in a store",
+        "Five different varieties of Pepsi are displayed on a store shelf.",
+        "Pepsi shows several different brands of soda that have no caffeine.",
+        "Soda bottles next to one another with one that says PEPSI.",
+        "A row of bottles on a shelf say diet pepsi and pepsi max."
+      ],
+      "candidates": [
+        {
+          "caption": "several bottles of pepsi are lined up on a shelf",
+          "decoder_score": -0.5052424073219299,
+          "source": "multi_beam",
+          "clip_score": 35.05281066894531
+        },
+        {
+          "caption": "bottles of pepsi are lined up on a shelf",
+          "decoder_score": -0.5345858335494995,
+          "source": "multi_beam",
+          "clip_score": 33.29225540161133
+        },
+        {
+          "caption": "several bottles of pepsi on a shelf",
+          "decoder_score": -0.5817333459854126,
+          "source": "multi_beam",
+          "clip_score": 34.43185806274414
+        },
+        {
+          "caption": "several bottles of pepsi are on a shelf",
+          "decoder_score": -0.6030665636062622,
+          "source": "multi_beam",
+          "clip_score": 34.815975189208984
+        },
+        {
+          "caption": "several bottles of pepsi are lined up in a row",
+          "decoder_score": -0.6196634769439697,
+          "source": "multi_beam",
+          "clip_score": 33.4138298034668
+        }
+      ]
+    },
+    "0160f87d5e672ea7": {
+      "image_id": "0160f87d5e672ea7",
+      "image_name": "0160f87d5e672ea7.jpg",
+      "prompt": "OCR in reading order: [1] text=\"ISKEY\", position=bottom-left, confidence=high; [2] text=\"SKEY\", position=bottom-left, confidence=high; [3] text=\"WH\", position=bottom-right, confidence=high. Caption:",
+      "ocr_texts": [
+        "ISKEY",
+        "SKEY",
+        "WH"
+      ],
+      "references": [
+        "Three shelves filled with Jack Daniel's Old No. 7 whiskeyand a Frate logo in the bottom corner.",
+        "A mass array of stacked Jack Daniel bottles.",
+        "Many bottles of Jack Daniels lined up in a shelf.",
+        "A display of several bottles of Jack Daniel's whisky.",
+        "Many bottles of Jack Daniel's No. 7 whiskey are on shelves."
+      ],
+      "candidates": [
+        {
+          "caption": "many bottles of jack daniels whiskey lined up on a shelf",
+          "decoder_score": -0.5735303163528442,
+          "source": "multi_beam",
+          "clip_score": 34.37883758544922
+        },
+        {
+          "caption": "many bottles of whiskey are lined up on a shelf",
+          "decoder_score": -0.5775792002677917,
+          "source": "multi_beam",
+          "clip_score": 32.24684524536133
+        },
+        {
+          "caption": "many bottles of whiskey sit on a shelf with the word skey written on them",
+          "decoder_score": -0.5824984312057495,
+          "source": "multi_beam",
+          "clip_score": 30.24327850341797
+        },
+        {
+          "caption": "many bottles of whiskey sit on a shelf with the word skey on them",
+          "decoder_score": -0.5832937955856323,
+          "source": "multi_beam",
+          "clip_score": 30.36107063293457
+        },
+        {
+          "caption": "many bottles of whiskey sit on a shelf with the word skey on it",
+          "decoder_score": -0.6106624603271484,
+          "source": "multi_beam",
+          "clip_score": 30.3133487701416
+        },
+        {
+          "caption": "many bottles of whiskey are lined up on a shelf with the word skey on them",
+          "decoder_score": null,
+          "source": "current_final",
+          "clip_score": 31.084257125854492
+        }
+      ]
+    },
+    "016b57639f13e1dc": {
+      "image_id": "016b57639f13e1dc",
+      "image_name": "016b57639f13e1dc.jpg",
+      "prompt": "Caption:",
+      "ocr_texts": [],
+      "references": [
+        "A bottle contains a unique beverage which combines coffee and beer.",
+        "The drink is from the company Dark Star Brewery",
+        "Bottle of superior coffee beer sits on a marble table alone.",
+        "A bottle of Espresso flavored beer from the Dark Star Brewery.",
+        "the word espresson can be found on the bottle"
+      ],
+      "candidates": [
+        {
+          "caption": "a bottle of espresso coffee sits on a counter",
+          "decoder_score": -0.3096409738063812,
+          "source": "multi_beam",
+          "clip_score": 33.93692398071289
+        },
+        {
+          "caption": "a bottle of espresso coffee sits on a counter top",
+          "decoder_score": -0.3395167887210846,
+          "source": "multi_beam",
+          "clip_score": 33.726295471191406
+        },
+        {
+          "caption": "a bottle of espresso coffee sitting on a counter",
+          "decoder_score": -0.3674868941307068,
+          "source": "multi_beam",
+          "clip_score": 34.319705963134766
+        },
+        {
+          "caption": "a bottle of espresso coffee sits on a table",
+          "decoder_score": -0.3752383589744568,
+          "source": "multi_beam",
+          "clip_score": 32.25835418701172
+        },
+        {
+          "caption": "a brown bottle of espresso coffee sits on a counter",
+          "decoder_score": -0.3766568601131439,
+          "source": "multi_beam",
+          "clip_score": 34.72321319580078
+        }
+      ]
+    },
+    "0181953a3ab18ae3": {
+      "image_id": "0181953a3ab18ae3",
+      "image_name": "0181953a3ab18ae3.jpg",
+      "prompt": "OCR in reading order: [1] text=\"NGWAHBUS風華捷運公司\", position=bottom-left, confidence=high. Caption:",
+      "ocr_texts": [
+        "NGWAHBUS風華捷運公司"
+      ],
+      "references": [
+        "Wah bus hit a yellow dump truck bus.",
+        "A Wah Bus is in front of construction zone.",
+        "A parking lot that has a white bus that says wah bus on the side.",
+        "A bus with the words \"Wah Bus\" on the side has crashed into a truck.",
+        "A public bus with the visible words 'ng Wha Bus' is turning left onto a very busy street that also has road construction."
+      ],
+      "candidates": [
+        {
+          "caption": "a bus that has the word ngwah bus on it",
+          "decoder_score": -0.3804592490196228,
+          "source": "multi_beam",
+          "clip_score": 28.406051635742188
+        },
+        {
+          "caption": "a bus with the word ngwah bus on the side of it",
+          "decoder_score": -0.38749930262565613,
+          "source": "multi_beam",
+          "clip_score": 28.988262176513672
+        },
+        {
+          "caption": "a bus with the word ngwah bus on it",
+          "decoder_score": -0.3926696479320526,
+          "source": "multi_beam",
+          "clip_score": 28.616432189941406
+        },
+        {
+          "caption": "a bus that says ngwah bus on the side of the road",
+          "decoder_score": -0.3960753381252289,
+          "source": "multi_beam",
+          "clip_score": 29.295804977416992
+        },
+        {
+          "caption": "a bus with the words ngwah bus on it",
+          "decoder_score": -0.40531694889068604,
+          "source": "multi_beam",
+          "clip_score": 28.22272491455078
+        }
+      ]
+    }
+  }
+}

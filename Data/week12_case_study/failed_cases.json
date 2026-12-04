@@ -1,0 +1,920 @@
+[
+  {
+    "image_id": "6652d4ccc348f012",
+    "image_name": "6652d4ccc348f012.jpg",
+    "delta_CIDEr": -1.366592706290324,
+    "baseline_CIDEr": 1.4784285534847017,
+    "final_CIDEr": 0.11183584719437772,
+    "final_CHAIRi": 0.5,
+    "final_CHAIRs": 1,
+    "ocr_copy_ratio": 1.0,
+    "error_labels": "E6_possible_ocr_noise;E9_object_hallucination",
+    "references": [
+      "A stop sign sits in front of an apartment complex.",
+      "the word stop that is on a sign outside",
+      "Building behind a red sign that says STOP on it.",
+      "A stop sign stands in front of a tan three story building.",
+      "The red sign  in front of the building says to stop."
+    ],
+    "ocr_texts": [
+      "STOP",
+      "JANSSENS"
+    ],
+    "prompt": "OCR in reading order: [1] text=\"STOP\", position=center, confidence=high; [2] text=\"JANSSENS\", position=bottom-center, confidence=high. Caption:",
+    "baseline_caption": "there is a stop sign that is in front of a building",
+    "final_caption": "##ion : a red and white stop sign in front of a building with windows and a sign that says janssens janssens",
+    "baseline_metrics": {
+      "BLEU-1": 0.8333333331944446,
+      "BLEU-2": 0.728219081130291,
+      "BLEU-3": 0.5418533812362262,
+      "BLEU-4": 0.36462858612813337,
+      "ROUGE-L": 0.5930555555555556,
+      "CIDEr": 1.4784285534847017,
+      "METEOR": 0.6038032945736435
+    },
+    "final_metrics": {
+      "BLEU-1": 0.4999999999772728,
+      "BLEU-2": 0.46291004986473344,
+      "BLEU-3": 0.3499514023709113,
+      "BLEU-4": 0.2591641360593213,
+      "ROUGE-L": 0.4513742071881607,
+      "CIDEr": 0.11183584719437772,
+      "METEOR": 0.47821969696969696
+    },
+    "baseline_CHAIR": {
+      "generated_objects": [
+        "sign",
+        "building"
+      ],
+      "reference_objects": [
+        "apartment",
+        "building",
+        "complex",
+        "sign",
+        "sits",
+        "stop",
+        "story"
+      ],
+      "hallucinated_objects": [],
+      "CHAIRi": 0.0,
+      "CHAIRs": 0
+    },
+    "final_CHAIR": {
+      "generated_objects": [
+        "ion",
+        "stop",
+        "sign",
+        "building",
+        "window",
+        "sign",
+        "janssens",
+        "janssens"
+      ],
+      "reference_objects": [
+        "apartment",
+        "building",
+        "complex",
+        "sign",
+        "sits",
+        "stop",
+        "story"
+      ],
+      "hallucinated_objects": [
+        "ion",
+        "window",
+        "janssens",
+        "janssens"
+      ],
+      "CHAIRi": 0.5,
+      "CHAIRs": 1
+    }
+  },
+  {
+    "image_id": "9082d5a7cfb2baa7",
+    "image_name": "9082d5a7cfb2baa7.jpg",
+    "delta_CIDEr": -1.3105309501513376,
+    "baseline_CIDEr": 2.1377150128370115,
+    "final_CIDEr": 0.827184062685674,
+    "final_CHAIRi": 0.3333333333333333,
+    "final_CHAIRs": 1,
+    "ocr_copy_ratio": 0.3333333333333333,
+    "error_labels": "E6_possible_ocr_noise;E9_object_hallucination",
+    "references": [
+      "Street with a red sign on a building that says \"CASTA\".",
+      "Sign hanging on a pole that says No Access to 17th st.",
+      "A street sign states there is no access to 17th st.",
+      "A street sign under a pride flag indicates that there is no access to 17th street.",
+      "a road sign saying no access to 17th street"
+    ],
+    "ocr_texts": [
+      "ST",
+      "NOPARKING",
+      "BRITISH NOIR"
+    ],
+    "prompt": "OCR in reading order: [1] text=\"ST\", position=center, confidence=high; [2] text=\"NOPARKING\", position=bottom-center, confidence=high; [3] text=\"BRITISH NOIR\", position=bottom-right, confidence=high. Caption:",
+    "baseline_caption": "there is a street sign that says no access to 17 st",
+    "final_caption": "a street sign that says no parking on it",
+    "baseline_metrics": {
+      "BLEU-1": 0.8333333331944446,
+      "BLEU-2": 0.728219081130291,
+      "BLEU-3": 0.5963868148031946,
+      "BLEU-4": 0.4659538414352776,
+      "ROUGE-L": 0.5666135881104034,
+      "CIDEr": 2.1377150128370115,
+      "METEOR": 0.7812500000000001
+    },
+    "final_metrics": {
+      "BLEU-1": 0.7777777776049386,
+      "BLEU-2": 0.6236095643194133,
+      "BLEU-3": 0.4807498566549901,
+      "BLEU-4": 6.55996556926105e-05,
+      "ROUGE-L": 0.42361111111111116,
+      "CIDEr": 0.827184062685674,
+      "METEOR": 0.41333333333333333
+    },
+    "baseline_CHAIR": {
+      "generated_objects": [
+        "street",
+        "sign",
+        "access"
+      ],
+      "reference_objects": [
+        "access",
+        "building",
+        "casta",
+        "flag",
+        "pole",
+        "pride",
+        "road",
+        "sign",
+        "state",
+        "street"
+      ],
+      "hallucinated_objects": [],
+      "CHAIRi": 0.0,
+      "CHAIRs": 0
+    },
+    "final_CHAIR": {
+      "generated_objects": [
+        "street",
+        "sign",
+        "parking"
+      ],
+      "reference_objects": [
+        "access",
+        "building",
+        "casta",
+        "flag",
+        "pole",
+        "pride",
+        "road",
+        "sign",
+        "state",
+        "street"
+      ],
+      "hallucinated_objects": [
+        "parking"
+      ],
+      "CHAIRi": 0.3333333333333333,
+      "CHAIRs": 1
+    }
+  },
+  {
+    "image_id": "0516b96f324d3185",
+    "image_name": "0516b96f324d3185.jpg",
+    "delta_CIDEr": -1.261935477246337,
+    "baseline_CIDEr": 1.461033735198762,
+    "final_CIDEr": 0.19909825795242492,
+    "final_CHAIRi": 0.4,
+    "final_CHAIRs": 1,
+    "ocr_copy_ratio": 0.0,
+    "error_labels": "E6_possible_ocr_noise;E7_blip_ignored_ocr;E9_object_hallucination",
+    "references": [
+      "A plaque on the wall that credits the Tearfund UK to help open the workshop.",
+      "A plaque gives credit to those who helped build a workshop.",
+      "the word Trevor that is on a sign",
+      "A gold framed sign has the date of 20th Sept. 1982.",
+      "A plaque on the wall states that the workshop was opened in 1982."
+    ],
+    "ocr_texts": [
+      "THIS WORKSHOP WAS BUILT",
+      "ARCHBISHOP OF THE PROVINCE OF THE INDIAN OCEAN"
+    ],
+    "prompt": "OCR in reading order: [1] text=\"THIS WORKSHOP WAS BUILT\", position=top-center, confidence=high; [2] text=\"ARCHBISHOP OF THE PROVINCE OF THE INDIAN OCEAN\", position=bottom-center, confidence=high. Caption:",
+    "baseline_caption": "there is a plaque on the wall that says the workshop was built",
+    "final_caption": "a gold framed sign that says workshop was built with the help of teaching uk and was opened on 20th september 1932",
+    "baseline_metrics": {
+      "BLEU-1": 0.7692307691124263,
+      "BLEU-2": 0.6698641269518808,
+      "BLEU-3": 0.588640654731026,
+      "BLEU-4": 0.49735673553053267,
+      "ROUGE-L": 0.6923076923076923,
+      "CIDEr": 1.461033735198762,
+      "METEOR": 0.6964028776978417
+    },
+    "final_metrics": {
+      "BLEU-1": 0.6363636363347108,
+      "BLEU-2": 0.3892494720626471,
+      "BLEU-3": 0.24744880156817534,
+      "BLEU-4": 0.16804500805879954,
+      "ROUGE-L": 0.4513742071881607,
+      "CIDEr": 0.19909825795242492,
+      "METEOR": 0.48822605965463106
+    },
+    "baseline_CHAIR": {
+      "generated_objects": [
+        "plaque",
+        "wall",
+        "workshop"
+      ],
+      "reference_objects": [
+        "credit",
+        "date",
+        "gold",
+        "plaque",
+        "sign",
+        "tearfund",
+        "trevor",
+        "uk",
+        "wall",
+        "workshop"
+      ],
+      "hallucinated_objects": [],
+      "CHAIRi": 0.0,
+      "CHAIRs": 0
+    },
+    "final_CHAIR": {
+      "generated_objects": [
+        "gold",
+        "sign",
+        "workshop",
+        "help",
+        "september"
+      ],
+      "reference_objects": [
+        "credit",
+        "date",
+        "gold",
+        "plaque",
+        "sign",
+        "tearfund",
+        "trevor",
+        "uk",
+        "wall",
+        "workshop"
+      ],
+      "hallucinated_objects": [
+        "help",
+        "september"
+      ],
+      "CHAIRi": 0.4,
+      "CHAIRs": 1
+    }
+  },
+  {
+    "image_id": "b8b2b6ed85d79c00",
+    "image_name": "b8b2b6ed85d79c00.jpg",
+    "delta_CIDEr": -0.9668431430434024,
+    "baseline_CIDEr": 1.23632278074349,
+    "final_CIDEr": 0.26947963770008765,
+    "final_CHAIRi": 0.5,
+    "final_CHAIRs": 1,
+    "ocr_copy_ratio": 0.0,
+    "error_labels": "E6_possible_ocr_noise;E7_blip_ignored_ocr;E9_object_hallucination",
+    "references": [
+      "A fancy Ebel watch with roman numerals XII and VI on it.",
+      "A silver watch with diamonds in it says Ebel.",
+      "An Ebel brand watch with diamonds arounf the edges and in place of the numbers.",
+      "An Ebel watch face is shown with many diamonds on it.",
+      "A close up of an EBEL brand watch set to 2:27."
+    ],
+    "ocr_texts": [
+      "XII",
+      "EBEL",
+      "MADE"
+    ],
+    "prompt": "OCR in reading order: [1] text=\"XII\", position=center, confidence=high; [2] text=\"EBEL\", position=center, confidence=high; [3] text=\"MADE\", position=bottom-center, confidence=high. Caption:",
+    "baseline_caption": "an image of a close up of a wrist watch with diamonds",
+    "final_caption": "a ladies's watch with a diamond bezel on the face",
+    "baseline_metrics": {
+      "BLEU-1": 0.6666666665555557,
+      "BLEU-2": 0.5504818824693483,
+      "BLEU-3": 0.4496443129440351,
+      "BLEU-4": 0.3170233137953831,
+      "ROUGE-L": 0.43821839080459773,
+      "CIDEr": 1.23632278074349,
+      "METEOR": 0.42592592592592593
+    },
+    "final_metrics": {
+      "BLEU-1": 0.5999999999400001,
+      "BLEU-2": 0.25819888971990695,
+      "BLEU-3": 2.027400664963992e-06,
+      "BLEU-4": 5.873949093995857e-09,
+      "ROUGE-L": 0.3577712609970674,
+      "CIDEr": 0.26947963770008765,
+      "METEOR": 0.31250000000000006
+    },
+    "baseline_CHAIR": {
+      "generated_objects": [
+        "watch",
+        "diamond"
+      ],
+      "reference_objects": [
+        "brand",
+        "diamond",
+        "ebel",
+        "edge",
+        "face",
+        "numeral",
+        "place",
+        "watch"
+      ],
+      "hallucinated_objects": [],
+      "CHAIRi": 0.0,
+      "CHAIRs": 0
+    },
+    "final_CHAIR": {
+      "generated_objects": [
+        "lady",
+        "diamond",
+        "bezel",
+        "face"
+      ],
+      "reference_objects": [
+        "brand",
+        "diamond",
+        "ebel",
+        "edge",
+        "face",
+        "numeral",
+        "place",
+        "watch"
+      ],
+      "hallucinated_objects": [
+        "lady",
+        "bezel"
+      ],
+      "CHAIRi": 0.5,
+      "CHAIRs": 1
+    }
+  },
+  {
+    "image_id": "f87135cc1aef6c43",
+    "image_name": "f87135cc1aef6c43.jpg",
+    "delta_CIDEr": -0.8542100785854433,
+    "baseline_CIDEr": 1.6850004581911027,
+    "final_CIDEr": 0.8307903796056594,
+    "final_CHAIRi": 0.0,
+    "final_CHAIRs": 0,
+    "ocr_copy_ratio": 0.0,
+    "error_labels": "E1_no_selected_ocr",
+    "references": [
+      "A close up shot of a white keyboard with letter D and F closest in view.",
+      "Part of a keyboard showing W, E, R, and T as the top line of letters.",
+      "A keyboard is shown focused on the D and F keys",
+      "A white keyboard has keys that have letters like E, R and T on them.",
+      "key pads for s,e, r, d and f"
+    ],
+    "ocr_texts": [],
+    "prompt": "Caption:",
+    "baseline_caption": "there is a close up of a white keyboard with the letters d and f",
+    "final_caption": "a white keyboard with the letter d on it",
+    "baseline_metrics": {
+      "BLEU-1": 0.933333333208889,
+      "BLEU-2": 0.7302967432411099,
+      "BLEU-3": 0.5897597461353479,
+      "BLEU-4": 0.43000007599554424,
+      "ROUGE-L": 0.7055730809674028,
+      "CIDEr": 1.6850004581911027,
+      "METEOR": 0.7087053571428573
+    },
+    "final_metrics": {
+      "BLEU-1": 0.8888888887901236,
+      "BLEU-2": 0.6666666665879631,
+      "BLEU-3": 0.5026316273559422,
+      "BLEU-4": 0.38141656158453924,
+      "ROUGE-L": 0.45692883895131076,
+      "CIDEr": 0.8307903796056594,
+      "METEOR": 0.36351165980795613
+    },
+    "baseline_CHAIR": {
+      "generated_objects": [
+        "keyboard",
+        "letter"
+      ],
+      "reference_objects": [
+        "close",
+        "closest",
+        "d",
+        "e",
+        "f",
+        "key",
+        "keyboard",
+        "letter",
+        "line",
+        "pad",
+        "part",
+        "r",
+        "s",
+        "shot",
+        "t"
+      ],
+      "hallucinated_objects": [],
+      "CHAIRi": 0.0,
+      "CHAIRs": 0
+    },
+    "final_CHAIR": {
+      "generated_objects": [
+        "keyboard",
+        "letter",
+        "d"
+      ],
+      "reference_objects": [
+        "close",
+        "closest",
+        "d",
+        "e",
+        "f",
+        "key",
+        "keyboard",
+        "letter",
+        "line",
+        "pad",
+        "part",
+        "r",
+        "s",
+        "shot",
+        "t"
+      ],
+      "hallucinated_objects": [],
+      "CHAIRi": 0.0,
+      "CHAIRs": 0
+    }
+  },
+  {
+    "image_id": "171f43c875d913b6",
+    "image_name": "171f43c875d913b6.jpg",
+    "delta_CIDEr": -0.8052050164188078,
+    "baseline_CIDEr": 1.5306506079289652,
+    "final_CIDEr": 0.7254455915101574,
+    "final_CHAIRi": 0.5,
+    "final_CHAIRs": 1,
+    "ocr_copy_ratio": 0.6666666666666666,
+    "error_labels": "E6_possible_ocr_noise;E9_object_hallucination",
+    "references": [
+      "A bottle of clear care medical ointment sits on a shelf with other bottles and creams.",
+      "Toiletries sitting with a bottle of contact solution saying protective case is included.",
+      "Tall bottle of Clear Care next to some other bottles",
+      "Many bottles including one that says Clear Care.",
+      "A bottle of Clear Care contact lens solution sits with other health and beauty products."
+    ],
+    "ocr_texts": [
+      "CLEAR",
+      "quap",
+      "NORUB"
+    ],
+    "prompt": "OCR in reading order: [1] text=\"CLEAR\", position=middle-right, confidence=high; [2] text=\"quap\", position=middle-right, confidence=high; [3] text=\"NORUB\", position=middle-right, confidence=high. Caption:",
+    "baseline_caption": "there is a bottle of clear care sitting on a counter next to other items",
+    "final_caption": "a bottle of clear quap next to a bottle of clear quapub",
+    "baseline_metrics": {
+      "BLEU-1": 0.7999999998933335,
+      "BLEU-2": 0.5855400436896538,
+      "BLEU-3": 0.42930278049137505,
+      "BLEU-4": 0.33887143627075056,
+      "ROUGE-L": 0.6205267938237964,
+      "CIDEr": 1.5306506079289652,
+      "METEOR": 0.640427599611273
+    },
+    "final_metrics": {
+      "BLEU-1": 0.5366925751109899,
+      "BLEU-2": 0.42374134735831365,
+      "BLEU-3": 0.32088308551043865,
+      "BLEU-4": 0.2410747303643477,
+      "ROUGE-L": 0.46212121212121204,
+      "CIDEr": 0.7254455915101574,
+      "METEOR": 0.5514705882352942
+    },
+    "baseline_CHAIR": {
+      "generated_objects": [
+        "bottle",
+        "care",
+        "counter",
+        "item"
+      ],
+      "reference_objects": [
+        "beauty",
+        "bottle",
+        "care",
+        "case",
+        "contact",
+        "cream",
+        "health",
+        "ointment",
+        "product",
+        "shelf",
+        "sits",
+        "solution",
+        "toiletry"
+      ],
+      "hallucinated_objects": [
+        "counter",
+        "item"
+      ],
+      "CHAIRi": 0.5,
+      "CHAIRs": 1
+    },
+    "final_CHAIR": {
+      "generated_objects": [
+        "bottle",
+        "quap",
+        "bottle",
+        "quapub"
+      ],
+      "reference_objects": [
+        "beauty",
+        "bottle",
+        "care",
+        "case",
+        "contact",
+        "cream",
+        "health",
+        "ointment",
+        "product",
+        "shelf",
+        "sits",
+        "solution",
+        "toiletry"
+      ],
+      "hallucinated_objects": [
+        "quap",
+        "quapub"
+      ],
+      "CHAIRi": 0.5,
+      "CHAIRs": 1
+    }
+  },
+  {
+    "image_id": "683faf24809dbcc4",
+    "image_name": "683faf24809dbcc4.jpg",
+    "delta_CIDEr": -0.753413590525756,
+    "baseline_CIDEr": 1.5718742495343112,
+    "final_CIDEr": 0.8184606590085552,
+    "final_CHAIRi": 0.5,
+    "final_CHAIRs": 1,
+    "ocr_copy_ratio": 0.6666666666666666,
+    "error_labels": "E6_possible_ocr_noise;E9_object_hallucination",
+    "references": [
+      "black poster with red lettering end police impunity and website in white justiceforlevi.org",
+      "A website, \"justieforlevi.org is below red letters that say end police impunity.",
+      "Sign in Red Text saying: End Police Impunity, JusticeforLevi.org.",
+      "an end police impunity sign with a black background",
+      "A black sign that reads \"End Police Impunity\" in red bold letters."
+    ],
+    "ocr_texts": [
+      "END",
+      "IMPONITY",
+      "JUSTICEFORLEVLORG"
+    ],
+    "prompt": "OCR in reading order: [1] text=\"END\", position=top-center, confidence=high; [2] text=\"IMPONITY\", position=bottom-center, confidence=high; [3] text=\"JUSTICEFORLEVLORG\", position=bottom-center, confidence=high. Caption:",
+    "baseline_caption": "an image of a poster with the words end police impunity",
+    "final_caption": "high. caption : a red and black poster that says end police imponity",
+    "baseline_metrics": {
+      "BLEU-1": 0.5810640920739736,
+      "BLEU-2": 0.3989624187479407,
+      "BLEU-3": 0.25276293140307143,
+      "BLEU-4": 3.684615813538567e-05,
+      "ROUGE-L": 0.4485294117647059,
+      "CIDEr": 1.5718742495343112,
+      "METEOR": 0.5555555555555555
+    },
+    "final_metrics": {
+      "BLEU-1": 0.6153846152899412,
+      "BLEU-2": 0.3202563075598778,
+      "BLEU-3": 2.104751848662491e-06,
+      "BLEU-4": 5.525870141214305e-09,
+      "ROUGE-L": 0.4029062087186261,
+      "CIDEr": 0.8184606590085552,
+      "METEOR": 0.42596904533625535
+    },
+    "baseline_CHAIR": {
+      "generated_objects": [
+        "poster",
+        "police",
+        "impunity"
+      ],
+      "reference_objects": [
+        "bold",
+        "end",
+        "impunity",
+        "letter",
+        "police",
+        "poster",
+        "sign",
+        "website"
+      ],
+      "hallucinated_objects": [],
+      "CHAIRi": 0.0,
+      "CHAIRs": 0
+    },
+    "final_CHAIR": {
+      "generated_objects": [
+        "caption",
+        "poster",
+        "police",
+        "imponity"
+      ],
+      "reference_objects": [
+        "bold",
+        "end",
+        "impunity",
+        "letter",
+        "police",
+        "poster",
+        "sign",
+        "website"
+      ],
+      "hallucinated_objects": [
+        "caption",
+        "imponity"
+      ],
+      "CHAIRi": 0.5,
+      "CHAIRs": 1
+    }
+  },
+  {
+    "image_id": "25eaf6800180b68c",
+    "image_name": "25eaf6800180b68c.jpg",
+    "delta_CIDEr": -0.743551909510429,
+    "baseline_CIDEr": 0.9570377439936937,
+    "final_CIDEr": 0.21348583448326458,
+    "final_CHAIRi": 0.6666666666666666,
+    "final_CHAIRs": 1,
+    "ocr_copy_ratio": 0.0,
+    "error_labels": "E6_possible_ocr_noise;E7_blip_ignored_ocr;E9_object_hallucination",
+    "references": [
+      "A woman wears a British flag scarf with a picture of a princess and the Prince's name on it.",
+      "A woman wheres a flag that has the word William on it.",
+      "The back of a British flag with the word William on it",
+      "A woman's face is printed on a silky looking fabric with the word Willia underneath the picture.",
+      "A person has a cloth wrapped around them with a word that starts with W on it."
+    ],
+    "ocr_texts": [
+      "Willic"
+    ],
+    "prompt": "OCR in reading order: [1] text=\"Willic\", position=bottom-right, confidence=high. Caption:",
+    "baseline_caption": "there is a picture of a woman with a british flag on her back",
+    "final_caption": "a woman wearing a bag with a picture of the queen on it",
+    "baseline_metrics": {
+      "BLEU-1": 0.8571428570816327,
+      "BLEU-2": 0.679366220436365,
+      "BLEU-3": 0.48683594404612174,
+      "BLEU-4": 0.32002861010121914,
+      "ROUGE-L": 0.421464762782128,
+      "CIDEr": 0.9570377439936937,
+      "METEOR": 0.46922047507527603
+    },
+    "final_metrics": {
+      "BLEU-1": 0.7692307691715977,
+      "BLEU-2": 0.5661385170269343,
+      "BLEU-3": 0.38769860539453266,
+      "BLEU-4": 0.2762935070819686,
+      "ROUGE-L": 0.5441030723488601,
+      "CIDEr": 0.21348583448326458,
+      "METEOR": 0.4398167089436216
+    },
+    "baseline_CHAIR": {
+      "generated_objects": [
+        "adult",
+        "flag"
+      ],
+      "reference_objects": [
+        "adult",
+        "back",
+        "cloth",
+        "fabric",
+        "face",
+        "flag",
+        "name",
+        "prince",
+        "princess",
+        "scarf",
+        "w",
+        "william"
+      ],
+      "hallucinated_objects": [],
+      "CHAIRi": 0.0,
+      "CHAIRs": 0
+    },
+    "final_CHAIR": {
+      "generated_objects": [
+        "adult",
+        "bag",
+        "queen"
+      ],
+      "reference_objects": [
+        "adult",
+        "back",
+        "cloth",
+        "fabric",
+        "face",
+        "flag",
+        "name",
+        "prince",
+        "princess",
+        "scarf",
+        "w",
+        "william"
+      ],
+      "hallucinated_objects": [
+        "bag",
+        "queen"
+      ],
+      "CHAIRi": 0.6666666666666666,
+      "CHAIRs": 1
+    }
+  },
+  {
+    "image_id": "9c7d75ff8378fc04",
+    "image_name": "9c7d75ff8378fc04.jpg",
+    "delta_CIDEr": -0.7421849961292193,
+    "baseline_CIDEr": 1.0288389926646384,
+    "final_CIDEr": 0.2866539965354191,
+    "final_CHAIRi": 0.5,
+    "final_CHAIRs": 1,
+    "ocr_copy_ratio": 0.0,
+    "error_labels": "E6_possible_ocr_noise;E7_blip_ignored_ocr;E9_object_hallucination",
+    "references": [
+      "Chapter book about John Wharton life and death",
+      "Open book on a page that says the word QUAKERS on it.",
+      "A close up of a book that discusses John Wharton.",
+      "the word quartermaster is on one of the books",
+      "A close-up of a page in a book discussing Quakers and a man named Joshua Humphreys."
+    ],
+    "ocr_texts": [
+      "selves reinstated; others never did.",
+      "thirteen origin",
+      "privateers for Philadelphia customers"
+    ],
+    "prompt": "OCR in reading order: [1] text=\"selves reinstated; others never did.\", position=middle-left, confidence=high; [2] text=\"thirteen origin\", position=bottom-left, confidence=high; [3] text=\"privateers for Philadelphia customers\", position=bottom-left, confidence=high. Caption:",
+    "baseline_caption": "there is a close up of a page in a book",
+    "final_caption": "a page from a book about the history of philadelphia",
+    "baseline_metrics": {
+      "BLEU-1": 0.9090909090082646,
+      "BLEU-2": 0.852802865341038,
+      "BLEU-3": 0.8270230438969788,
+      "BLEU-4": 0.7710955776579275,
+      "ROUGE-L": 0.6143884892086332,
+      "CIDEr": 1.0288389926646384,
+      "METEOR": 0.5113636363636364
+    },
+    "final_metrics": {
+      "BLEU-1": 0.6999999998600002,
+      "BLEU-2": 0.48304589144035537,
+      "BLEU-3": 3.0781912500937016e-06,
+      "BLEU-4": 8.03428418768105e-09,
+      "ROUGE-L": 0.3342465753424658,
+      "CIDEr": 0.2866539965354191,
+      "METEOR": 0.28956422018348627
+    },
+    "baseline_CHAIR": {
+      "generated_objects": [
+        "page",
+        "book"
+      ],
+      "reference_objects": [
+        "adult",
+        "book",
+        "chapter",
+        "close-up",
+        "death",
+        "humphreys",
+        "john",
+        "life",
+        "page",
+        "quaker",
+        "quartermaster",
+        "wharton"
+      ],
+      "hallucinated_objects": [],
+      "CHAIRi": 0.0,
+      "CHAIRs": 0
+    },
+    "final_CHAIR": {
+      "generated_objects": [
+        "page",
+        "book",
+        "history",
+        "philadelphia"
+      ],
+      "reference_objects": [
+        "adult",
+        "book",
+        "chapter",
+        "close-up",
+        "death",
+        "humphreys",
+        "john",
+        "life",
+        "page",
+        "quaker",
+        "quartermaster",
+        "wharton"
+      ],
+      "hallucinated_objects": [
+        "history",
+        "philadelphia"
+      ],
+      "CHAIRi": 0.5,
+      "CHAIRs": 1
+    }
+  },
+  {
+    "image_id": "01d8880f4597da40",
+    "image_name": "01d8880f4597da40.jpg",
+    "delta_CIDEr": -0.7388615540950156,
+    "baseline_CIDEr": 1.0920735557772694,
+    "final_CIDEr": 0.35321200168225375,
+    "final_CHAIRi": 0.4,
+    "final_CHAIRs": 1,
+    "ocr_copy_ratio": 0.3333333333333333,
+    "error_labels": "E6_possible_ocr_noise;E9_object_hallucination",
+    "references": [
+      "Two blackberry phones side by side on a table.",
+      "Two cellphones sitting side by side, with one of them displaying the time as 15:27 on March 23rd.",
+      "Two Blackberries next to each other and one has 15:27 as the time on the screen.",
+      "A phone has the Blackberry logo on it and is next to another phone.",
+      "Two cellphones side by side with one saying the time is 15:27."
+    ],
+    "ocr_texts": [
+      "BlackBerry",
+      "GPRS",
+      "talk"
+    ],
+    "prompt": "OCR in reading order: [1] text=\"BlackBerry\", position=top-left, confidence=high; [2] text=\"GPRS\", position=top-center, confidence=high; [3] text=\"talk\", position=center, confidence=high. Caption:",
+    "baseline_caption": "there are two cell phones sitting side by side on a table",
+    "final_caption": "a blackberry cell phone with the screen showing a picture of a tree on it",
+    "baseline_metrics": {
+      "BLEU-1": 0.6666666665555557,
+      "BLEU-2": 0.5504818824693483,
+      "BLEU-3": 0.4948976030734708,
+      "BLEU-4": 0.40511972046972433,
+      "ROUGE-L": 0.6842948717948718,
+      "CIDEr": 1.0920735557772694,
+      "METEOR": 0.7636335784313727
+    },
+    "final_metrics": {
+      "BLEU-1": 0.5333333332977779,
+      "BLEU-2": 0.19518001457623005,
+      "BLEU-3": 1.4310092683999854e-06,
+      "BLEU-4": 3.95308837437499e-09,
+      "ROUGE-L": 0.3469852104664391,
+      "CIDEr": 0.35321200168225375,
+      "METEOR": 0.2842592592592593
+    },
+    "baseline_CHAIR": {
+      "generated_objects": [
+        "cell",
+        "cellphone",
+        "table"
+      ],
+      "reference_objects": [
+        "blackberry",
+        "cellphone",
+        "logo",
+        "march",
+        "screen",
+        "table",
+        "time"
+      ],
+      "hallucinated_objects": [
+        "cell"
+      ],
+      "CHAIRi": 0.3333333333333333,
+      "CHAIRs": 1
+    },
+    "final_CHAIR": {
+      "generated_objects": [
+        "blackberry",
+        "cell",
+        "cellphone",
+        "screen",
+        "tree"
+      ],
+      "reference_objects": [
+        "blackberry",
+        "cellphone",
+        "logo",
+        "march",
+        "screen",
+        "table",
+        "time"
+      ],
+      "hallucinated_objects": [
+        "cell",
+        "tree"
+      ],
+      "CHAIRi": 0.4,
+      "CHAIRs": 1
+    }
+  }
+]

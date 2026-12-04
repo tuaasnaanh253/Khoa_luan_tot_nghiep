@@ -1,0 +1,2818 @@
+{
+  "ba66c4ff9cb972d8": {
+    "prediction": "two bottles of drink bar juice sit on a beach with the ocean in the background",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"drin\", position=bottom-center, confidence=high; [2] text=\"juicery\", position=bottom-center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "Two bottles of drink bar juicery drinks sitting on the sand at a beach",
+      "Two bottles of juice from the Drinkbar sit in the sand.",
+      "Two bottles on the sand which says \"Drinkbar\" oni t.",
+      "Two small bottles of Drinkbar on the sand near some water.",
+      "Two small beverages that say Drinkbar juicery on them."
+    ]
+  },
+  "eb695bea8f3d1b30": {
+    "prediction": "a sony laptop with the sony logo on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"SONY\", position=center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "a Sony black lap top computer from the left angle",
+      "An open black Sony laptop on a table.",
+      "An open laptop computer is made by the Sony Corporation.",
+      "A close-up shot of a black Sony laptop.",
+      "A black Sony laptop is currently opened up."
+    ]
+  },
+  "647df7c33436f0e5": {
+    "prediction": "a stack of white boxes with the word leap on them",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"LEAP\", position=middle-right, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A stack of white boxes with a slit in the middle",
+      "Four boxes of an item called Leap are stacked up.",
+      "Four white boxes that contain an item made by Leap.",
+      "LEAP brand products in their boxes are stacked on top of each other.",
+      "Many white boxes including one on top that says LEAP."
+    ]
+  },
+  "b246086b7454248c": {
+    "prediction": "a sign that says a4005 is falling on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"A4005\", position=top-center, confidence=high; [2] text=\"EALING\", position=center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A sign pointing to the left reads A4005 Ealing.",
+      "A yellow sign with the first line having numbers and letters A4005 and the word Ealing written below it.",
+      "Street Sign that says A4005 Ealing with a left arrow.",
+      "A yellow sign with an arrow points to A 4005.",
+      "A rectangle street sign with a arrow labeled A4005 EALING"
+    ]
+  },
+  "9ef775ca34640e87": {
+    "prediction": "a girl is about to shoot a basketball ball with the word expiores on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"Expiorers\", position=bottom-center, confidence=high; [2] text=\"Lady\", position=center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "Number 22 of the Lady Exlorers is about to take a shot.",
+      "A girl in a Lady Explorers uniform it about to take a basketball shot.",
+      "a girl from the Lady explorers is getting ready to shoot the ball",
+      "A girl wearing a Lady Explorers uniform is setting up to take a basketball shot.",
+      "A girl wearing a Lady Explorers uniform is setting up to take a basketball shot."
+    ]
+  },
+  "29d786c10f5ce62a": {
+    "prediction": "a sign that says canada loves ape lad on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"Stamp your UP\", position=top-left, confidence=high; [2] text=\"APE\", position=bottom-left, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "a cartoon picture of two men with a sign that says \"CANADA LOVES APE LAD!",
+      "Two drawings of men are shown with the words Canada loves ape lad written in between them.",
+      "The side of a box decorated with two drawings of cartoon men and the words Canada loves Ape Lad on it.",
+      "The words CANADA LOVES APE LAD! are written on a box in black marker.",
+      "a page that says 'canada loves ape lad!' on it"
+    ]
+  },
+  "842744d8c550a4b6": {
+    "prediction": "three men wearing iowa t - shirts sitting on a bench",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"IOWA\", position=middle-left, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "Three Iowa Hawkeyes college students sitting on a park bench",
+      "Three guys wearing yellow shirts, with one says Iowa, sit on a bench.",
+      "Three men sitting on a bench including one whose shirt says IOWA o nit.",
+      "Three men wearing Iowa Hawkeye shirts sit on a bench.",
+      "three guys sitting on a bench wearing yellow iowa hawkeyes shirts"
+    ]
+  },
+  "40c5874fdaf7bc98": {
+    "prediction": "the cover of the album petchakovskykykyky symphony, vol 1",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"CONDUCTOR\", position=top-right, confidence=high; [2] text=\"FEDOSEYEV\", position=center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "p.tchaikovsky symphony no 1 record in a foreign languag",
+      "A record, featuring the music of Tchaikovsky, has a blue cover.",
+      "A record album of Tchaikovsky's Symphony No. 1.",
+      "Symphony record composed by P. Tchaikovsky Symphony #1.",
+      "An album cover says it has music by P. Tchaikovsky."
+    ]
+  },
+  "cf97e9fe7921d3f6": {
+    "prediction": "complete sentence : a woman is standing in front of a large screen with a presentation on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"6. Play to Your Strengths\", position=center, confidence=high; [2] text=\"8. Use Numbers\", position=center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A woman in a red sweater gives a presentation using a screen that reads \"Don't think too much.\"",
+      "Giving a presentation with the number 1 rule being don't think to much",
+      "A woman in red gives a talk and recommends to \"be yourself\".",
+      "A woman stands talking in front of a TV screen which shows a set of rules.",
+      "A woman giving a presentation has a monitor with the top line reading Don't Think Too Much."
+    ]
+  },
+  "ae4ea151f72c15ad": {
+    "prediction": "complete sentence : a boat is going down a river with a bridge in the background",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"CLAXS\", position=middle-right, confidence=medium; [2] text=\"WM4-9802\", position=center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "Boat WM4-9802 is about to pass under a bridge.",
+      "A boat with a red, white and blue flag with white letters and  numbers WM4-980s",
+      "a blue and white boat in a canel numbered wma-9802",
+      "A boat with WM4-9802 painted on its side.",
+      "A boat with the call number WM4-9802 is travelling on a canal by a bridge."
+    ]
+  },
+  "020a30ada37ca2d4": {
+    "prediction": "complete sentence : a red and white jet on the deck of a ship",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"SuperTOMCAT\", position=center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A white and red plane has Super Tomcat on the tail.",
+      "A type of plane with the word Tomcat on the tail.",
+      "a Super Tom Cat plane on an aircraft carrier",
+      "A Super Tomcat Jet sits on the runway.",
+      "A plane called the Super Tomcat is parked at the airport."
+    ]
+  },
+  "9137c587273b1c0f": {
+    "prediction": "complete sentence : a bottle of sullivan's cove whiskey next to a glass of whisky",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"COVE\", position=middle-left, confidence=high; [2] text=\"TASMANIAN\", position=middle-left, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A bottle of Sullivans Cove whiskey on the left and a glass of whiskey and ice on the right.",
+      "a sullivan's alcohol bottle that is next to a glass",
+      "A picture of Sullivans Cove bottle and a glass with golden liquid in.",
+      "a highball glass with liqour and a bottle of sullivans cove whiskey",
+      "Bottle with a blue label that says Sullivan's Cove next to a cup of alcohol."
+    ]
+  },
+  "f5528de5641931e5": {
+    "prediction": "a young girl wearing a black shirt that says aero today on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"AERO\", position=center, confidence=high; [2] text=\"SHOT\", position=center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A person wearing an aero shot sweater putting something in a trashcan",
+      "Person throwing away trash inside a bin that says VP on it.",
+      "Woman wearing a black sweater saying Aero shot throwing away garbage.",
+      "Woman wearing a black sweater that says \"ENERGY\" on it.",
+      "A woman with the words Aero Shot energy written on her hoodie"
+    ]
+  },
+  "47c776805a7e3846": {
+    "prediction": "a woman with a rolex watch on her face",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"ROLEX\", position=center, confidence=high; [2] text=\"SUBMARI\", position=center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "Woman licking a silver watch that has a black face saying ROLEX on it.",
+      "a watch that has the word Rolex on it",
+      "A Rolex watch is lying next to an image of a woman licking something.",
+      "A Rolex watch with a black face is sitting next to a picture of a woman.",
+      "Silver Rolex watch placed near a photo of a woman licking it."
+    ]
+  },
+  "aea9ee32aa90d9bd": {
+    "prediction": "a man standing in front of a subway door with a sign that says what's next to more mall places",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"What's next? No more toll gates.\", position=top-right, confidence=high; [2] text=\"STOP\", position=top-left, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A black and white image of a man looking out of a subway window at the 2nd street stop.",
+      "Woman standing in a train at a stop for 2nd St.",
+      "A man on a subway train looks out the window toward the stop for 2nd Street.",
+      "the letter 2 is on the street sign outside of the train",
+      "The subway train door is opening to the 2nd Street stop."
+    ]
+  },
+  "b3def51bbc6c1af8": {
+    "prediction": "the singularity is near by ray kurzweil on a book shelf",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"THE\", position=top-left, confidence=high; [2] text=\"YOU\", position=top-center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "Cyberculture and history bookshelf include multiple books lined up",
+      "Black book titled \"The Singularity is Near\" next to some other books.",
+      "Black and yellow book that says \"You are not a gadget\" on it.",
+      "Book by Ray Kurzweil next to another black and yellow book.",
+      "A bookshelf that is labeled Cyberculture & History has books on it."
+    ]
+  },
+  "53abc3545e4b9b22": {
+    "prediction": "a man in a red shirt is about to catch a frisbee",
+    "prompt": "",
+    "references": [
+      "Football field where a boy with number 19 shirt running.",
+      "A person in the 19 jersey runs across an empty field.",
+      "the number 19 is on the back of a jersey",
+      "the number 19 that is on a person's shirt",
+      "Soccer player running on the field with the number 19."
+    ]
+  },
+  "7eda0441fb16ed78": {
+    "prediction": "complete sentence : an old computer with the word dream money on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"commodore\", position=bottom-center, confidence=high; [2] text=\"TEXAS INSTRU\", position=bottom-right, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A very old computer with the game Blood Money on the monitor.",
+      "A Commodore computer system that has two disk drives attached.",
+      "An old grey desktop computer has a joystick next to it and the monitor says Blood Money.",
+      "The commodore computer screen saver is Blood Money.",
+      "A computer on which is loaded the game Blood Money."
+    ]
+  },
+  "34f3a01640f75937": {
+    "prediction": "complete sentence : a book titled revista tridons is on a table",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"REVISTA\", position=top-center, confidence=high; [2] text=\"LA\", position=top-left, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A pamphlet shows a profile of a child and \"La Revista Triodos\" on the front.",
+      "a couple of magazines and one that says la revista triodos",
+      "Two magazines titled La Revista Triodos lay on a table.",
+      "Two pamplets laying on a table about a bank with the booklet headibg La REVISTA TRIODOS.",
+      "Pictures of La Rivista Triodos laying on a bed."
+    ]
+  },
+  "434891a8e947f19d": {
+    "prediction": "complete sentence : a book titled macbook pro is on a shelf",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"Tiemann\", position=bottom-center, confidence=high; [2] text=\"WILEY\", position=bottom-center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "Macbook software boxes sitting on a book shelf",
+      "Five MacBook Pro books are stacked in a bookcase.",
+      "Several different Mac books sit on a shelf, including OsX Panther.",
+      "Versions of portable genius for MacBook Pro are next to a book on teaching yourself to use Panther.",
+      "Books on a shelf including one for Mac OS X."
+    ]
+  },
+  "f8e2e89dc859eb82": {
+    "prediction": "sentence : a woman wearing a blue shirt that says speak up",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"SpeakUp!\", position=bottom-center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A female is wearing a blue shirt with the words \"Speak Up\" written in red on it.",
+      "A girl wearing a Speak Up shirt is giving two thumbs up.",
+      "A lady wearing a blue t-shirt that says speak up while she has her thumbs up.",
+      "A person wearing a blue shirt with Speak Up on it gives two thumbs up.",
+      "A woman wearing a blue speak up shirt is giving a thumbs up sign and smiling."
+    ]
+  },
+  "2c296753ea709fad": {
+    "prediction": "sentence : a bar with bottles of alcohol on the shelves",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"Bud\", position=top-left, confidence=high; [2] text=\"ARD\", position=bottom-left, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "an army of one is written on a sign in a bar",
+      "Bar front that has many bottles of alcohol including Corona.",
+      "Bar with many bottles of alcohol and the words \"Pave our Lake\" on the bottom.",
+      "a bar with a poster saying Pave Our Lake",
+      "A view of the bar from right in front of the countertop with an old Louisiana poster that says \"PAVE OUR LAKE\"."
+    ]
+  },
+  "ad2c56d201d226e4": {
+    "prediction": "sentence : a baseball player swings at a pitch with a crowd in the background",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"FORP\", position=top-center, confidence=high; [2] text=\"TICKETS\", position=top-right, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A batter swings at the ball in front of the Pittsburgh Pirates dugout.",
+      "A batter hits the ball, in a stadium with adds such as 'For Pirates Tickets.'",
+      "The walls of a baseball stadium explain how to get Pirates tickets.",
+      "Baseball player playing in front of a sign which says \"For Pirates Tickets\".",
+      "A member of the Pirates baseball team is at bat."
+    ]
+  },
+  "cc6f5ffd7ec306d4": {
+    "prediction": "sentence : a yellow bmw car with bikes on the roof that says ponte",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"PONTE\", position=top-center, confidence=high; [2] text=\"HF24314\", position=bottom-center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "Tinkotff saxo car with bicycles on top riding in the street",
+      "A bunch of bicycles all on a rack on top of a bright yellow car with plate number HF 24314.",
+      "a car that has the numbers 24314 on it",
+      "Bikes are tied down to the top of the Tinkoff Saxo vehicle",
+      "A yellow car with a bunch of bikes on top has the word Saxo on the hood."
+    ]
+  },
+  "7b4f6c901fa31112": {
+    "prediction": "bottles of bourbon are on a shelf",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"for\", position=top-left, confidence=high; [2] text=\"HT\", position=middle-left, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A rack of Jim Beam bottles with a tag on them saying \"save $3.00 now\"",
+      "A bottle of Jim Beam Kentucky straight bourbon whisky.",
+      "A bottle of Jim Beam straight bourbon whiskey.",
+      "A bottle of Jim Beam has a coupon for $3.00 attached.",
+      "Bottle of alcohol with a label that says Jim Beam on it."
+    ]
+  },
+  "99a115157c85155e": {
+    "prediction": "a man is standing in front of a table that has several boxes of legos on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"Architecture\", position=top-center, confidence=high; [2] text=\"LEGO\", position=top-center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "Boxes of Architecture Legos are stacked on a glass table.",
+      "Several boxes of Lego Architecture are on a glass table.",
+      "Lego boxes are displayed on a glass top table in a store.",
+      "Black box of legos that says Architecture on the front.",
+      "Black boxes that say LEGO Architecture are stacked on a glass table."
+    ]
+  },
+  "fc7045b20448d177": {
+    "prediction": "a box of cheese from mantovo gouda and gruyre",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"CHEESE\", position=top-left, confidence=high; [2] text=\"MERLO\", position=middle-right, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "Box of Perfect Partners Cheese for wine is being displayed.",
+      "the name Mantoro that is on a red sign",
+      "Black and red box that says CHEESE on the bottom.",
+      "A box contains Cheese to eat with Red Wine.",
+      "the word Mantoro that is on a sign"
+    ]
+  },
+  "950204dd66b5ffd4": {
+    "prediction": "a tanamera store with a sign that says tanamera",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"TANAMERA\", position=top-left, confidence=high; [2] text=\"Wellness Spe & Retail Shop\", position=top-left, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "Tanamera Wellness Spa & Retail Shop offers an assortment of products.",
+      "The interior of the Tanamera store is shown.",
+      "A sign for Tanamera advertises the wellness spa and retail shop.",
+      "The inside of the Tanamera Wellness Spa and Retail shop is very clean and neatly organized.",
+      "A wellness spa and retail shop has no customers."
+    ]
+  },
+  "5068ddd3e77f1395": {
+    "prediction": "a blue jersey hangs in a locker with the number 19 on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"BARCLAYS\", position=top-left, confidence=high; [2] text=\"PREMIERSHIP\", position=top-left, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "Six jerseys in a locker room of champions names wrote on them",
+      "\"Barclay's Premiership Champions 2004-05\" is proudly displayed above these team jerseys.",
+      "the number 13 can be found on a blue shirt",
+      "A jersey that says Kalou on the back hangs at a locker.",
+      "Jerseys hanging below a sign for Barclays Premiership Champions."
+    ]
+  },
+  "017b2a8eae6f2070": {
+    "prediction": "a gold coin with the face of a woman on it",
+    "prompt": "",
+    "references": [
+      "A coin has the country name of Lëtzebuerg circling around its edge.",
+      "A 2008 coin with a silhouette of a man and the word Letzebuerg around the edge",
+      "A person is holding a coin that says Letzebuerg and has a man's head on it.",
+      "A coin is in someone's palm that is dated from 2008.",
+      "A coin labeled letzebuero sits in a man's palm."
+    ]
+  },
+  "095c2c6b32ffa8d1": {
+    "prediction": "a red and white boat is docked at a dock with other boats in the background",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"SPK 2075\", position=center, confidence=high; [2] text=\"KOL-206\", position=middle-right, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "boats side by side with the logo on one of them that says 'kol-208'",
+      "Large red and white boat that says KOL206 in the waters.",
+      "An orange and white boat is identified by KOL-206.",
+      "several boats in a harbor reading KOL 206 on one of them",
+      "Boat KOL-206 is in the water with other similar boats."
+    ]
+  },
+  "0a011acfe30b66c0": {
+    "prediction": "a box with a camera lens attached to it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"LD ASPHERICAL (IF) MACRO\", position=top-left, confidence=high; [2] text=\"TAMRON\", position=top-center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "a box that has the word tamron on the side",
+      "A camera coming out of a Tamron box.",
+      "A telephoto lens is inside a \"tamaron\" box on its side.",
+      "Camera in side a tiny box that says \"Tamron\" on it.",
+      "An open box for a Canon product lays on its side."
+    ]
+  },
+  "41b6cf0a7d56a228": {
+    "prediction": "complete sentence : six cans of coca cola zero zero on a shelf",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"ZERO CALORIE COLA\", position=middle-right, confidence=high; [2] text=\"REAL\", position=bottom-right, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "Black cans of Coca Cola Zero stacked on top of one another.",
+      "Cans of Coca Cola Zero stacked on top of one another.",
+      "Eight cans of Coca Cola are stacked up that have zero calories.",
+      "A display at the store of Coca-Cola zero cans.",
+      "8 cans of Coca Cola Zero are stacked on a counter."
+    ]
+  },
+  "67d89a95c910773f": {
+    "prediction": "complete sentence : 5 books that will wreck your life in a good way",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"Giveaway:\", position=top-right, confidence=high; [2] text=\"Jen Hatmaker\", position=center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "An advertisement for shalommama giving away 5 different books",
+      "A book by Jen Hatmaker is the focus of a meme for a book giveaway for 5 Books That Will Wreck Your Life In A Good Way.",
+      "a paperback book with the number 7 offered in a giveaway",
+      "a book with a big number 7 on it",
+      "A book written by Jen Hatmaker and 5 books that will wreck your life in a good way."
+    ]
+  },
+  "949c2a96fdc2d21a": {
+    "prediction": "complete sentence : a giant sign that says san francisco on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"MOND\", position=middle-left, confidence=high; [2] text=\"SAFEWAY\", position=middle-left, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "The San Francisco Giants stadium jumbo screen with a Coors Light ad above it.",
+      "In between the clock and the big screen at the San Francisco Giants field, is a large banner advertisement for Coors light.",
+      "The jumbo TV at a stadium with a coors light banner",
+      "A Coors Light logo can be seen on a large sign.",
+      "the word Coors is on the sign outside in daytime"
+    ]
+  },
+  "0f579336d38fc032": {
+    "prediction": "complete sentence : a computer keyboard is black and has a keypad on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"(C) 2004 J.Garcia\", position=top-left, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A black and silver alphanumeric computer keyboard with a volume controls.",
+      "Black keyboard with a button that says the number 7 on it.",
+      "A photo of a keyboard from 2004 with a hotmail address in the corner.",
+      "A keyboard that is not a qwerty keyboard with the watermark J. Garcia.",
+      "A black computer keyboard with an email address for j garcia."
+    ]
+  },
+  "ec95322fbb425e5a": {
+    "prediction": "an open book with the word index on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"HIEROGLYPHICS\", position=top-right, confidence=high; [2] text=\"INTERPRETERS\", position=bottom-right, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A page from an old book has the word \"Index\" in the top center.",
+      "A book is opened up to its index.",
+      "A book is opened to the page called the index.",
+      "Open book on a page that says the word INDEX on the top.",
+      "The INDEX page of an open book is shown."
+    ]
+  },
+  "00ecc16a9eb4a5ed": {
+    "prediction": "a collage of red postbox numbers spr 213",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"GR\", position=top-left, confidence=high; [2] text=\"Postbox number\", position=center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "red mailboxes are sitting near the street and near a bus lane",
+      "a postbox number that is next to a building",
+      "Several images of a traditional red UK post box located in the postcode area SR1 18",
+      "A city street where a storefront has a gold letters that say City Art Store.",
+      "The words bus lane are painted on a road outside of a shop with a blue front."
+    ]
+  },
+  "08ee5b07b308da8c": {
+    "prediction": "a white wall clock with the word seiko on the face",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"SEIKO\", position=center, confidence=high; [2] text=\"QUARTZ\", position=bottom-center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A Seiko branded clock has a Quartz movement.",
+      "A clock on the wall shows a time of 9:32 and 27 seconds.",
+      "the number 12 is on the white clock",
+      "A Seiko analog clock with numbers 1 through 12.",
+      "A Seiko clock displays a time of 9:32 and 27 seconds."
+    ]
+  },
+  "4d03544a1d32e383": {
+    "prediction": "a man is standing in front of a building that has posters of hope and hope on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"PEACE\", position=top-left, confidence=high; [2] text=\"HOPE\", position=middle-right, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "Collage of differnet photots including one that says PEACE.",
+      "Peace, love, hope, and luck are the terms displayed.",
+      "Six large graphic posters show the words peace, love, hope, and luck on them.",
+      "Several pieces of art are shown with the words peace, love and hope.",
+      "Various pictures in a collage of peace, love, hope and luck."
+    ]
+  },
+  "5111f3b917cfec20": {
+    "prediction": "a group of people wearing yellow shirts with the word andres perez on them",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"PILSENER\", position=middle-left, confidence=high; [2] text=\"Andres Perez\", position=bottom-right, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "Marching band wearing Pilsener shirts looking energized at a parade.",
+      "a Pilsener shirt is worn by all of the band members",
+      "the picture of performers is provided by Andre Perez",
+      "A large group of people with the pilsner logo on theri shirts are marching down a track.",
+      "A lot of drummers are on a race track and they are wearing shirts that say Pilsener on them."
+    ]
+  },
+  "e2ce165e035f7ef9": {
+    "prediction": "a sign that says super charged with activity",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"Drum\", position=top-center, confidence=high; [2] text=\"Festival\", position=top-center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A sign displays how a design is super charged with activity.",
+      "An informational poster about how a space is super charged with activity.",
+      "Black sign which says \"Super charged with activity\" in the middle.",
+      "Poster showing a map and the words \"Super charged with activity\".",
+      "a poster for the festival drum that is super charged with avtivity"
+    ]
+  },
+  "b99c1e3c87edf50d": {
+    "prediction": "a television screen with a picture of a yellow sun on it",
+    "prompt": "",
+    "references": [
+      "a snowy tv image with text in the lower right corner printed in reverse; the first word reads attention.",
+      "A fuzzy picture with the backwards caption Attention registered.",
+      "A monitor shows a grainy image of people with the black banner with writing reversed in a mirror image.",
+      "A fuzzy television with the caption Attention registered by Ivan.",
+      "the word attention is backwards in front of some fuzzy people"
+    ]
+  },
+  "004636433aa3ef48": {
+    "prediction": "a group of beer bottles that are on a carpet",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"TART\", position=center, confidence=high; [2] text=\"ABYSS\", position=center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A row of beer bottles on a rug and one says The Abyss.",
+      "the word tart that is on the beer bottle",
+      "A bottle of Abyss has a date of 2011 and has other bottles on either side.",
+      "A bottle of Oute Tart sits next to a bottle of Abyss and some other brands.",
+      "A selection of beers including a bottle of Oude Tart."
+    ]
+  },
+  "52235ad30ea7e0b9": {
+    "prediction": "a storefront with the word tipheret on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"TIPHERET\", position=top-center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "The storefront for Tipheret in very low light.",
+      "A storefront has a sign over it reading TIPHERET.",
+      "The outside of a store that is called Tipheret.",
+      "A closed clothing store called Tipheret with barred front windows..",
+      "The side of a building has the letters TIPHERET in bold black."
+    ]
+  },
+  "a52161d6eee94830": {
+    "prediction": "a pen holder that says put to paper for everyone",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"Put\", position=middle-left, confidence=high; [2] text=\"aper\", position=bottom-center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A mug that says Put Pen To Paper Delay No More.",
+      "A pencil cup that has \"Put Pen To Paper Delay No More\" written across it.",
+      "Pens and pencils inside a cup that says \"Put pen to paper delay no more\".",
+      "A pen cup says \"put pen to paper delay no more\" on it in block text.",
+      "Pencil and pens inside a cup that says \"put pen to paper delay no more\" on it."
+    ]
+  },
+  "cccc856a7ca1d5eb": {
+    "prediction": "a wooden wall clock with the word mar b on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"BAYARD\", position=center, confidence=high; [2] text=\"MAR\", position=bottom-center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A clock build into a piece of wood says Bayard on the face.",
+      "A Bayard analog clock that shows the date.",
+      "A clock is pictured with a date of March 6th at the bottom.",
+      "the letters 1 to 12 that are on a clock",
+      "A Bayard clock with a wooden background tells us it is 10:23"
+    ]
+  },
+  "2d1999870f41b5ce": {
+    "prediction": "a sign that says un like on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"Un Like 安睐客\", position=center, confidence=high; [2] text=\"外送电话：63245848\", position=bottom-center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "Un Like a chinese logo that is on a building",
+      "A red sign advertises Un Like in white lettering.",
+      "Red and yellow sign on a building that says LIKE.",
+      "A red and yellow sign that says Un Like in white letters.",
+      "A Red and Yellow sign hanging on a building that says UnLike and most of it is in Chinese."
+    ]
+  },
+  "6003ea9bed450c4e": {
+    "prediction": "three bottles of double black damn beer with a skull on the label",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"Double Black\", position=middle-left, confidence=high; [2] text=\"Black Damnation\", position=bottom-left, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "Three bottles of Double black, Black Damnation V IPA.",
+      "Three bottles of Double Black sit next to each other.",
+      "Three bottles of double black beer with a skull on it",
+      "Three bottles of Double Black Black Damnation on top of a counter.",
+      "the word double black is on a beer bottle"
+    ]
+  },
+  "dd22182e290287b2": {
+    "prediction": "a painting of a group of people sitting at a table",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"HOUSWOOL\", position=center, confidence=medium; [2] text=\"INVITATION\", position=bottom-center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A painting depicts a Hollywood version of the Last Supper and has Invitation in the name of it.",
+      "Celebrities are pictured in front of a Last Supper display with the Hollywood sign in the background.",
+      "A woman is depicted with the Hollywood sign behind her.",
+      "A Hollywood sign hangs behind a woman at a table.",
+      "A Last Supper homage with stylized golden age celebrities with the Hollywood sign in the background."
+    ]
+  },
+  "a59bb7f78afc83a5": {
+    "prediction": "a man standing in front of a white tent with a sign that says lakodaselamus haz",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"Lakodalmas ház\", position=top-center, confidence=high; [2] text=\"SAME\", position=top-center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A man's t-shirt says same and also says same.",
+      "A man with a shirt that says Same Same stands on stilts in front of a tent.",
+      "Man standing in front of a tent which says \"Lakodalmas Haz\".",
+      "A man walking in stilts with the word Same on his shirt twice.",
+      "A man in a black and white T-shirt that says \"SAME SAME\"."
+    ]
+  },
+  "22668e7f4a58d098": {
+    "prediction": "a man wearing a red sweatshirt with the word football on it",
+    "prompt": "",
+    "references": [
+      "Boy wearing a red sweater which says FROSTBURN on it.",
+      "Boy wearing a red sweater that says FROSTBURN on it",
+      "A person wearing a red jacket with Frostburn in white letters on the front of the jacket.",
+      "the letters ost that are on a sweater",
+      "The letters in the middle of the sweatshirt say \"OSTBU\""
+    ]
+  },
+  "cf1c7cad93141e9e": {
+    "prediction": "a baseball player is about to throw the ball",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"JOHN\", position=center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "Man pitching a ball wearing a jersey that says JOHN on it.",
+      "A baseball player named John is pitching a ball.",
+      "Player number 48 pitches a ball from the mound.",
+      "Man wearing a number 46 jersey pitching a ball.",
+      "the number 48 is on the back of a jersey"
+    ]
+  },
+  "13e4fa74548b94bd": {
+    "prediction": "a glass of saffotinar beer sits on a table with a man in the background",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"S.George Beer\", position=middle-left, confidence=high; [2] text=\"PREMIUM LAGER BEER\", position=bottom-left, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A beer bottle sits beside a glass with the poured beer inside.",
+      "A bottle of Saint George beer sitting next to a glass half filled.",
+      "A glass of lager beer beside of a poured glass of the beer.",
+      "A bottle of premium lager beer is next to a half full glass.",
+      "A glass of premium lager beer next to a half full glass."
+    ]
+  },
+  "3f2cf3a41f5038ad": {
+    "prediction": "a man in a black shirt is holding a hamburger with the word mac on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"MAC\", position=bottom-center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "Someone is holding a box that says \"Big Mac\" and has a burger in it.",
+      "a man holding a cardboard boxed container for a big mac",
+      "A man holds a box that says Big Mac with a sandwich in it.",
+      "the word MAC is on a burger box",
+      "A person is holding a big mac in a box."
+    ]
+  },
+  "5508e86419278627": {
+    "prediction": "an animal crossing a street with a clock on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"divina Graciela\", position=top-right, confidence=high; [2] text=\"Sá\", position=middle-left, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "Animated characters are standing next to a fountain and the clock says it is just past 2 o'clock.",
+      "Video game showing characters and the numbers 20/12 on the side.",
+      "animated characters on the street in front of graciela store",
+      "Characters from Animal Crossing are infront of divina Gracia.",
+      "A screenshot of a videogame that says 20/12 Sa with several cartoon characters"
+    ]
+  },
+  "473535e08285a342": {
+    "prediction": "a stack of magazines and a pair of shoes with a cross on them",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"MARCH 2009\", position=bottom-center, confidence=high; [2] text=\"NOVEMBER 2009\", position=bottom-center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A pair of heels and a rosary on a set of Vogue magazines.",
+      "Vogue is printed on the spine of all these magazines.",
+      "Shoes on top of a stack of books including one that says May on top.",
+      "A pair of shoes on top of a stack of old Vogue magazines.",
+      "Women's high heels stand on a stack of Vogue magazines from 2009 through 2010."
+    ]
+  },
+  "e9915e4011219b78": {
+    "prediction": "a poster for a star club that has a star club on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"STAR\", position=middle-left, confidence=high; [2] text=\"CLUB.\", position=middle-right, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "a picture of a star club with a golden star on it",
+      "a star club item that has a red border",
+      "A vintage advertisement for Habana Star Club Fabrica de Tobaccos de Las Mejores.",
+      "A poster for the Star Club includes a drawing of an old time baseball game.",
+      "An old fashioned poster has the word Star Club in both orange and black."
+    ]
+  },
+  "f14a5333b682f3da": {
+    "prediction": "a storefront of a store with a golden lion on the front door",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"WEN\", position=top-left, confidence=high; [2] text=\"FONTANEHAUS\", position=top-center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "the name Owen that is on a building",
+      "an stone exterior of an Apotheke named Fontanehaus",
+      "a store front of adotheke at the fontanehaus building",
+      "the name Owen is on the top of a building",
+      "Store front with a lion and the word \"Fontanehaus\" on top."
+    ]
+  },
+  "2c8f93aa9a48bdc3": {
+    "prediction": "a sign that says big bags nice muffins on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"NICE\", position=center, confidence=high; [2] text=\"MUFFINS\", position=center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A black sign sits against a white stone wall with the words Big Baps Nice Muffins written in chalk on it.",
+      "A sign on the side of building says Big Baps Nice Muffins.",
+      "A black sign that reads big baps nice muffins on the wall",
+      "A sign on a wall advertises big baps and nice muffins.",
+      "A small, white, brick building with a lavender bush growing next to it has a sign that says Big Baps Nice Muffins."
+    ]
+  },
+  "a50ceaeef959e452": {
+    "prediction": "a woman in a yellow dress is holding a sign that says golden griss",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"GOLDEN\", position=top-center, confidence=high; [2] text=\"GRISSINI\", position=middle-left, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A woman holds up a sign for an LG fridge with foreign characters all over it.",
+      "Woman holding a sign that says LG by a refrigerator.",
+      "attractive asian woman in yellow dress holding advertising sign for an LG refrigerator",
+      "A woman is holding a sign that reads in part \"LG Dios\" in front of an open refrigerator.",
+      "a young woman holding a board advertising LG fridge"
+    ]
+  },
+  "91c56a3e4729344a": {
+    "prediction": "a young man in a maroon and white shirt is running on a track",
+    "prompt": "",
+    "references": [
+      "the letter m can be found on the shirt",
+      "Person running in a race with a shirt that says HM.",
+      "A person is running in a jersey that says \"HM\" on the front.",
+      "A woman in a HM uniform is running with a baton.",
+      "A runner from HM is running with a baton in his hand."
+    ]
+  },
+  "45d5b667851bf3d4": {
+    "prediction": "a yellow store front with a sign that says fancy dress joke shop on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"NEWSAGENTS\", position=top-center, confidence=high; [2] text=\"SUNDAY\", position=top-right, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "The entrance To the Fancy Dress and Joke Shop",
+      "Fancy dress joke shop on 10 St Andrews Street.",
+      "Yellow and red store front that says \"Joke Shop\" on it.",
+      "a joke shop that is located outside with characters on the sign",
+      "A yellow sign with cartoon characters on it above a Fancy Dress Joke Shop."
+    ]
+  },
+  "f985b7d836206302": {
+    "prediction": "two bottles of manzanta sit in a cabinet",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"SOL\", position=center, confidence=high; [2] text=\"APPLESODA\", position=bottom-center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "Four bottles of Manzanita Sol sit inside a wooden cabinent.",
+      "Bottles of soda in a cabinet that says \"Manzanita\" on it.",
+      "Four bottle of a soda called Manzanita Sol.",
+      "Three two liter bottles of Manzanita Sol juice with a red label.",
+      "Four bottle of Manzanita Sol placed in a cabinet."
+    ]
+  },
+  "2a9b52b33ae6a8d8": {
+    "prediction": "a sign that says please see a librarian on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"STOP\", position=center, confidence=high; [2] text=\"Printing is $.15 per page\", position=bottom-center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A yellow sign that says Stop Please see a Librarian is in front of a Dell computer.",
+      "a library sign stating that printing is 15 cents a page",
+      "A sign by a computer says \"STOP Please see a Librarian.\"",
+      "Yellow sign above a keyboard that says \"Please see a librarian\".",
+      "A \"STOP Please see a Librarian\" sign is by the computer."
+    ]
+  },
+  "0a2e7e1ac12be6fe": {
+    "prediction": "a white board with instructions for construction paper",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"Orion Exploration Design Challenge\", position=top-center, confidence=high; [2] text=\"Name\", position=top-center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A whiteboard shows how many pieces of construction paper there are.",
+      "Markers have been used to divide a dry eras board into three columns labeled Card Stock, Construction Paper, and Fabric.",
+      "A white board has the phrase Card Stock written on it.",
+      "A whiteboard is split into three sections, Card Stock, Construction paper, and fabric.",
+      "A whiteboard with a chart which has a column titled construction paper"
+    ]
+  },
+  "6c15613d6e9ace28": {
+    "prediction": "a group of people standing on a stage with a banner behind them that says constellation",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"Constellation\", position=top-left, confidence=high; [2] text=\"ROBERT\", position=top-left, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A group of people including Miss Maryland stand on stage",
+      "Miss Maryland USA stands on a stage underneath a sign that says Polar Express Shuttle Partners",
+      "A woman with a sash that says MIss Maryland USA stands on a stage.",
+      "Some people stand on a stage below a POLAR EXPRESS sign.",
+      "Above the older man you see in white letters, Polar Express shuttle partners."
+    ]
+  },
+  "117fd3c394810a6c": {
+    "prediction": "a soccer game is being played on the field",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"HOLTE END THE 12TH MAN\", position=top-center, confidence=high; [2] text=\"Birm\", position=middle-left, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "People playing soccer in front of a sign that says \"Birmingham\" behind them.",
+      "Soccer field near the goal has an advertisement sign about the most stylish.",
+      "a soccer field with a few players sponsored by Harvey Nichols",
+      "the word dressed is on the sign next to a field",
+      "Soccer field with words in the back that say \"Birmingham\"."
+    ]
+  },
+  "eb92d60d390619f1": {
+    "prediction": "one complete sentence : a tv screen with a cartoon of a soccer player on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"We ran 2994 yards!\", position=top-center, confidence=high; [2] text=\"I didn't fall\", position=center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "The video game displays that 2994 yards were ran.",
+      "On a TV screen, two video game characters are delighted to be identified as soul mates.",
+      "A TV monitor showing that they ran 2994 yards.",
+      "A computer monitor that has a game on it that says you are soul mates.",
+      "Television screen showing that the people ran 2994 yards."
+    ]
+  },
+  "121fc92a340b4cee": {
+    "prediction": "one complete sentence : a baseball player is standing on the field with a catcher and umpire behind him",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"TEYAS\", position=top-center, confidence=high; [2] text=\"RANGERS\", position=top-center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "Baseball player 17 stands at bat getting ready to hit the pitch.",
+      "Man holding a bat weating a number 17 jersey getting ready to bat.",
+      "a player on the baseball field with the number 17 on their back",
+      "A baseball player waiting for a pitch with the number 17 on his back.",
+      "A player for the Texas Rangers is up to bat."
+    ]
+  },
+  "db51fbe4908a0d41": {
+    "prediction": "one complete sentence : a bottle of white sambug is on a table",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"Classic\", position=center, confidence=high; [2] text=\"Liqueur\", position=bottom-left, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "Clear bottle that has a blue tag saying SAMBUCA.",
+      "Clear bottle with a blue label that says Sambuca Classic.",
+      "Clear bottle with a blue label that says Sambuca Classic.",
+      "an antica sambuca bottle that is blue in color on the front",
+      "The blue bottle is by Antica Sambuca Classic"
+    ]
+  },
+  "6c2f877da1bb72af": {
+    "prediction": "one complete sentence : a sign with pictures of a boat on the water and a map that says taking sure sherberr - sherber",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"TAKING S\", position=top-left, confidence=high; [2] text=\"arena.\", position=bottom-left, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "the word sheikh can be found on an object",
+      "Blue and white panel that says the year 1967 on it.",
+      "A display with information that occurred on June 7th 1967.",
+      "A historical display bears a date of June 7th 1967 on it.",
+      "An historical poster documenting events that occurred on June 7th 1967 is displayed."
+    ]
+  },
+  "1513e33effd3e7ed": {
+    "prediction": "in one complete sentence : a black television screen with the word jvc on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"JVC\", position=bottom-center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "Black screen monitor that says the letters JVC near the bottom.",
+      "A jvc tv monitor with a blue button lite up near the bottom.",
+      "A JVC television has the power off and a blank screen.",
+      "A TV monitor with the letters JVC on the bottom.",
+      "a jvc monitor turned off against a white background"
+    ]
+  },
+  "ba34a66787f17856": {
+    "prediction": "in one complete sentence : a passport and a sticker are on a table next to a phone",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"PASPORT\", position=middle-left, confidence=high; [2] text=\"MALAYSIA\", position=middle-left, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A small stack of Malaysian passports are banded together and a finger rests on the top one.",
+      "several Pasport Malaysia with red covers near a Kuala Lumpur sticker",
+      "A person is pointing to a red booklet that says Pasport Malaysia.",
+      "Person pointing to a red passport thta says Malaysia.",
+      "A passport with Pasport Malaysia written on it."
+    ]
+  },
+  "1429effba967712d": {
+    "prediction": "in one complete sentence : a red clock tower stands in front of a building with a bird on top",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"use\", position=bottom-left, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A clock tower next to a building shows that the time is currently 2:52.",
+      "Clock standing tall with the hands on the numbers 3 and 11.",
+      "A large red clock with xxxx outside a building offering Mortgage rates.",
+      "The small hand on a red clock is pointing at the number 3",
+      "An ornate red and yellow clock has the number XII at the  top"
+    ]
+  },
+  "bd069cb2c813388a": {
+    "prediction": "in one complete sentence : a book titled responsive web design is on a table",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"RESPONSIVE\", position=center, confidence=high; [2] text=\"Ethan Marcotte\", position=center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "a book with a yellow cover called responsive web design",
+      "A yellow, volume no. 4 Responsive Web Design book by Ethan Marcotte.",
+      "a yellow book cover that is by Ethan Marcotte",
+      "the word responsive that is on a yellow book",
+      "the word responsive that is on a book"
+    ]
+  },
+  "c9f3cd12043e95de": {
+    "prediction": "sentence : an old postcard shows a bunch of chicken hanging from a grill",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"RAIL\", position=top-center, confidence=high; [2] text=\"7TH AVE. AT 49TH ST.. NEW YORK\", position=top-right, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "Chickens roasting over a fire, the picture titled \"The English roasting jack\"",
+      "A postcard advertises The English Roasting Jack at the Brass Rail in New York City.",
+      "The Brass Rail advertises open roasting fires of yore in new york city.",
+      "Poster which shows some meat cooking and New York City on the bottom.",
+      "A picture of some chickens being roasted under the caption \"open roasting fires as of yore\""
+    ]
+  },
+  "c61aa275e9d8ccaa": {
+    "prediction": "sentence : bottles of wine are on shelves in a store",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"HIDE-A-MA\", position=top-right, confidence=high; [2] text=\"Anciano\", position=bottom-right, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "Several cases of beverages are displayed, including one made by Anciano.",
+      "Several cases of Anciano wine are stacked up next to other cases of alchohol",
+      "A warehouse is stocked full of wine to include Anciano.",
+      "A large Costco store has pallets of wine bottles that say Anciano.",
+      "Bottles of Anciano in boxes are stacked among other boxes of alcohol in a warehouse store."
+    ]
+  },
+  "2a29ee71f8c328ca": {
+    "prediction": "sentence : a gold coin with the coat of arms of arms of england on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"ENO\", position=middle-left, confidence=medium; [2] text=\"POUND\", position=middle-right, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "One pound brown coin on a white background.",
+      "Copper coin that shows a symbol and the word \"ONE POUND\".",
+      "A one pound coin with a shield design on it front side.",
+      "A gold coin with a sailboat is called Eno Pound",
+      "A coin that says One Pound on its back side."
+    ]
+  },
+  "53cc9715839927e0": {
+    "prediction": "sentence : a red bike with a pin on the handle bar",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"6Nm\", position=top-left, confidence=high; [2] text=\"YPINARE\", position=top-center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A red Pinearello bicycle frame with a signature and cord",
+      "A red Pinarello bike that has a sticker and signature on the frame.",
+      "A close up of the wheel to handle bar junction of a red Pinareo bike.",
+      "a red bike with the numbers 40518 on the label has a signature beneath it",
+      "A red bike with Pinare written on the top"
+    ]
+  },
+  "09ea9a1da7ee28e3": {
+    "prediction": "a bottle of wine from rocher figea is on a white background",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"ROCHER-FIGEAC\", position=center, confidence=high; [2] text=\"CHATEAU\", position=center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A bottle of Chateau Rocher-Figeac sits empty with the cork off.",
+      "A bottle of white wine with a white label was created in 2009.",
+      "A bottle of Chateau Rocher-Figeac against a white backdrop.",
+      "A bottle of wine says Chateau Rocher-Figeac and is on a white background.",
+      "a green bottle of chateau rocher figeac wine"
+    ]
+  },
+  "cacc844764a50fcc": {
+    "prediction": "a man is standing in front of a store with a sign that says san witch bar on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"UNDERGROUND\", position=center, confidence=high; [2] text=\"Tea\", position=middle-left, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A man standing at a counter with another man taking his order at the Sandwich Bar.",
+      "A storefront has a Sandwich Bar sign above the entrance.",
+      "Two men standing under a sign which says Sandwich Bar.",
+      "Two men stand inside of a store called Sandwich Bar",
+      "People are loitering at the sandwich bar in a mall."
+    ]
+  },
+  "00165f9e139aedaf": {
+    "prediction": "a car is driving past a building with a sign that says china on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"台中美食NO.1\", position=middle-left, confidence=high; [2] text=\"創立於西元1953年\", position=center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "a street with shuttered store fronts and a sign reading Bridgestone",
+      "A sign above a building reads Bridgestone and has foreign characters on it.",
+      "the number 1 that is on a large yellow sign",
+      "A Yuasa sign can be seen near a street corner.",
+      "A Bridgestone sign is displayed with it's text oriented downward on a street with mainly Chinese characters."
+    ]
+  },
+  "759db674d08b1c95": {
+    "prediction": "a man wearing a red and white shirt is holding a yellow scarf with the word b on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"MONDAY\", position=center, confidence=high; [2] text=\"BUSTA\", position=middle-right, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "Monday is written on the lady's shirt on front",
+      "A fan at a sports game wearing a blue and red hat and shirt that says Monday on it.",
+      "the word Monday is on a  person's shirt",
+      "A man next to a sports field wearing a shirt reading the word Monday.",
+      "A smiling man has the word Monday on his shirt."
+    ]
+  },
+  "886ced65b4959bf5": {
+    "prediction": "a group of mets baseball players standing in a row with the number 33 on their jersey",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"Mets\", position=center, confidence=high; [2] text=\"SN\", position=bottom-center, confidence=medium. Describe the whole image in one complete sentence:",
+    "references": [
+      "The Mets baseball players mill about the field while spectators watch from the stands.",
+      "Several men in Mets baseball uniforms stand around.",
+      "Baseball players for the Mets standing in a line.",
+      "The New York Mets baseball team stands together on the field.",
+      "Baseball players wearing Mets jersey standing together in a row."
+    ]
+  },
+  "5b18d48da05842dd": {
+    "prediction": "a coffee grinder with coffee beans on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"Virtuoso\", position=middle-left, confidence=high; [2] text=\"OFF\", position=bottom-center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A Virtuoso coffee machine used to brew fresh coffee.",
+      "The Virtuoso coffee grinder is full of coffee beans.",
+      "A Virtuoso brand coffee grinder to grind coffee beans.",
+      "A Virtuoso coffee grinder is filled with coffee beans.",
+      "a blender with the word virtuoso on it"
+    ]
+  },
+  "914ccc612352581c": {
+    "prediction": "a baseball player wearing a green jersey and white pants",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"VERNER PARK\", position=bottom-left, confidence=high; [2] text=\"UnitedRepub\", position=bottom-right, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A baseball pitcher is winding up a pitch in a Stadium sponsored by United Republic.",
+      "A baseball player is throwing a ball with the number 28 on his jersey.",
+      "Behind a baseball pitcher is an advertisement for \"drafts.\"",
+      "a baseball player wearing a green jersey with the number 28",
+      "Baseball player wearing the number 28 is about to pitch the ball."
+    ]
+  },
+  "b4e240aa5f1d1488": {
+    "prediction": "a black nokia phone on a wooden table",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"NOKIA\", position=center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A black Nokia device is laying face down on a wooden surface.",
+      "the work Nokia is on the phone on the table",
+      "A black Nokia phone is sitting face down on a table.",
+      "a phone that has the word Nokia on it",
+      "the back side of a nokia cell phone with camera lens"
+    ]
+  },
+  "748c5210af12fd1c": {
+    "prediction": "one complete sentence : a table that has a bunch of items on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"pch\", position=middle-right, confidence=high; [2] text=\"Owned\", position=bottom-left, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A tan piece of paper sits under some ribbon on a table that says owned.",
+      "the word owned is next to many little items",
+      "A piece of paper that says Hopscotch sits on a cluttered table of arts and crafts.",
+      "Several ropes are on a piece of paper that reads \"owned.\"",
+      "the word hopscotch that is on a piece of paper"
+    ]
+  },
+  "c5d01db7976d7704": {
+    "prediction": "one complete sentence : people are walking in front of a microsoft store that says microsoft",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"Microsoft\", position=middle-left, confidence=high; [2] text=\"card when yo\", position=middle-right, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A group of people walking cross a Microsoft store inside a mall",
+      "Microsoft logo on a side of a building.",
+      "Several people are walking past an electronic store in a mall, with a large Microsoft logo just outside the store.",
+      "The outside of a Microsoft store with the word Halo on a screen inside the store.",
+      "People walk past a Microsoft store in a shopping mall insode which are adverts for came consoles and the game Halo."
+    ]
+  },
+  "3a009c3f00298ffa": {
+    "prediction": "a football player wears a white jersey with the letter w on it",
+    "prompt": "",
+    "references": [
+      "The back of a football player sitting on a bench with the number 64 on his jersey with a helmet behind him that has an orange lightening bolt on it.",
+      "A football player with the number 64 is sitting down on a field.",
+      "A football player wearing the number 64 jersey whose name is Holland sits and listens to a coach.",
+      "A boy wearing a white football number 64 jersey is sitting next to a helmet.",
+      "The back of a football player sitting down with a helmet next to him that has Holland 64 on his shirt."
+    ]
+  },
+  "6996d2789a9ad4d7": {
+    "prediction": "one complete sentence : a yellow cab is driving down the street in front of a wine & liquor store",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"WINES & LIQUORS\", position=top-right, confidence=high; [2] text=\"DELICATESSEN\", position=middle-left, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "An NYC taxi travels down a busy city street.",
+      "Taxi cabs with the words \"NYC TAXI\" on the side.",
+      "An yellow NYC Taxi on the street passing by a liquor store.",
+      "A New York City taxi is across the street from a liquor store.",
+      "A New York city taxi 4K41 drives along the street in front of a van and a liquor store."
+    ]
+  },
+  "0e0b23621899e4fd": {
+    "prediction": "in one complete sentence : a piece of paper with a picture of a person on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"Scotch\", position=bottom-left, confidence=high; [2] text=\"Permanent\", position=bottom-left, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A cute card being put into an envelope with a Scotch glue stick beside it.",
+      "Scotch Permanent Glue Stick reads the label on the item.",
+      "A glue stick with the name Scotch on it next to some pictures.",
+      "Opened card next to a tube of Scotch glue.",
+      "A piece of paper with small pictures and a tube of Permanent Glue Stick."
+    ]
+  },
+  "11a0cb82d540e869": {
+    "prediction": "in one complete sentence : a bottle of inman family chardonnay wine from 2012",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"Chardonnay\", position=top-center, confidence=high; [2] text=\"INMAN\", position=top-right, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "Two bottles of chardonnay include one that is dated 2012.",
+      "A close up of the label for Lioco 2012 Chardonnay is next to a close up view of the Inman Family Chardonnay.",
+      "Two bottles of Chardonnay are shown up close on its labels.",
+      "Two wine bottles that say Lioco and Inman Family.",
+      "Wine bottle with a white label that has the year 2012 on it."
+    ]
+  },
+  "e96fc2131f727dd4": {
+    "prediction": "in one complete sentence : a bottle of orange is next to a glass of beer",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"THE\", position=center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "Bottle of alcohol that says the words \"The IOracle Dipa Ale\".",
+      "Bottle with a red label showing a woman and named \"The Oracle Dipa Ale\".",
+      "A bott and glass of a beer called The Oracle Draft Ale.",
+      "Bottle of beer that says \"The Oracle Dipa Ale\" next to a cup.",
+      "A bottle of The Oracle Dipa Ale next to a half full glass."
+    ]
+  },
+  "20864a669da54759": {
+    "prediction": "in one complete sentence : a poster for the now is on display in a glass case",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"MON\", position=middle-left, confidence=high; [2] text=\"IS THIME.\", position=middle-left, confidence=medium. Describe the whole image in one complete sentence:",
+    "references": [
+      "A music booklet is entitled \"WILL YOU ANSWER THE CALL?\"",
+      "a music poster for will you answer the call",
+      "a poster for Now Is The Time is displayed on a wall",
+      "A poster of a woman with a harp and a title at the top which says: \"Will you answer the call?\"",
+      "Album cover that says Now is the Time and shows a woman holding a harp."
+    ]
+  },
+  "9bb67e375455cce6": {
+    "prediction": "a china cargo plane sits on a runway near a body of water with mountains in the background",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"CHINA\", position=center, confidence=high; [2] text=\"CARGO\", position=middle-right, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "China Airline cargo is about to take flight",
+      "China airlines cargo plane is about to fly",
+      "A white China Airlines plane on a ground.",
+      "A China Airways Cargo plane which is white and has a pink rose on its tail sits on the airport runway.",
+      "the word cargo is on the side of a white plane"
+    ]
+  },
+  "a35b7cd2dc197a55": {
+    "prediction": "a yellow sign that says china on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"ONS\", position=center, confidence=high; [2] text=\"ION\", position=middle-left, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A sports venue where The Lions play has yellow banners with Asian text on them.",
+      "A digit of 2 is on a male's shirt as he walks",
+      "A banner on a building has the word Lion with a picture of a Lion.",
+      "A night time scene of people leaving an event, one man wears a t-shirt with the number 2 on it.",
+      "People walking down a street with multiple advertisements for Lions."
+    ]
+  },
+  "0af6f6c6d7aacd60": {
+    "prediction": "a can of soda is being poured into a kitchen sink",
+    "prompt": "",
+    "references": [
+      "the word van that is on a can of liquid",
+      "A person pouring out the excess juice into a sink from a can of Van beans",
+      "A can of Van beans are being drained of liquid into a sink.",
+      "A person drains the juice from a Van Camps can into the sink.",
+      "Someone pours the liquid from a can of beans into the sink in front of a bottle of Dial soap."
+    ]
+  },
+  "216dedb2135fb0bf": {
+    "prediction": "a man wearing an orange and blue shirt is handing a football to another man",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"Scott\", position=bottom-left, confidence=high; [2] text=\"ABLUE\", position=bottom-center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "Man wearing a blue Broncos jersey holding a football.",
+      "A man signs several things for fans wearing Broncos attire.",
+      "A man is signing a football in front of Broncos fans.",
+      "A man in a Broncos football sweater holds two footballs and a beer.",
+      "A man in an orange shirt has the number 18 on his right shoulder."
+    ]
+  },
+  "70b5fb121c3f64a0": {
+    "prediction": "a page of a book with the title on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"Paragraphe\", position=top-center, confidence=high; [2] text=\"Pathfinder\", position=top-center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "Advertisement for Adobe Illustrator on a computer screen window.",
+      "A very bright and colorful, but cluttered looking poster is advertising a program called Adobe illustrator.",
+      "a screenshot of a computer screen with a tab open that says 'adobe illustrator' on the bottom left",
+      "An ad for Adobe illustrator with various languages displayed.",
+      "The blue and white poster here is for Adobe illustrator"
+    ]
+  },
+  "981633c755384f58": {
+    "prediction": "a man and a woman are standing next to a sign that says join the fair",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"FAMILY MEMBERSHIP\", position=top-center, confidence=high; [2] text=\"JOIN\", position=top-center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "the word join that is on the board",
+      "two people in front of a board sign for family memberships",
+      "Man and woman standing in front of a green and yellow sign that tells people to join.",
+      "Two people in front of a Join the Family banner for a family membership.",
+      "A man holding a paper stands in front of a sign that says join."
+    ]
+  },
+  "f614e73458e4827c": {
+    "prediction": "a virgin money sign with a clock in the background",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"Virgin\", position=center, confidence=high; [2] text=\"money\", position=bottom-center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A Virgin Money advertisement sits below a Northern Rock clock.",
+      "A clock above a virgin money advertisement outdoors.",
+      "A clock tower is above an ad for Virgin money.",
+      "A Virgin sign says \"money\" in front of a big outdoor clock.",
+      "Northern Rock clock display and Virgin money ad outside."
+    ]
+  },
+  "de16e970e8c0adbe": {
+    "prediction": "a bottle of perfume with a box in the background",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"Poême\", position=top-left, confidence=high; [2] text=\"LANCOME\", position=bottom-left, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A perfume bottle in front of a yellow Poeme box.",
+      "Perfume boxes names Poeme and Dolce Vita, with a perfume bottle in front..",
+      "One bottle of perfume and two unopened boxes of Lancome Poeme and Christian Dior Dolce Vita perfume on a table.",
+      "the letters poeme is on a little box",
+      "Bottle of perfume in front of a box that says \"Lancome\"."
+    ]
+  },
+  "3f5f85322db0fbdd": {
+    "prediction": "sentence : a group of people standing behind a table that has many books on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"JARARGU-\", position=middle-left, confidence=high; [2] text=\"KINGLJOODHMSELF\", position=middle-left, confidence=medium. Describe the whole image in one complete sentence:",
+    "references": [
+      "People posing in front of a table including a book that says \"Argument\".",
+      "Four men stand behind a table with a Friends of MCAD sign on it.",
+      "A man in an orange shirt stands over a box of comics that have the word \"himself\" in the title.",
+      "Men are posing at a table that has books titled Argu Men on it.",
+      "Some people stand at a table which has a sign with the word Friends at the  front."
+    ]
+  },
+  "9b5832fb6e4b513e": {
+    "prediction": "sentence : a red and white helicopter with the number 2 on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"N3\", position=top-left, confidence=high; [2] text=\"FIRE\", position=middle-right, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A red and white helicopter in the air with writing \"SIMPLEX\" on the bottom.",
+      "A helicopter with Fire Attack painted on its bottom.",
+      "the word simplex can be found on a helicopter",
+      "A helicopter flying overhead has Simplex written on the bottom.",
+      "A red and white Simplex fire attack helicopter is in the air."
+    ]
+  },
+  "72a8a96fe0b3da07": {
+    "prediction": "sentence : a book titled the history of the ephesus is on the cover of the book",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"EPHESUS\", position=top-right, confidence=high; [2] text=\"Incirli Türk Lokumu\", position=middle-left, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "Two boxes of candy and a book about Ephesus lie next to each other.",
+      "Blue book that has the word \"EPHESUS\" on the top.",
+      "A book title the Metropolis of antique age Epheseus sits near some boxes of chocolate.",
+      "Brochure with pictures in blue and green squares says at the top of the brochure in blue with white lettering Ephesus.",
+      "A treat by Gencosman and a book entitled Ephesus."
+    ]
+  },
+  "9314103af729a4f9": {
+    "prediction": "sentence : a white and blue airplane with a red star on the tail sits on a runway",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"Austrian arrows\", position=middle-left, confidence=high; [2] text=\"OE-LTL\", position=middle-right, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A small commercial Austrian arrows plane prepares for takeoff",
+      "Australian Arrows Airplane that has a model number saying: OE-LTL.",
+      "An Austrain arrows airplane has two arrow shapes on the tail fin.",
+      "a astrian arrows oe-lte airplane on the tarmac",
+      "A plane by Australian Arrows sits on a runway near a grassy field."
+    ]
+  },
+  "86dcf1f1b71f5e62": {
+    "prediction": "complete sentence : a green and black sign that says share on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"Wolfgang von Goethe\", position=center, confidence=high; [2] text=\"Don Byas\", position=center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "wall with a large brown and green poster telling about sharepoint",
+      "A poster on the wall talks about Share Point.",
+      "A green and black promotional poster for something called SharePoint.",
+      "wall that has brown and green poster showing information about sharepoint",
+      "A large green and black sigh with share down the left side."
+    ]
+  },
+  "258a78bedd48d930": {
+    "prediction": "complete sentence : a man standing in front of a plane",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"HANG KHONG VIET NAM\", position=center, confidence=high; [2] text=\"Bill Robie's Photo Courtesy\", position=bottom-right, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "Air Hang Khong Viet Nam is landing on the runway.",
+      "An airplane that says Hang Khong Viet Nam on the side is parked in a field.",
+      "A plane that says Hang Khong Viet Nam on its side takes off from Lien Khuong airport.",
+      "A green military chopper is in a field, behind a large passenger plane with Hang Khong Viet Nam painted on the side.",
+      "a plane with words Hang Khong Viet Nam takes off from a field"
+    ]
+  },
+  "0632cdaee00bcca3": {
+    "prediction": "complete sentence : lady chatterley's lover by d h lawrence on a book",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"Lady Chatterley's Lover\", position=top-center, confidence=high; [2] text=\"D.H. Lawrence\", position=middle-left, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "Two copies of Lady Chatterley's Lover are on the wooden table.",
+      "Two copies of D.H. Lawrence's Lady Chatterly's Lover lay on a wooden table.",
+      "the name DH Lawrence that is on a book",
+      "Two copies of the paperback book, \"Lady Chatterly's Lover",
+      "a couple of books that were written by D.H. Lawrence"
+    ]
+  },
+  "a3f1fe4ebd510d4e": {
+    "prediction": "complete sentence : a macbook is open on a table",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"Continue\", position=center, confidence=high; [2] text=\"MacBook\", position=middle-left, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A MacBook is showing open to a screen that says, 'Canadian English'.",
+      "the word MacBook is on a laptop with the ground under it",
+      "Computer screen that says \"Select\" on it and has a button as well.",
+      "Laptop screen for a Macbook showing a screen that lets you select something.",
+      "A Macbook is open and has a setup page on the screen asking the user to choose a language."
+    ]
+  },
+  "d3006fae309edba7": {
+    "prediction": "in one complete sentence : a newspaper that says boader to expand smoking ban",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"BocoDeals\", position=top-right, confidence=high; [2] text=\"The new smoking ban area will\", position=middle-left, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A headline on a newspaper tells about a smoking ban.",
+      "An article explaining how Boulder will expand the smoking ban.",
+      "The headline in the Daily Camera is about an expansion to a smoking ban.",
+      "Newspaper article that is titled \"Boulder to expand smoking ban\".",
+      "Newspaper showing an article talking about smoking bans."
+    ]
+  },
+  "7f07e3f04f8df39a": {
+    "prediction": "in one complete sentence : a wall with a number of black and white posters on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"yive up\", position=top-center, confidence=medium; [2] text=\"give\", position=middle-right, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "An Art show with one of the pieces saying give up labeled on it.",
+      "A wall of posters, one says Give Up",
+      "Different art prints hang up on a wall and one of them has the words give up on it.",
+      "a line of posters with one that says 'give up' on it",
+      "several posters on display with words Give Up on one"
+    ]
+  },
+  "a7ec58b2c2373f03": {
+    "prediction": "a white clock with roman numerals on the face",
+    "prompt": "",
+    "references": [
+      "The small hand of the clock makes its way to X.",
+      "A very modern clock that has a time of 10:50 AM.",
+      "a clock that has many roman numerals on it",
+      "A large clock on a building has an IX numeral where the 9 should be.",
+      "The clock on the tower shows the time in Roman numerals to be 10 minutes to 10."
+    ]
+  },
+  "03e1f9d4a0d592ba": {
+    "prediction": "in one complete sentence : a collection of coke bottles on a table",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"ONE\", position=top-center, confidence=high; [2] text=\"for\", position=middle-left, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "empty bottles of pepsi and coca cola on a wooden table",
+      "the word coke that is on a bottle",
+      "tabletop with old glass bottles from coke, pepsi, and rc",
+      "A selection of empty glass bottles, one of which is a coca cola bottle.",
+      "Several old fashioned soda bottles from different brands are on a table."
+    ]
+  },
+  "d752ed9c0a5bf0fd": {
+    "prediction": "one complete sentence : two parking meters with a can of beer next to them",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"VISA\", position=top-right, confidence=high; [2] text=\"Location\", position=top-right, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A Miller High can sits between two parking meters in front of a Walgreens.",
+      "A Miller High Life can sits between parking meter #8953 and 8954.",
+      "A can of Miller high lite beer sits between two parking meters in a car park.",
+      "A double parking meter across the street from a Walgreens.",
+      "A Miller High Life can sits between two meters."
+    ]
+  },
+  "59b4448729a53a92": {
+    "prediction": "one complete sentence : a bottle of dol - damm beer next to a glass of beer",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"CERVEZA\", position=bottom-left, confidence=high; [2] text=\"EXTRA\", position=bottom-left, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A glass bottle and glass of Voll-Damm beer.",
+      "A bottle of Voll-Damm lager stands next to a glass appetisingly filled with the same liquid.",
+      "Voll-Damm beer bottle is chilled and poured into the stemmed glass.",
+      "A bottle of Voll-Damm beer sits next to a stemmed glass of beer.",
+      "A bottle of Voll-Damm beer is poured in a glass."
+    ]
+  },
+  "68fbb8b73918d5b5": {
+    "prediction": "one complete sentence : a picture of an old apple computer with the contents labeled on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"PRINT\", position=middle-left, confidence=high; [2] text=\"EXPLAIN\", position=middle-left, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "An advertisement for a Canon Cat has the tagline \"It's not hard to see why the Canon Cat is so easy.\"",
+      "A picture of a Cannon piece of equipment that can be used to create all sorts of things including pictures.",
+      "An advertisement for a word processor called the Canon Cat.",
+      "A very old style Word Processor which is called The Canon Cat.",
+      "a picture explaining it's not hard to see why The Canon Cat is so easy"
+    ]
+  },
+  "0184cbf22246869d": {
+    "prediction": "one complete sentence : a page of a book that has a title on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"and take\", position=top-left, confidence=high; [2] text=\"you\", position=top-left, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "The book is open to page 185 of the first part of the book.",
+      "A book is opened to a page with the heading First Part.",
+      "A book is opened up to a page with the heading First Part.",
+      "A book is opened to page 185 and a section called First Part.",
+      "A book is open to a section which is titled FIRST PART."
+    ]
+  },
+  "e3a7787d78c2b9c8": {
+    "prediction": "a bottle of chocolate syrup for $ 99 is on a shelf in a store",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"Sunday\", position=top-right, confidence=high; [2] text=\"ranc\", position=top-right, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A store aisle with bottles of wine on display that say ChocoVine.",
+      "Bottles of wine being sold for $9.99 in a store.",
+      "Many bottles of wine being sold for 9.99 at a store.",
+      "the price for one of the bottles is 9.99",
+      "Some bottle with 'the taste of Dutch chocolate and fine red wine' on the label."
+    ]
+  },
+  "a8194229237ab0c2": {
+    "prediction": "a box that says the best coffee maker i've ever owned",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"\"The best\", position=top-center, confidence=high; [2] text=\"coffee maker\", position=top-center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A box for an AeroPress coffee and espresso maker, billed as \"the best coffee maker I've ever owned.\"",
+      "A box for a coffee maker sitting on a table that says the best coffee maker i've ever owned.",
+      "The box for the AeroPress coffee maker on a wooden table.",
+      "Box that says the phrase \"The best coffee maker i've ever owned.\" on top.",
+      "An Aero Press Coffee and Espresso maker box has a quote that claims \"The best coffee maker I've ever owned.\""
+    ]
+  },
+  "be888e2de7747c25": {
+    "prediction": "a baseball player pitching a ball on a field",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"BAM\", position=top-left, confidence=high; [2] text=\"READY\", position=top-center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A baseball player pitches the ball in front of and advertisement for Hot-N-Ready.",
+      "A man wearing a baseball uniform with a black baseball cap with the letter \"C\" on it throws a pitch.",
+      "A baseball player throwing a pitch with a runner on base behind him, wearing a jersey that says Bombers on it.",
+      "Bombers player #10 tries to steal a base while a pitcher throws the ball in front of a Hot-N-Ready sign.",
+      "the word Hot is on a sign in the outfield"
+    ]
+  },
+  "5cc9a3d8f0ad561a": {
+    "prediction": "an open book with a page that says the great chance to be in the new year of being here",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"whereby we have been, and are preserved more\", position=top-left, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A novel on page twelve and thirteen about the King Henry and King Edward.",
+      "the magna carta can be found in the book",
+      "An old book is open to a page that is titled Magna Charta.",
+      "A book is opened to a section titled Magna Charta.",
+      "open book at pages 12 & 13, and page on the left has an introduction"
+    ]
+  },
+  "6f081ffa6adc837a": {
+    "prediction": "a row of computers with intel core inside",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"CORE\", position=top-right, confidence=high; [2] text=\"inside\", position=top-right, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "Two rows of computer monitors facing a wall that says \"intel Core i7\".",
+      "Computer monitors in front of a sign that says INTEL Core.",
+      "the word intel core that is on a sign",
+      "several computer monitors on tables in front of Intel Core i7 sign",
+      "the word core is on the back wall"
+    ]
+  },
+  "039da94c7b4a3104": {
+    "prediction": "a sign that says viking court on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"VIKING COURT\", position=top-center, confidence=high; [2] text=\"WORKS\", position=center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A large sign showing a list of restaurant hours at the Viking Court.",
+      "A sign that says Viking Court at the top in white letters against a green background and the hours listed underneath it with the names of other shops.",
+      "the word sbarro logo that is on a menu",
+      "Starbucks opens at 7 AM Monday through Friday.",
+      "A menu for Viking Court shows various restaurants that are there."
+    ]
+  },
+  "64897b2a0f6f89f2": {
+    "prediction": "a red sign that says ensure you always wear your emergency escape set",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"ENSURE YOU ALWAYS WEAR YOUR\", position=center, confidence=high; [2] text=\"EMERGENCY ESCAPE SET\", position=center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "a sign that says ensure you always wear",
+      "A billboard that says: \"ENSURE YOU ALWAYS WEAR YOUR EMERGENCY ESCAPE SET\".",
+      "A red sign is ensuring to wear your emergency escape set.",
+      "A red billboard that advertises that you always wear your emergency escape set.",
+      "Red sign hanging which says \"Ensure you always wear your emergency escape set\"."
+    ]
+  },
+  "2dc95f78aded8663": {
+    "prediction": "a man wearing a jersey that says gimex on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"GIMEX\", position=bottom-right, confidence=high; [2] text=\"SZN\", position=bottom-center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A man smiling with a red cap and a cycling shirt with the brand telcom on the center with a man in a pink sweater beside him.",
+      "Several athletes, one of which is supported by telcom, gather around and talk.",
+      "A man wearing a telcom cycling shirt is smiling and talking with others.",
+      "Man wearing a red shirt that says TELECOM on the front.",
+      "A man is wearing a red bicycle shirt sponsored by telcom."
+    ]
+  },
+  "6ad03829ab003de4": {
+    "prediction": "a cell phone is connected to a power bank with the word fon on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"fon\", position=middle-right, confidence=high; [2] text=\"SYNCLAYER\", position=center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A phone is on a table next to a device with the Synclayer logo.",
+      "An electronic device is labeled with a sticker reading MOVIMIENTO FON.",
+      "An iPhone with apps such as To Do's and a white brick labeled MOVIMIENTO fon.",
+      "A smart phone is displayed that has \"Car Care\" and \"WiFinder\" Apps installed.",
+      "Many icons are on a screen, including one for the Safari browser."
+    ]
+  },
+  "af081acf3f6798ea": {
+    "prediction": "a white and black machine with the word nova on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"Nova NANoSEM 430\", position=bottom-right, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "An office with a Nova NanoSEM 430 on the right side of the room.",
+      "The machine on the bottom is labeled in white letters against black Nova Nanosem 430.",
+      "a huge machine in a room that is labeled 'nova nanosem 430'",
+      "A large machine that says Nova Nanosem 430 in a room with computers.",
+      "a Nova Nano SEM 430 with a machine on top of it"
+    ]
+  },
+  "fa54ccee9f535366": {
+    "prediction": "a legobloggen website page with a picture of people on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"LEGOBLOGGEN\", position=top-center, confidence=high; [2] text=\"Kategorier\", position=middle-left, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "Lego blog website with the name of the blog across the top banner and a lego diorama in the center flanked on both sides by links and information.",
+      "A website that is a blog about legos called Legobloggen.",
+      "A Legobloggen site shows a Lego creation of Mirror Falls.",
+      "A windows monitor that is displaying a webpage for Legobloggen.",
+      "Screen of a monitor that says \"Bakhallet vid Mirror Falls\"."
+    ]
+  },
+  "9c8b5faa177f1f2d": {
+    "prediction": "a poster with a picture of a woman wearing a headdress",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"Ph\", position=top-left, confidence=high; [2] text=\"Did you Shave?\", position=top-right, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A novelty poster for a student lists humorous do's and don'ts while away from home.",
+      "A colorful homemade personalized checklist with a black and white picture of a man and a woman on it.",
+      "A page of text has the word \"checklist\" twice at the top.",
+      "A brightly colored leaflet with the word Checklist written twice on the top.",
+      "Be sure to take a pee is written on the very top of this checklist."
+    ]
+  },
+  "af1a0c51c806719c": {
+    "prediction": "a group of bottles of wine with a glass in front of them",
+    "prompt": "",
+    "references": [
+      "the letter M that is on a glass item",
+      "M is shown on the side of the glass sitting in front of the bottles.",
+      "The letter M is on a glass in front of bottles.",
+      "Several bottles are lined up next to a glass with a big M on it.",
+      "A glass with a large M on it sits near several dark-colored bottles."
+    ]
+  },
+  "a6f11b421cd58ca3": {
+    "prediction": "a calculator that is on a bed with a box that says fx - 785p / fx - 79p / fx - 79p /",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"FX-785P/FX-790P\", position=top-center, confidence=high; [2] text=\"CASIO\", position=top-right, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A Casio calculator has a sign on it that says Manual del Propietario.",
+      "A manual for a Casio calculator modeled FX-785P.",
+      "Calculator with a screen and the word CASIO next to it.",
+      "Old Casio calculator that has a sign saying 'Manual del propietario\" on top.",
+      "a Casio calculator with many keys on a colorful bedspread"
+    ]
+  },
+  "1ef1d7c251429099": {
+    "prediction": "a dell computer monitor with a keyboard and mouse on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"DELL\", position=bottom-center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A Dell computer monitor is open to a messenger window.",
+      "Dell computer screen behind a white keyboard with wires.",
+      "A Dell laptop shows a chat application open on screen.",
+      "a a dell monitor with a screen shot of messages",
+      "A Dell monitor is powered on with two shrunken windows on the screen."
+    ]
+  },
+  "9469e682447efc81": {
+    "prediction": "a rainbow colored hot air balloon that says c - gptie",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"C-GPIE\", position=top-center, confidence=high; [2] text=\"apple\", position=center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "Hot balloon that is colorful with apple wrote on it",
+      "Hot Air Balloon which has the text C-GPIE and says Apple on it.",
+      "the word apple that is on a hot air balloon",
+      "A hot air balloon on the ground with vibrant colored stripes and the word APPLE on the side.",
+      "An apple hot air balloon says c-gpie on the top of it."
+    ]
+  },
+  "43d24d5cd7aa9792": {
+    "prediction": "a white sign with a clock that says it is at the top of a train station",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"ON THE TRACK\", position=center, confidence=high; [2] text=\"DANGER\", position=center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A clock is above a yellow triangle with a lightning bolt in it that says danger.",
+      "Clock on top of a device that says \"DANGER\" on it.",
+      "An indoor clock tower has a warning that says Danger.",
+      "The yellow triangle on the piece of equipment is to warn of danger",
+      "Large clock with a blue sticker right under it that has a letter A."
+    ]
+  },
+  "d560bf438f687312": {
+    "prediction": "electronic score board that says esp rios on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"ESP\", position=center, confidence=high; [2] text=\"RUS\", position=center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "Scoreboard at a sporting even that says ESP vs RUS.",
+      "A digital score board shows ESP and RUS are tied at 0 points each.",
+      "the time on the clock appears to be 60 minutes",
+      "a scoreboard that has the number 60 on it",
+      "A scoreboard reads \"ESP RUS\" at the top."
+    ]
+  },
+  "ebe13ce1d27c50bc": {
+    "prediction": "you are only captive by walls created with your hands",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"CAPTIVE\", position=top-center, confidence=high; [2] text=\"CREATED WITH\", position=center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "Black and white text design quoting Raphael \"Doctah\" Love.",
+      "A white poster with black writing that says you are only at the top",
+      "A poster with a quote from Raphael \"Docta\" Love on it.",
+      "A poster with following quote on it: \"You are only captive by walls created with your hands (and choices.)\"",
+      "A sign says you are only captive by walls created with your hands."
+    ]
+  },
+  "2651395ff518a966": {
+    "prediction": "a remote control that says back up on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"back up\", position=center, confidence=high; [2] text=\"text\", position=center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A close up of a remote with buttons for text, back up, help, and more.",
+      "A remote control with different colored buttons that say text, back up, help, and more.",
+      "the word back up that is on a black remote",
+      "Black remote controller with a black button that says Back up.",
+      "A remote control with the back up key in focus."
+    ]
+  },
+  "d3bbfbd2ca8e68d0": {
+    "prediction": "sentence : a sign on a pole that says childi lake shore drive",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"CHILDI\", position=top-center, confidence=high; [2] text=\"LAKE\", position=center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A green sign on a post reads Lake Shore Drive.",
+      "a lake shore drive sign that is on a pole",
+      "the sign in green says lake shore drive on it",
+      "A green sign with an arrow is pointing in the direction of Lake Shore Drive.",
+      "A sign with an arrow shows the way to Lake Shore Drive."
+    ]
+  },
+  "5e46742c4dd18e37": {
+    "prediction": "sentence : three bottles of wine are lined up on a table",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"CAINFIV\", position=center, confidence=high; [2] text=\"MALBEC 5%\", position=bottom-center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "Three bottles of red wine stand side by side, two out of foucs the third called Cain FIve.",
+      "Bottles of wine are lined up including one with a 2010 vintage.",
+      "a bottle of wine that says conce on it",
+      "the letters fiv that are on a bottle",
+      "the letters fiv that are on some wine bottles"
+    ]
+  },
+  "60b31ca132993c1f": {
+    "prediction": "sentence : a baseball player is ready to throw the ball",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"HONDU\", position=middle-left, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "Baseball player standing on a field wearing a cap that says H on it.",
+      "A player for the Hondo Owls is primed to catch the ball.",
+      "A man is wearing a baseball jersey with \"HONDA\" printed on the front.",
+      "A baseball player has on a blue uniform with the word Honda in red.",
+      "A baseball player wearing a Honda jersey is on the field."
+    ]
+  },
+  "5eab889eb7a1506e": {
+    "prediction": "sentence : a yellow cab is stopped at an intersection with a pedestrian crossing over it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"10 Av\", position=center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "the letter T is on the side of a taxi",
+      "A busy intersection of 10 Av in a city.",
+      "A street sign marking 10 Av with tall buildings all around",
+      "An intersection at 10 Av, with pedestrians and traffic.",
+      "the word Taxi is on the side of the yellow car"
+    ]
+  },
+  "4ce1f2ee42b89068": {
+    "prediction": "a pan of butter sits on a stove top with a spatula of butter next to it",
+    "prompt": "",
+    "references": [
+      "Pot of food next to a red container that starts with a letter \"S\".",
+      "Two red kitchen jars reading sugar and coffee",
+      "A pan filled with sticks of butter sitting in front of a canister with the word Fugae printed on it.",
+      "the word sugar is near some butter in a pan",
+      "A container of sugar and a container of coffee are on the counter behind a pot of butter on the stove.q"
+    ]
+  },
+  "393bbc75bb8d82c9": {
+    "prediction": "a baseball player in the outfield is ready to throw the ball",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"Bank\", position=top-left, confidence=high; [2] text=\"Hudson\", position=top-center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "many companies sponsor the stadium, including County Waste and Recycling",
+      "Some banners with advertisements are in a baseball field and one of them is about waste recycling.",
+      "A baseball player is on a field that has ads from Bone & Joint, Brown's Brewing co, and Sun Drop.",
+      "Many businesses including County Waste & Recycling are advertised at a ballfield.",
+      "An ad for County Waste Recycling is among other ads at this ballpark."
+    ]
+  },
+  "2b29d938e3d0f082": {
+    "prediction": "a sign that says stop look listen beware of trains",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"Look\", position=center, confidence=high; [2] text=\"Listen\", position=center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A sign is on a pole and reads Stop Look Listen Beware of trains above another sign with a bicycle on it in front of some apartment buildings.",
+      "A sign on a pole says Stop, Look, Listen, Beware of trains.",
+      "a sign reads Stop Look Listen Beware of Trains",
+      "White and red sign that tells people to Stop Look and Listen.",
+      "A sign warns people to stop look and listen to be aware of trains."
+    ]
+  },
+  "bdc83b304a475001": {
+    "prediction": "a monitor with windows 98 setup on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"about your computer\", position=top-left, confidence=high; [2] text=\"Copying\", position=top-left, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A Windows 98 Set up screen asking the user to restart the computer",
+      "A older computer monitor with the Windows 98 setup screen informing the user that a restart is needed.",
+      "A very old computer monitor displays the set up of Windows 98",
+      "An HP monitor displays the setup screen for the Windows 98 operating system.",
+      "A computer that is displaying Windows 98 setup."
+    ]
+  },
+  "4aa4be2c52209240": {
+    "prediction": "complete sentence : a man wearing a white shirt with the number 101 on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"STAFF\", position=top-left, confidence=high; [2] text=\"Igua\", position=top-center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A man smiles as he runs the Igua Night Run.",
+      "A man running a marathon wearing a 101 number on his shirt.",
+      "The man is participating in the Iqua Night Run and he is number 101.",
+      "A competitor in the Igua NightRun race wears number 101.",
+      "A man in a shirt that says Igua NightRun."
+    ]
+  },
+  "6b73d849db7a79aa": {
+    "prediction": "a group of cheerleaders wearing black and blue cheer outfits",
+    "prompt": "",
+    "references": [
+      "The SYA cheer squad does a routine without their pom poms.",
+      "A girls cheerleading team for a school called SYA",
+      "Young female cheerleaders with the letters SYA  on their uniforms.",
+      "the cheerleading group for sya standing on the field",
+      "Several elementary age cheerleaders for SYA standing on the track with one arm upraised."
+    ]
+  },
+  "821d3a32764c6780": {
+    "prediction": "complete sentence : a gas pump with the word gasool super on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"Prix\", position=top-left, confidence=high; [2] text=\"Volume\", position=top-left, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A white gasoil pump that sells super gas.",
+      "Yellow sign next to a blue sign that says SUPER on it.",
+      "A sign that says Gasoil and Super sits next to a purple column.",
+      "A gasoline display which features gosil and super as the options to choose from.",
+      "Yellow sign on a wall that says Gasoil on it."
+    ]
+  },
+  "0d8fe3efcd14ab81": {
+    "prediction": "complete sentence : a book titled capitol rarities by wanda jackson is on a shelf",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"Wanda\", position=top-center, confidence=high; [2] text=\"JEREMY\", position=middle-right, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "Some CDs and a sign with Capitol Rarities on the top.",
+      "A book called Capitol Rarities by Wanda Jackson amid a collection of books.",
+      "A music collection with some records by Wanda Jackson.",
+      "The wanda jackson album sits on the books",
+      "A record album of Capitol Rarities Wanda Jackson with a row a compact discs."
+    ]
+  },
+  "e61803d4807e167d": {
+    "prediction": "in one complete sentence : a cup of beer is sitting on a table with a red and white checkered background",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"LIVING\", position=center, confidence=high; [2] text=\"BeckyCortino.me\", position=bottom-center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "Red Cup brand paper plates and plastic cups on display.",
+      "14 oz wine cup made by Red Cup Living, if you are chillin and to sizzle.",
+      "An advertisment with the words Chillin' and Sizzle printed on it.",
+      "A Red Cup Living marked cup between some plates.",
+      "A festive add featuring paper cups and plates, with the words Chillin' and Sizzle! prominently displayed."
+    ]
+  },
+  "a83cf4c5ba6fb445": {
+    "prediction": "in one complete sentence : a man sitting at a desk with a water cooler in the background",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"VENDEN\", position=top-center, confidence=high; [2] text=\"Toms\", position=center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A man sitting at a table with a grey sweater on and a name tag that says Toms.",
+      "A man is sitting at a table and has a name tag that says Toms.",
+      "the name Toms is on the man's tag at the table",
+      "A man in a gray sweater with a \"Toms\" name tag is sitting at a table.",
+      "A man sits at an office table with a Venden water machine behind him."
+    ]
+  },
+  "3c6a7bac733e2077": {
+    "prediction": "in one complete sentence : a row of books on a white shelf with a black background",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"BLUR\", position=middle-left, confidence=high; [2] text=\"BATTELLE\", position=middle-left, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A bookshelf full of books with a book titled Why We Buy.",
+      "A book shelf that has a book in the middle titled Search with white and red colors on it.",
+      "a book with the word open on it",
+      "A book titled Why we buy is on a bookshelf in between other books.",
+      "A book called Search sits next to a book by John Grant."
+    ]
+  },
+  "9be4968923a9ae89": {
+    "prediction": "in one complete sentence : a sony ericsson phone is green and purple",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"Sony Ericsson\", position=top-left, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A green and black Sony Ericsson has a black screen.",
+      "An electronic device that says \"Sony Ericsson\" on the top is on the table.",
+      "A Sony Ericsson walkman against a white background.",
+      "A cell phone in green and purple with Sony Ericsson at the top",
+      "A Sony Ericsson device has a green band at the bottom."
+    ]
+  },
+  "66e3646d65bf2b9a": {
+    "prediction": "image in one complete sentence : a computer screen with the word recle written on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"recle\", position=top-right, confidence=medium; [2] text=\"De:\", position=center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A monitor shows four windows with the smallest one with a status bar and \"arquives\" for the first word.",
+      "A computer screen with different files such as REDE Windows showing on the screen.",
+      "Computer screen which shows the progress at 28 out of 95.",
+      "A number of windows are open and stacks in various sizes on a computer, the larger panel labeled redo windows.",
+      "the word edit can be found on the window"
+    ]
+  },
+  "dcb44af44943a3b0": {
+    "prediction": "image in one complete sentence : a watch that is on a glove that says sev h & dm",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"oa\", position=middle-left, confidence=medium. Describe the whole image in one complete sentence:",
+    "references": [
+      "A black watch, which is on someone's wrist, is branded IWC.",
+      "Wristwatch next to a white sign that says \"IWC\".",
+      "the letters IWC are inside of the car",
+      "Person wearing a black and yellow watch that says IWC on it.",
+      "A JWC watch shows the time of 4:38."
+    ]
+  },
+  "0633e99daf2103f4": {
+    "prediction": "a baseball player is throwing a pitch in front of a crowd",
+    "prompt": "",
+    "references": [
+      "Baseball player wearing black cap and the number 45 getting ready to pitch.",
+      "A man in a baseball uniform with the number 45 on it gets ready to pitch.",
+      "A baseball player has the number \"45\" on his shirt.",
+      "Player number 45 is pitching in the baseball game.",
+      "A baseball player has the number 45 on his jersey."
+    ]
+  },
+  "59b29f7a85d3b339": {
+    "prediction": "image in one complete sentence : two cell phones are connected to a keyboard",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"MICROVISION\", position=middle-right, confidence=high; [2] text=\"IMAGE BY\", position=center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A Black microvision cellphone charger charging a phone.",
+      "A mobile phone is linked to a Microvision unit and both sit on a table in front of a keyboard.",
+      "a Microvision cell phone charging another cell phone",
+      "A phone with a seperate battery charger from Microvision",
+      "A black device has the word \"Microvision\" on its screen."
+    ]
+  },
+  "000fd38f35d0ad0c": {
+    "prediction": "a man standing in front of a presentation screen with a chart of deepqa increm progress on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"DeepQA: Incremental Progress in Precision and Confidence\", position=top-center, confidence=high; [2] text=\"Baseline\", position=bottom-left, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A chart with a graph and \"Now Playing in the Winners Cloud\" written on it.",
+      "Man giving a presentation in front of a screen that says DeepQA.",
+      "Man giving a speech with a screen that says \"Now playing in the winners cloud\".",
+      "Man giving a presentation in front of a screen that says IBM on top.",
+      "A man stands next to a display with a large graph the shows the trend of Incremental Progress in Precision and Confidence from 6/2007 to 11/2010."
+    ]
+  },
+  "099edb8b52a7adbd": {
+    "prediction": "a row of taco hot sauces for sale on a shelf",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"TE\", position=bottom-left, confidence=high; [2] text=\"Hot Sauce\", position=bottom-right, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "Bottles of Tapatio hot sauce are lined up in a row.",
+      "the word tapatio that is on a sauce",
+      "Red bottle with a white label that says \"Tapatio\" on it.",
+      "Several bottles of Tapatio hot sauce are on a store shelf.",
+      "A row of Tapatio brand salsa picante hot sauce sitting together on a table."
+    ]
+  },
+  "4a9325c476ce43d8": {
+    "prediction": "a yellow taxi cab with the word silver on it '",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"SILVER TOP\", position=top-right, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "Several taxis are shown parked in front of a building with taxi 131008 being closest to the camera.",
+      "A taxi has the number \"131008\" on the side.",
+      "A cab has a sign \"taxi silver top\" on the top of the roof.",
+      "Taxi number 131008 is waiting for a passenger to hire it in a lot filled with taxis.",
+      "A yellow cab has the number 131008 on the side of it."
+    ]
+  },
+  "0894dfcf5b32a4be": {
+    "prediction": "a black cell phone with the word megaphone on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"MEGA\", position=top-center, confidence=high; [2] text=\"doubleplay\", position=center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "Double play LG black cellphone showing the back cover and camera",
+      "A black LG doubleplay device against a white backdrop.",
+      "A silver and grey LG doubleplay phone with a camera.",
+      "An LG doubleplay smartphone with a 5 megapixel camera",
+      "the letters LG are on the silver part of the phone"
+    ]
+  },
+  "dd3eaed3ab17e4f1": {
+    "prediction": "confidence = high. describe the whole image in one complete sentence : a man in a texas jersey is signing autographs for a girl",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"TEXAS.\", position=top-right, confidence=high; [2] text=\"EXAS\", position=center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A Texas ball player takes a moment to sign a baseball for a fan.",
+      "A baseball player wearing a texas jersey signs a ball for some kids.",
+      "A Texas Rangers baseball players signs a baseball for a kid.",
+      "the name Texas that is on a man's jersey",
+      "a Texas jersey that is on a man"
+    ]
+  },
+  "4d7b6796808516ea": {
+    "prediction": "confidence = high. describe the whole image in one complete sentence : a brochuck with a picture of a group of people sitting outside a church",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"M.OOAB\", position=bottom-left, confidence=medium; [2] text=\"MUSIC\", position=bottom-left, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A colorful page in an open booklet gives information about a quartet's upcoming performance.",
+      "the name John can be found onthe page of a magazine",
+      "A page in a booklet introduces the John Pizzarelli Quartet.",
+      "A flyer for a music festival featuring the John Pizzarelli Quartet.",
+      "A flyer with the title John Pizzarelli Quartet."
+    ]
+  },
+  "73bddc12bb0e2f04": {
+    "prediction": "confidence = high. describe the whole image in one complete sentence : a whiteboard with a bunch of words written on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"EDA\", position=middle-left, confidence=high; [2] text=\"SATST\", position=bottom-left, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A paper with writing all over it has the words vnx focus in dark ink.",
+      "White board that has the words \"Lars Layouts\" in blue letters.",
+      "A diagram on a white board written by Derrek.",
+      "whiteboard with all sorts of drawings on it and a listing of names brian, joe, steve, and keith",
+      "A smart board with a lot of writing and the words Lars Layouts."
+    ]
+  },
+  "fe788c23eb999498": {
+    "prediction": "confidence = high. describe the whole image in one complete sentence : a wall with a sign that says yay must survive on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"WINTERBAR\", position=center, confidence=high; [2] text=\"YAAM\", position=center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A street corner with graffiti that says Yaam Must Survive.",
+      "Red wall that says \"Yaam must survive\" on it.",
+      "White wall showing a man and some words that says \"Yaam must survive\".",
+      "A german street has a wall covered in graffiti next to a large advert for the Cool Runnings Winter Bar.",
+      "A street side store with the text yaam must survive on a red background."
+    ]
+  },
+  "2659571273d85bbd": {
+    "prediction": "a blue bmw car with a license plate that says virginia on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"MAY\", position=middle-left, confidence=high; [2] text=\"VIRGINIA\", position=middle-left, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "Picture from the back side of BMW 325 Ci with number plate from Virginia.",
+      "The green BMW is from the state of Virginia",
+      "A black car has a Virginia license plate.",
+      "A car with a Virginia license plate reading 325C1.",
+      "Green car with a license plate saying they are from Virginia."
+    ]
+  },
+  "3aedcf6c7be3e78d": {
+    "prediction": "a book titled chronicles of the dancers of arun by elizabeth a lynn",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"The\", position=top-left, confidence=high; [2] text=\"learns the twin arts of love &war\", position=center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A book titled The Dancers of ARun by Elizabeth A. Lynn",
+      "A book about dancers with a woman dancing in a field under the moon on the cover.",
+      "Elizabeth A. Lynn wrote a book titled The Dancers of Arun",
+      "Book cover that says \"Book two of the Chronicles of Tornor\" on top.",
+      "Elizabeth A. Lynn is the author of Dancers of Arun."
+    ]
+  },
+  "89d1211e69c867b9": {
+    "prediction": "a green alien doll sits next to a book titled the nightmare",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"LUISA\", position=top-right, confidence=high; [2] text=\"VALENZUELA\", position=middle-right, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A book by Meg Gardiner is called The Nightmare Thied.",
+      "A bunch of books on a table including Women Worlds, The Nightmare Thief and Dark Desires and the Others.",
+      "Meg Gardiner The Nightmare Thief book with other books on a table.",
+      "Women Worlds Book with Meg Gardiner The Nightmare Thief book next to each other.",
+      "A book by Luisa Valenzuela that is titled Dark Desires and the Others."
+    ]
+  },
+  "9a0626f82ce8bd1a": {
+    "prediction": "a little league player is swinging a bat at a ball",
+    "prompt": "",
+    "references": [
+      "A baseball player with 99 on the back of his shirt swings a bat.",
+      "A catcher in a number 91 uniform gets ready to catch a ball the batter missed.",
+      "Person wearing a shirt with the number 99 on it about to bat the ball.",
+      "A baseball player throws a ball at a batsman wearing 99 on an all sand training pitch.",
+      "A baseball player has the number 91 on the back of his jersey."
+    ]
+  },
+  "9ef00d499b0ed0b1": {
+    "prediction": "a yellow sign that says beacon lighting",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"Beacon\", position=top-center, confidence=high; [2] text=\"LIGHTING\", position=center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A big yellow business sign with blue writing that says Beacon Lighting.",
+      "A yellow sign for Beacon Lighting hanging above the door.",
+      "A yellow sign for the company Beacon Lighting.",
+      "A sign in yellow with the words Beacon Lighting in black.",
+      "The sign above the entrance to the store Beacon Lighting."
+    ]
+  },
+  "9da5aba162e27a01": {
+    "prediction": "a man wearing a safety marshall t - shirt that says safety marshall",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"SAFETY\", position=center, confidence=high; [2] text=\"MARSHAL\", position=bottom-center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "a safety marshall shirt on a man with a beard",
+      "A man in a yellow safety marshal t-shirt and a orange fluorescent vest.",
+      "A man stares at the camera wearing a hi viz waistcoat and a t-shirt bearing the words safety marshall.",
+      "a bearded man in a shirt with words Safety Marshal",
+      "A bearded man in an orange vest is a safety marshall."
+    ]
+  },
+  "0d79859306e692c2": {
+    "prediction": "a white clock with black numbers and the time on the face of it",
+    "prompt": "",
+    "references": [
+      "A white analog clock with the number sequence 1-12 in black font.",
+      "Face of a white clock that has the hands on number 12 and 4.",
+      "The clock's big hand is pointing towards the \"4.\"",
+      "a black and white clock with the dials saying it is '11:19'",
+      "A large white and black clock face showing a time of 11:19."
+    ]
+  },
+  "32ef1c4fd6663175": {
+    "prediction": "a young man wearing a hba shirt that says hba on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"HBA\", position=center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A man in dreadlocks wearing a white long sleeve shirt with an HBA logo on the top front and sleeve of the shirt.",
+      "the word hba that is on a shirt",
+      "A man stands with his arms crossed wearing a shirt with HBA on the arms and chest.",
+      "A young man with a shirt that says HBA.",
+      "a man wearing a long sleeve shirt with the HBA logo on his chest and arms."
+    ]
+  },
+  "efb2cfa49091b465": {
+    "prediction": "a pink marker is on a page of a book that has a pink highlighter on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"les personales.\", position=top-left, confidence=high; [2] text=\"podría no ser tan ingenua.\", position=top-left, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "pink highlighter that has marked several passages on a page right above section labeled A CONVERSACION",
+      "A page of typed text in the spanish language with a few sentences highlighted in pink with a pink highlighter laying on the page.",
+      "the word intercambio that is on some paper",
+      "pink highlighter that has marked several items on a page, one starts with alli cn cl dialo",
+      "the word una is on a few different pages"
+    ]
+  },
+  "b0515e708cf42046": {
+    "prediction": "a bottle of gran coronas red wine next to a cell phone screen that says's releva '",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"Gran\", position=middle-left, confidence=high; [2] text=\"RESERVA\", position=bottom-left, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A wine bottle that says Gran Coronas is next to a cellphone that is showing the same bottle on the screen.",
+      "Cellphone next to a bottle of wine that says Gran Coronas on it.",
+      "A cell phone displays a bottle of Gran Coronas on its screen.",
+      "Black bottle with a label that says Gran Coronas.",
+      "A bottle of Gran Coronas torres against a white backdrop."
+    ]
+  },
+  "1f3559f9f45a1f1d": {
+    "prediction": "sibelius syphonies no 5 & 5",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"SIBELIUS·SYMPHONIES Nos 2 & 5\", position=center, confidence=high; [2] text=\"MINNESOTA ORCHESTRA·OSMO VÄNSKÄ\", position=center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "The music book cover with Sibelius Symphonies from Minnesota Orchestra.",
+      "Sibelius symphonies Nos 2 and 5 about Minnesota orchestra information booklet",
+      "Album cover which shows birds and the words Minesota Orchestra on the bottom.",
+      "record of sibelius symphonies nos 2 & 5 with a red sky and flying birds on it",
+      "The cover for Sibelius Symphonies Nos 2 & 5 by the Minnesota Orchestra has a sun and birds on it."
+    ]
+  },
+  "e153cbe601bf65aa": {
+    "prediction": "a clock hanging on a brick wall with roman numerals on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"WW\", position=center, confidence=medium. Describe the whole image in one complete sentence:",
+    "references": [
+      "A clock attached to a brick wall that reads 12:50",
+      "An old clock hangs on a wall displaying the time as 12:50.",
+      "an old clock hanging on a brick wall, the time reading about to be 1PM",
+      "a clock that has many roman numerals on it",
+      "A clock on the wall shows the time at \"1:50.\""
+    ]
+  },
+  "dee3b64f1590bf7e": {
+    "prediction": "a group of korean and english text messages that say mwc 6",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"MWC (6)\", position=top-center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A screenshot of a phone screen with the time \"7:28\" displayed at the top.",
+      "A phone screen says MWC at the top in a gray bar.",
+      "A screenshot of conversation in a Asian language, and  the battery 38%.",
+      "A page of foreign text which has the letters MWC at the  top.",
+      "A text message conversation with MWC that is in Korean."
+    ]
+  },
+  "0ebbc5f4061f0d3b": {
+    "prediction": "a can of campbell condensed chicken noodle soup sits on a table",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"CONDENSED\", position=center, confidence=high; [2] text=\"Chicken\", position=bottom-center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "Campbell's Chicken noodle soup, still in the original can design.",
+      "a red and white can of campbell's chicken noodle soup with a dark background.",
+      "A can of Campbell's condensed chicken noodle soup.",
+      "red and white can of campbell's chicken noodle soup",
+      "A can of Campbell's chicken noodle soup sits on a grey surface."
+    ]
+  },
+  "66e650e9e332cb40": {
+    "prediction": "a young boy drinking orange juice from a blender",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"Sunkist\", position=center, confidence=high; [2] text=\"Oranges\", position=center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "Boy is drinking Orange Juice made with Sunkist Orange Navels.",
+      "Boy drinking some juice by a box that says \"Oranges Navel\".",
+      "A young boy sips a cup of orange juice, next to a case of Sunkist navel oranges.",
+      "the word Joe that is on a yellow item",
+      "a sunkist label that is next to a boy"
+    ]
+  },
+  "064e34ad7f2fcd7b": {
+    "prediction": "a keyboard with a mouse and a mouse on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"3ack\", position=top-left, confidence=high; [2] text=\"KBtalking\", position=middle-left, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A red-lighted keyboard features buttons labelled Ctrl, Shift, Ins, among many others.",
+      "A computer keyboard that is modified with strange symbols.",
+      "A key on a keyboard has the word KBtalking on it.",
+      "A back lit keyboard has a KBtalking key.",
+      "A keyboard displays a key with KBtalking and a squirrel on the key."
+    ]
+  },
+  "44e8489215f4ed80": {
+    "prediction": "sentence : a stack of children's books sitting on a chair",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"Lothian\", position=top-left, confidence=high; [2] text=\"Nikalas Catlow\", position=center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "Some books on a table, one of which is called Dangerous Books for Boys.",
+      "A book by Nikalas Catlow is on the bottom of a pile of books.",
+      "A stack of books includes the title The Dangerous Book for Boys.",
+      "Books on top of one another with one that says \"dangerous\" on it.",
+      "A pile of books, one of which reads A dangerous book for boys."
+    ]
+  },
+  "9841790fecbc16e3": {
+    "prediction": "sentence : an old typewriter sits on a table next to a chess board",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"HK\", position=center, confidence=medium. Describe the whole image in one complete sentence:",
+    "references": [
+      "A typewriter with cyrillic characters is next to a couple playing cards.",
+      "A card with the number 9 in black sits on a table.",
+      "An old typerwriter has an Ace of Hearts card sitting near it",
+      "A typewriter next to a chess board with the numbers 5,6,7,8 written on the side.",
+      "A nine of spades is sitting on a table next to a typewriter."
+    ]
+  },
+  "14448641b1f22bb2": {
+    "prediction": "sentence : an advertisement for a new gf speaker gives you pick up $ 25",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"apple brown betty\", position=top-right, confidence=high; [2] text=\"full-length fluorescent lamp over cooktop.\", position=middle-right, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A vintage advertisement for the G-E Spacemaker oven.",
+      "an advertisement for the G-E Spacemaker, valued at 229.95",
+      "Vintage ad for a New GE Spacemaker that gives you big range cooking in compact space, only $229.95.",
+      "An old advertisement of a GE spacemaker oven shows a woman in a long dress cooking.",
+      "A poster for a GE Spacemaker range, that costs 229.95"
+    ]
+  },
+  "f4793ff4e283ba81": {
+    "prediction": "sentence : a person holding a cell phone with the word inblg on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"Iniblog\", position=middle-left, confidence=high; [2] text=\"About\", position=bottom-center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "Cellphone screen showing a website that says \"Iniblog\".",
+      "A phone with a website that says Iniblog pulled up.",
+      "Phone screen that says the word \"Iniblog\" on there.",
+      "A mobile phone turned sideways at 5.44pm shows an app called Iniblog.",
+      "a cell phone screen on a page for INIBLOG"
+    ]
+  },
+  "08d54ce48aaed7ec": {
+    "prediction": "a bookshelf is full of books that are on a shelf",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"GOOD\", position=top-right, confidence=high; [2] text=\"YEAR\", position=top-right, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A selection of books, many of which contain the word \"death\" in the title.",
+      "Two rows of bookshelves are filled with books including the \"witch hunt\" on the bottom left.",
+      "Man books on a shelf including one named \"Rottweiler\".",
+      "A fiction novel which is second in it's series by Elizabeth moon.",
+      "the words witch hunt are on the books"
+    ]
+  },
+  "347e360396b80741": {
+    "prediction": "a bookshelf shelf with many books on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"Designing for Mobility\", position=top-center, confidence=high; [2] text=\"Buckminster Fuller\", position=top-center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A variety of books on a shelf including Bucky, Bucky Works, and Buckminster Fuller.",
+      "Books on a shelf with one titled BUCKY in red.",
+      "Several spines of books on a bookshelf, including Bucky, A Guided Tour of Buckminster Fuller.",
+      "the word bucky is on a white item",
+      "Several books sit on a shelf, including Bucky A Guided Tour of Buckminster Fuller."
+    ]
+  },
+  "15f40b53304867ca": {
+    "prediction": "an orange train with the word delta on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"16435LDHWUM3A\", position=top-left, confidence=high; [2] text=\"16435R\", position=middle-right, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "The orange train can be identified by the number 16435R painted on the side of it.",
+      "the number 16 that is on a large train",
+      "Caboose of a orange train that has the number 16435R on the side of it.",
+      "A red train engine 16435R sits on the tracks.",
+      "A train engine with the numbers 16435R on it."
+    ]
+  },
+  "84475c6a6bacc361": {
+    "prediction": "several bottles of beer sit on a shelf in a store",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"BREW\", position=middle-left, confidence=high; [2] text=\"FORT\", position=middle-right, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "lots of new bottles of ipa beer on the shelf",
+      "The Oak Age Yeti Imperial Stout sits on the shelf beside the Hercules Double I.P.A.",
+      "Several bottles of beer from the Great Divide and Dogfish Head breweries sit on a shelf together.",
+      "Two bottles of oak aged Yeti stout beer sit lined up on a store shelf.",
+      "Bottles of Oak Aged Yeti are displayed on a shelf."
+    ]
+  },
+  "a20e42f07882a622": {
+    "prediction": "sentence : a baseball player with the number 29 on his jersey",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"ANTOLIN\", position=top-center, confidence=high; [2] text=\"NA\", position=top-right, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "Antolin is on the pitchers mound during a baseball game.",
+      "a player with the number 29 on their jersey",
+      "baseball player antolin numbered 29 standing on the field with a mitt",
+      "Pitcher Antolin 29 looking at the ground while holding a ball in his right hand and a mitt in his left.",
+      "A baseball pitcher with Antolin 29 on the back of his shirt."
+    ]
+  },
+  "c522c05d47c66d15": {
+    "prediction": "sentence : a row of wine bottles with the word chateau du cros on them",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"BOURBON\", position=middle-right, confidence=high; [2] text=\"DU\", position=center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A few bottles of alcohol and one with Cros",
+      "A close up different wines on the shelf includes one from Chateau du Cros.",
+      "the word cros is on one of the bottles",
+      "several bottles of wine in a row including Chateau du Cros",
+      "Several bottles of wine with one of them being Chateau du cros with a white logo."
+    ]
+  },
+  "7062110933af05c6": {
+    "prediction": "sentence : a vending machine that has a variety of drinks on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"FIRE\", position=top-left, confidence=high; [2] text=\"IRE\", position=middle-left, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A dispenser containing many different containers all with the word fire labeled upon them.",
+      "the word fire is behind some of the cups",
+      "Can of liquids with a black can that says \"Fire\" on it.",
+      "Japanese vending machine for drinks showing a row of drinks with fire labels.",
+      "Several jars labeled as \"fire\" are next to each other."
+    ]
+  },
+  "122f9b4a74a0c398": {
+    "prediction": "sentence : a collage of photos of a man holding a flag",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"THE SALUTE\", position=top-center, confidence=high; [2] text=\"LAYING THE RBL\", position=middle-left, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "An old man in uniform is shown in several different scenes involving Normandy.",
+      "The Royal British Legion has a wreath laying ceremony.",
+      "A picture collage of a veteran's ceremony has handwritten notes, like \"March Back to the ranks . 2005\" and \"The Salute BillEager & Isabel\".",
+      "A collage of pictures with the date of Nov 8th 2005.",
+      "A collection of photographs have labels like The Salute and Laying the Wreaths."
+    ]
+  },
+  "b25efd82bcaf3be5": {
+    "prediction": "sentence : a red neon sign that says i love you",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"Gregor Hildebrandt\", position=middle-left, confidence=high; [2] text=\"De karaktermoord op kunst\", position=bottom-left, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A magazine from the year 2011 has a red heart on the cover that says \"I promise to love you.\"",
+      "The front cover of K magazine from Holland has a large red neon heart on the cover and the words I promise to love you inside of it.",
+      "Magazine cover that says \"kunstbeeld 35 jaar\" on there.",
+      "A magazine cover has a red neon heart on it, with the words \"I promise to love you\" inside.",
+      "A magazine has a neon heart on it with the words \"I promise to love you\"."
+    ]
+  },
+  "3e3d48572cd5d62f": {
+    "prediction": "sentence : a calculator is next to a notepad that says mr on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"MR\", position=middle-right, confidence=high; [2] text=\"OFF\", position=middle-right, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A calculator with the letter MC in the corner and a tabelt.",
+      "A pen is next to a calculator and on top of a notebook that says, among other things, 1. Mo 2. Di 3. Mi 4. Do in a column.",
+      "A calculator has a button that says MC and another that says MR.",
+      "A ledger next to a calculator with the word OFF over CE and ON/C.",
+      "A calculator and pen are on top of a planner with lines for every day of the week."
+    ]
+  },
+  "7398f2b42aaf44ab": {
+    "prediction": "sentence : a bottle of la premn is sitting on a table",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"La Premn\", position=top-right, confidence=high; [2] text=\"Kronenbo\", position=middle-right, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "a bottle that has 166 written on it",
+      "Green bottle with a blue label which says 166 on it.",
+      "A bottle of beer with the date 1664 on it sits on a ledge.",
+      "Kronenboug 1664 Beer Bottle with a Green Texture that is sitting on a table.",
+      "A bottle of Kronenborg 1664 on a counter looking over a boulevard."
+    ]
+  },
+  "17d04054ffd70261": {
+    "prediction": "sentence : a group of cars parked in front of a building with a clock on top",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"JS\", position=bottom-right, confidence=high; [2] text=\"FOTOSHOOT\", position=bottom-right, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "Four sport cars are parked in front of a majestic building that is covered in flags and advertsing in a poster for Prior Design.",
+      "A group of sports cars in front of a building, in the corner it says JS Fotoshoot.",
+      "A logo for JS Fotoshoot can be seen with several cars lined up together.",
+      "An orange sports car with license plate WES PD115 is parked next to a white car.",
+      "Four exotic cars are on display at an event and the white one's license plate is HW8500."
+    ]
+  },
+  "09b6b0f5e77c1bde": {
+    "prediction": "a brown coin with the word omm on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"FOR\", position=center, confidence=high; [2] text=\"OMEN\", position=center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A coin is stamped with Votes for Women.",
+      "the word stotes that is on a coin",
+      "the word for is on the brown item",
+      "Copper coin that says \"Oles for women\" on top of a pink background.",
+      "Totes for Women is stamped onto the face of this coin."
+    ]
+  },
+  "40c6b4dd3caa006f": {
+    "prediction": "a display of candy for sale at a store",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"BLUE\", position=middle-right, confidence=high; [2] text=\"Super\", position=bottom-left, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "Cake mixes are sitting on a shelf and two are camouflage.",
+      "Items for sale in a store including one that is on sale for $2.97.",
+      "Store selling items including a bag of candy that says \"Tie-Dye\" on it.",
+      "A shelf with lots of boxes of cake mix on it says Tie-Dye, Camouflage and Pink Camouflage.",
+      "The cake mixes on display include ones for tie-dye and camouflage."
+    ]
+  },
+  "3472d519b91e5c62": {
+    "prediction": "two cans of holy hops are sitting on a table",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"CAN!\", position=top-left, confidence=high; [2] text=\"ALE\", position=bottom-left, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "Two silver cans of The Alchemist Vermont sit upon a table.",
+      "Two cans of Heady Topper Beer next to each other.",
+      "two cans of Ready Topper Ale on a stone table",
+      "Two cans of The Alchemist-Vermont side by side.",
+      "the name alchemist is on the soda can"
+    ]
+  },
+  "6ec45c1d68b39686": {
+    "prediction": "a cell phone with the number 16 on the screen",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"LG\", position=top-center, confidence=high; [2] text=\"无SIM卡\", position=top-left, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A cellphone has a China Mobile logo on it.",
+      "an LG smartphone displaying many app icons on its screen",
+      "A china mobile cellular phone showing the time to be 10:06.",
+      "A smart phone with apps visible and the words China Mobile underneath.",
+      "A China Mobile phone was made by the brand LG."
+    ]
+  },
+  "dd42f00a168d5f58": {
+    "prediction": "a display of baseball memorabilia including the number 7",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"\"The secret of managing\", position=bottom-left, confidence=high; [2] text=\"YogiBerra\", position=bottom-right, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A number 7 jersey hangs in a display with other jerseys.",
+      "the number 7 is on one of the Yankees jerseys",
+      "Many New York Yankee sports memorabilia and a sign that says it isnt over till its over behind a glass display.",
+      "the number 7 is on the back of the jersey",
+      "Behind a glass window there is a quote saying \"It ain't over till it's over\"."
+    ]
+  },
+  "0a9e38ebdc5bbbf4": {
+    "prediction": "a computer keyboard with the word enter on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"Enter\", position=center, confidence=high; [2] text=\"Shift\", position=bottom-left, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "Blue shift and enter keys are lit up on a black keyboard.",
+      "Seven keys of a keyboard seen close up are black, illuminated and include Enter and Shift.",
+      "The Enter and Shift keys of a backlit keyboard.",
+      "The enter and shift keys of a back lit keyboard.",
+      "A close up of a keyboard showing the shift and arrow keys."
+    ]
+  },
+  "8b3e34ce484cd24d": {
+    "prediction": "a drawing of a bottle of wine with the word thunder written on it",
+    "prompt": "",
+    "references": [
+      "a simple drawing on pink paper that reads thug",
+      "Child's drawing of a thug betting a robot",
+      "A pink paper has drawings in black marker that say Thug.",
+      "Drawing that consists on a city background and has the text Thug written on it.",
+      "An art piece with a condom smoking a blunt and the word thug below it."
+    ]
+  },
+  "41d49c7d94ecf22c": {
+    "prediction": "a cd titled mr linde",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"2. How are we feeling today?\", position=top-left, confidence=high; [2] text=\"DIGITALAUDIO\", position=bottom-left, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "The back side of a CD with the title Mr. Libido and an image of a man wearing a mask and no shirt on the back.",
+      "That back of a CD that says Mr Libide and has a naked man with a skeleton mask on it.",
+      "Music CD performed by Mr Libido with fifteen songs on it.",
+      "An album track list for the band Mr. Libido.",
+      "The rear of a CD shows a semi naked man wearing a mask and a track listing under the performers name which is Mr Libido."
+    ]
+  },
+  "0430a0f820c32887": {
+    "prediction": "sentence : a man in a suit is standing next to an airplane that says first state air mail",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"U.S.\", position=center, confidence=high; [2] text=\"AIR MAIL\", position=bottom-right, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "Men in suits take a U.S. mail bag from a small plane where a man sits in the cockpit.",
+      "A pilot sitting in an old Air Mail plane talking to 4 men on the hold a bag of U. S. mail.",
+      "Man inside an airplane that says First Air Mail.",
+      "Men in suits are loading a U.S. mail sack into an air mail plane.",
+      "Several people are standing around a plane that says air mail on the side."
+    ]
+  },
+  "0b5fe5a1d237ac27": {
+    "prediction": "sentence : two girls wearing black shirts that say jesus hate you",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"MESUS\", position=center, confidence=high; [2] text=\"OU!\", position=bottom-center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "the name jesus that is on a shirt",
+      "a jesus shirt with black and white writing",
+      "A woman wears a shirt that says Jesus Hates You.",
+      "The woman without tattoos wears a shirt with a message from Jesus.",
+      "the word Jesus is on the black and white shirt"
+    ]
+  },
+  "3160eee4830c2079": {
+    "prediction": "sentence : a black and white gift bag with the name katari on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"KATARi\", position=center, confidence=high; [2] text=\"EXTRA VIRGIN\", position=center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "Katari 90 comes in chic black and white packaging that looks expensive.",
+      "A black box of Katari 90 next to a bag of the same brand that says extra virgin olive oil soap.",
+      "A white bag and black box have \"KATARI\" printed on the front of them.",
+      "A box of Katari 90 sits outside a white gift bag.",
+      "A box of Katari is by a bag bearing the same name."
+    ]
+  },
+  "34a84dd94e8329b5": {
+    "prediction": "sentence : three men wearing adidas t - shirts pose for the camera",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"EATON\", position=middle-right, confidence=high; [2] text=\"abot\", position=middle-right, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "Three members of Lullabot stand near each other.",
+      "Two men standing with berrs by a bar wearing Lullabot jackets.",
+      "Three guys all wearing the same lullabot sweater have a beer.",
+      "Men wearing shirts that say \"Antonco\" on it.",
+      "the word abot is on the black sweatshirt of the people"
+    ]
+  },
+  "a1a4d1911d80c0ea": {
+    "prediction": "sentence : a black and white flyer for a game over",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"GAME\", position=top-center, confidence=high; [2] text=\"EUROPEAN PEACE ACTION\", position=bottom-right, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "An advertisement for the website www.ofog.org with a picture of a helicopter on it.",
+      "A poster promoting various events based on a Kick-off type of situation.",
+      "Poster in black and white that says the word \"KickOff\" on the top.",
+      "A flier for a peace rally has various slogans and text on it and is organised by ofog.org",
+      "A flyter for European Peace Action includes a lot of information, in addition to a link to a website."
+    ]
+  },
+  "2ff73abfc97e25df": {
+    "prediction": "sentence : a bottle of epic pale lager is next to a glass of lager beer",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"LAGER\", position=bottom-center, confidence=high; [2] text=\"IMP\", position=bottom-right, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "three bottles of epic lager, pale ale, and imp and full glasses of each",
+      "Many different Epic Lager glass bottles on display",
+      "Bottles of beer on a table with one that says Pale Ale.",
+      "Three bottles of different Epic beers are in a line on a table.",
+      "Bottles of Epic Lager, Epic Pale Ale and Epic Imp all poured into different glasses."
+    ]
+  },
+  "2f39a8f0171a2e82": {
+    "prediction": "sentence : a shoegasm store on a city street",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"SHOEGASM\", position=center, confidence=high; [2] text=\"AREHOUSE\", position=center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A storefront of Shoegasm where they are having a warehouse sale.",
+      "Brown storefront with words that says Shoegasm on it.",
+      "Man walking outside a store that says Shoegasm.",
+      "Brown store front with the word Shoegasm above it.",
+      "A store called Shoegasm has a sign in the window advertising a warehouse sale."
+    ]
+  },
+  "0c07e2a99c5e169b": {
+    "prediction": "sentence : a street scene with a pedestrian crossing and a building in the background",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"4.1M\", position=middle-right, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A cross walk at the intersection signs where 17 and 405 routes are.",
+      "the crosswalk at intersection of  17 and 405",
+      "the number 17 can be found on a sign outside",
+      "A street sign with the number 17 on it is above another sign with the number 405 on it.",
+      "A street sign with the number 17 on it is above another street sign with the number 405 on it on a city street."
+    ]
+  },
+  "37fd0f0a590e197f": {
+    "prediction": "a dog is sitting on a license plate that says 6166ash",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"666ASH\", position=center, confidence=high; [2] text=\"Smuing Faces. Beautiful Puaces.\", position=center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A south carolina license plate that includes 666 and Ash.",
+      "the letters ash are on the back of a license plate",
+      "A license plate with the code 666ASH is on the back of a truck with a tow hitch.",
+      "A license plate that is blue and white that has the letters 666 ASH on it.",
+      "red vehicle with license plate 666 ASH and tago motto smiling faces beautiful places"
+    ]
+  },
+  "ebfd23e7a363e788": {
+    "prediction": "",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"Connecting one phone to any other using machines\", position=top-center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A sign on the ceiling beam starts with the word \"connecting\".",
+      "A sign hanging in a room that says Connecting phone to other using machines hanging above o room of phones and circuit boards and machines.",
+      "a swithing room with overlaid text \"connecting one phone to another\"",
+      "The left most clock shows a time of 12:50.",
+      "A sign reading \"Connecting one phone to any other using machines\" hangs over a display of different telephone technologies."
+    ]
+  },
+  "627320ba46373ab9": {
+    "prediction": "a can of star energy drink next to a bottle",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"ROCKST\", position=center, confidence=high; [2] text=\"ENERGYCOLA\", position=center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "a rockstar can that is among other ones",
+      "a rockstar drink that is in a can",
+      "Black can that says Rockstar next to a cup.",
+      "Can of Rockstar energy drink beside a star wars lightsaber.",
+      "a black and gold aluminum can of rockst energy drink"
+    ]
+  },
+  "bb8a181d58d3a975": {
+    "prediction": "a collage of beer bottles with the word erha on them",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"ER\", position=top-right, confidence=high; [2] text=\"BELHA\", position=bottom-left, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A COLLAGE OF PRODUCTS ONE BEING YOUNG'S DOUBLE CHOCOLATE.",
+      "Collage of different labels inclduing one that says \"1759\" on it.",
+      "Beer bottle labels have been made into a collage, including New Castle and Dos Equis",
+      "Collage of different labels including one that says Belhaven.",
+      "Collection of beer labels including New Castle brown ale, Guinness extra strong ale and Youngs double chocolate ale."
+    ]
+  },
+  "31368b20c6ab7831": {
+    "prediction": "complete sentence : a subway store with a sign that says caters",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"CATERS\", position=center, confidence=high; [2] text=\"ONERS\", position=bottom-left, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A Subway restaurant is sparsely populated right now.",
+      "The storefront of a Subway inside of a Walmart, with a display of items that cost $2.50 next to the entrance.",
+      "the entrance to a subway sandwich store inside a walmart is next to a display of products on sale for $2.50",
+      "Subway is the name displayed above this corner shop.",
+      "the mall enterance to the sandwich shop of subway"
+    ]
+  },
+  "00c90458856a8866": {
+    "prediction": "complete sentence : a young boy in a purple uniform runs with the word cyclones on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"CYCLONES\", position=middle-right, confidence=medium. Describe the whole image in one complete sentence:",
+    "references": [
+      "A young boy wearing a cyclones jersey is running with a smile on his face.",
+      "A young boy wears a cyclones jersey while running.",
+      "A boy wearing a cyclones shirt smiles and runs down the field.",
+      "Little Boy wearing a Cyclones Jersey for Soccer that he is smiling and running.",
+      "A young boy running on a field and wearing a blue cyclones shirt."
+    ]
+  },
+  "c593f4b0b290254e": {
+    "prediction": "complete sentence : a baseball player with the number 0 on his jersey",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"TE\", position=bottom-right, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A player in a blue jersey with the number zero on the back.",
+      "A man in a blue baseball outfit and hat stands beside the batting fence. His hat has a number 7 on it.",
+      "A man in a blue hat with a T on it.",
+      "Baseball players in blue jerseys with one of them having the number 0 on their jersey",
+      "A player whose number ends in zero leans with his arms over a fence."
+    ]
+  },
+  "ff10941b1a40b3f7": {
+    "prediction": "complete sentence : a woman standing next to a yellow taxi cab with the word yellow on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"LIGHT\", position=center, confidence=high; [2] text=\"YELLOW\", position=bottom-center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "the word yellow that is on a cab",
+      "A yellow cab numbered 333 has a beautiful woman getting into it.",
+      "the word yellow is on the side of a cab",
+      "A car has the Yellow cab logo on the side.",
+      "333 is the number displayed on this yellow taxi cab."
+    ]
+  },
+  "941689c4421c17ef": {
+    "prediction": "a display of beer bottles with the letter w on them",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"MONSTER\", position=middle-left, confidence=high; [2] text=\"BAM\", position=center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "Various flavours of bottled Beer by Brooklyn BAMboozle.",
+      "Several boxes are lined up and are marked with the letters y, x, and w.",
+      "Boxes of liquor are lined up with lettered labels going in alphabetical order.",
+      "the letter Y is on one of the signs in front of bottles",
+      "boxes of alcohol labeled with letters like Y, X and W"
+    ]
+  },
+  "361d2922d59fc58c": {
+    "prediction": "a yellow and white bicycle frame that says rubber soul on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"RUBBER SOUL\", position=top-center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A yellow bike frame on a lawn with the writing Rubber Soul.",
+      "A bike frame is in a grass yard and it says Rubber Soul.",
+      "A bike frame that says Rubber Soul on it.",
+      "A bike frame has Rubber Soul in black text on a bar.",
+      "A bike frame from the brand Rubber Soul."
+    ]
+  },
+  "92839e8182b79c40": {
+    "prediction": "a keychain with a cross on it and a ruler next to it",
+    "prompt": "",
+    "references": [
+      "An antique relic measured by a ruler at 9 inches",
+      "A ruler is measuring this item and it's roughly 9 inches or 23 centimeters.",
+      "Object being measured on a ruler that goes up 23.",
+      "A ruler sits next to a golden object that measures around 9 inches.",
+      "A decorative metal object is 9 inches tall."
+    ]
+  },
+  "1c49203f56e59476": {
+    "prediction": "a building with posters on the side of the building",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"INSTORES\", position=top-center, confidence=high; [2] text=\"月27日発壳\", position=center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A D.C. II ad displays the in store date of 6.22.",
+      "A side of a building with an anime billboard with the date of 2012 on it.",
+      "A large ad for D.C.III on the side of a building.",
+      "An ad on a building advertises a blue ray and dvd release in June.",
+      "A sign on the side of a building says D.C. III at the bottom."
+    ]
+  },
+  "14221cd00f847018": {
+    "prediction": "one complete sentence : a yellow and red airplane with the word e - 14 on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"E-14\", position=middle-left, confidence=high; [2] text=\"CAFS\", position=bottom-left, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "the yellow plane has an E and an I painted on it",
+      "Two men servicing a E-14 airplane on an rainy air base.",
+      "One man is on the wing and other standing by a place with EI on the side.",
+      "Two planes with an E on their tails are on a wet concrete surface.",
+      "A plane with E-14 painted on its tail."
+    ]
+  },
+  "66de27b6b954f622": {
+    "prediction": "one complete sentence : a soccer game with the number 3 on the field",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"OLSSON\", position=center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "two men playing soccer with one wearing a yellow jersey with the number 3",
+      "A referee is watching player number 3 with the ball.",
+      "A soccer game is underway and the player closest to the ball says Olsson 3.",
+      "one player has the number 3 on his jersey",
+      "the number 3 is on the back of a jersey"
+    ]
+  },
+  "f13f10a79762cc5e": {
+    "prediction": "one complete sentence : a person is holding a sony mobile phone that has a screen that says vision there on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"uk\", position=center, confidence=high; [2] text=\"iriver\", position=center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A person holds a mini iriver monitor with an antenna.",
+      "A small hand held device is called iriver and says Virgin Xtreme with a concert being shown on the screen.",
+      "A man holds up a iriver display in his hand.",
+      "the word virgin that is on a device",
+      "Person holding a screen that says \"Virgin Xtreme\" on it."
+    ]
+  },
+  "5f83cd1846b3456d": {
+    "prediction": "one complete sentence : the open book includes the global movement to open knowledge that words of those help build it today",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"find out MORE\", position=middle-right, confidence=high; [2] text=\"AFRICA\", position=bottom-left, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "The Open Book is a free book you can get a copy of",
+      "An advertisement regarding the open book crowdsourcing movement.",
+      "A flier for a \"FREE COPY\" of a publicatiion called \"THE OPEN BOOK\" includes several images in blue tones of groups of people and more descriptive text.",
+      "The Open Book talks about the global movement and open knowledge.",
+      "A collage of photos and words says \"find out more\" on it."
+    ]
+  },
+  "dfe9bd50b0154a85": {
+    "prediction": "a poster for otter beer with the word otter on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"Hydrotherapy\", position=top-center, confidence=high; [2] text=\"OTTER\", position=center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "An ad for Otter Bitter beer from Otter Brewery.",
+      "An advertisement for Otter Bitter beer suggests that people should Relax with an Otter.",
+      "A glass of Otter Bitter from the Otter Brewery is next to a beer tap that says \"Otter Bitter\" on it.",
+      "An advertisement for Otter Brewery touting itself as Hydrotherapy.",
+      "An advertisement for Otter Bitter from the Otter brewery."
+    ]
+  },
+  "86799f776598382b": {
+    "prediction": "two boys are playing soccer on a green field with the samsung logo on the side",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"SAMSUNG\", position=center, confidence=high; [2] text=\"mobile\", position=center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A man in a soccer uniform that says Samsung on the front.",
+      "the word Samsung that is on a field",
+      "A soccer player wears a uniform with the name SAMSUNG MOBILE on it.",
+      "Soccer player wearing a blue jersey that says \"Samsung\" on it.",
+      "The athlete playing sports is sponsored by Samsung mobile."
+    ]
+  },
+  "913f30d7365660d1": {
+    "prediction": "a book titled wild endlessies is open on a table with a pen",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"ANNA TORRONEN\", position=top-left, confidence=high; [2] text=\"WILD ENDLESS\", position=middle-left, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "An open book called Wild Endless with the title of the book in handwriting on the first page.",
+      "Wild endless is opening on tuesday in January",
+      "the word wild can be found in a book",
+      "A paper that says \"wild endless\" has been taped into a book.",
+      "A production called Wild Endless is opening in January."
+    ]
+  },
+  "08b850040f18ae78": {
+    "prediction": "a bottle of henry martin vso wine sits next to a box",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"ourEarth\", position=top-right, confidence=high; [2] text=\"V.S.O.P\", position=bottom-center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A bottle of Remy Martin is out of its box.",
+      "A bottle with the words Remy Martin on it next to a box with the same words.",
+      "Black and red bottle which says the name Remy Martin next to the box.",
+      "A bottle of Remy Martin cognac sits next to its box.",
+      "A bottle has a Remy Martin logo on it."
+    ]
+  },
+  "c65cdb6fa5ee5aae": {
+    "prediction": "a man wearing a jersey that says 24 on the front of his shirt",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"LAKERS\", position=middle-left, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A man wearing a Lakers jersey speaks into a microphone beside another man speaking into a microphone.",
+      "A man wearing an NY hat speaks into a microphone.",
+      "the number 24 is on the person's jersey",
+      "Two young men use microphones and one of them is wearing a Lakers top.",
+      "A man in Lakers jersey number 24 speaks into a microphone."
+    ]
+  },
+  "0a760d8855369167": {
+    "prediction": "a book titled panic is on a wooden table",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"BANE\", position=top-left, confidence=high; [2] text=\"DON'T WAIT UP\", position=top-left, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A record sitting on a dark wood table with the name of BANE, Don't wait up written on the cover.",
+      "a vinyl album cove featuring bane and song dont wait up",
+      "the word Bane is on a sign with stars",
+      "A record that is titled Bane Don't Wait Up.",
+      "the word bane is on the book in the top left"
+    ]
+  },
+  "6e3e73d00ace5478": {
+    "prediction": "a display of the city of fairen and its annual report",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"RIDE\", position=top-right, confidence=high; [2] text=\"METRO\", position=top-right, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A bunch of signs including City of Fairfax written on one.",
+      "The City of Fairfax issued an Annual Report in 1961.",
+      "Paper hanging on a wall that says \"City of Fairfax\".",
+      "a display board about the story of fairfax",
+      "Assorted ephemera on display including pins, badges and a flyer that says City of Fairfax 1961 Annual Report"
+    ]
+  },
+  "0affdf85ae6f4fa6": {
+    "prediction": "a street with a bus and a building in the background",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"M&Bank\", position=center, confidence=high; [2] text=\"TO FIGHT CANCER\", position=bottom-center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "The M&I Bank building on a clear blue sunny day.",
+      "A sign about cancer is seen on a street in front of a large building belonging to M&I Bank.",
+      "Tall building with the word BANK in white on the top.",
+      "Tall building behind a sign that says Do Not Enter.",
+      "trolley crossing road at a red light and a M & I bank in the background"
+    ]
+  },
+  "02132cfd627a3c45": {
+    "prediction": "a book is next to a necklace with a book about yves saint laurent on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"PIERRE B\", position=bottom-left, confidence=high; [2] text=\"TOCCA\", position=bottom-center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A table with a bottle of cream, a beautiful necklace hanging on a stand, and a book that reads YvesSaintLaurent.",
+      "A book titled \"Yves Saint Laurent,\" stands behind some products.",
+      "A cream from Tocca sitting in front of a book and necklace",
+      "A necklace on a stand with a book titled Yves Saint Laurent on the side.",
+      "Display with the necklase, box that says Tocca and book with the covers Yves Saint Lauren"
+    ]
+  },
+  "e0b87f73bd1fc3b6": {
+    "prediction": "a red train with the word rail on the front of it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"1660R\", position=center, confidence=high; [2] text=\"16630R\", position=middle-left, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A red and black train with 1660R written on the side.",
+      "the number 166 that is on the train",
+      "A red train engine has the number 166 on the side in white.",
+      "A train has the numbers 16630R on the side and front.",
+      "A red freight train engine with the insignia 166OR sitting in a train yard with a few men hanging onto the side of it."
+    ]
+  },
+  "fa4554d34fd10108": {
+    "prediction": "a bottle of skyy is next to a blue bottle of kahlup and a gallon of skyy on a table",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"SKYY\", position=middle-left, confidence=high; [2] text=\"ORGANIC\", position=bottom-center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A gallon of milk, and two bottles of alcohol are on a white table.",
+      "Ingredients for a white Russian to include milk, Kahlua, and Sky vodka.",
+      "A bottle of Skyy Vodka next to a gallon of Milk and bottle of Kahlua.",
+      "Bottles of Skyy vodka, milk, and Kahlua sit side by side on a tabletop.",
+      "the word skyy that is on a large bottle"
+    ]
+  },
+  "42b627d053171f67": {
+    "prediction": "a black calculator is on a white background",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"OFF\", position=center, confidence=high; [2] text=\"CE\", position=center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "the number 3 that is on a calculator",
+      "A black calculator with a red ON/C button.",
+      "A calculator made to fit into a ring binder has an off button right next to the red \"on\" button.",
+      "A calculator that has a red button that says ON/C.",
+      "the ON button is red on this calculator"
+    ]
+  },
+  "367b59faf23fa2cc": {
+    "prediction": "a glass jar with a tiger on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"SANITARY\", position=top-center, confidence=high; [2] text=\"Q.WILLIAMS\", position=center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "Pasteurized Milk is served in a clear bottle with orange script.",
+      "the word Milan is on the white bottle",
+      "a bottle that has the word milan on it",
+      "A bottle has the Milan Sanitary Dairy logo on it.",
+      "A glass bottle that says Milan Sanitary Dairy on it."
+    ]
+  },
+  "2f1ddcc07f127ea8": {
+    "prediction": "a phone is next to a sign that says check on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"Checking application trace files for abnormal\", position=middle-left, confidence=high; [2] text=\"APPROVED\", position=center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A screen next to a phone is displaying a message about abnormal termination.",
+      "A monitor next to a card scanner shows a message about abnormal termination.",
+      "Screen next to a machine and has a sticker that says 2013 Approved.",
+      "a self service checkout with a sign reading 2013 approved.",
+      "A display monitor at a self checkout is saying that it is checking for for abnormal termination."
+    ]
+  },
+  "857cae473e0914e7": {
+    "prediction": "a page of a book that says crime is on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"CRIME\", position=top-center, confidence=high; [2] text=\"BLOTTER\", position=top-center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "An open newspaper showing various articles including one on gunfire and a section named Crime Blotter.",
+      "Open book on a page that says \"GUNFIRE\" on top.",
+      "Open book on a a page that says \"Crime Blotter\" on it.",
+      "Open book on a page that says \"South of Market\".",
+      "an open page that is labeled 'crime blotter' on it"
+    ]
+  },
+  "6f7a4307446cd1b1": {
+    "prediction": "a red sign that says ebays news click & collo open at argos",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"Home\", position=top-center, confidence=high; [2] text=\"FastTrack\", position=bottom-right, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "An advertisement for Ebay's Home Event on a red and pink digital sign.",
+      "a home event screen with the word argos on it",
+      "A picture of Ebay's new click and collect opening at Argos Home Event display indicating where goods ordered on Ebay can be picked up.",
+      "Screens put together that says \"Home Event\" on it.",
+      "Monitors display information about Ebay's click and connect."
+    ]
+  },
+  "793ba098bee162eb": {
+    "prediction": "a chart of various bottles with the names of them",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"EXTRAPUR\", position=top-left, confidence=high; [2] text=\"HIDROGEN\", position=top-right, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A poster has the word Meta on it.",
+      "A poster has a paragraph starting with El primer written on it.",
+      "Graph that shows many bottles and has circles that say Aire Sintetic on it.",
+      "Graph showing different bottles with one that says Acetile under it.",
+      "May different kinds of chemicals like hydrogen and nitrogen are displayed in a chart."
+    ]
+  },
+  "b530c3f7b3f92e70": {
+    "prediction": "a bottle of jordan collection red wine sits on a wooden surface",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"JORDAN\", position=center, confidence=high; [2] text=\"STELLENBOSCH\", position=center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "Unopened bottle of Stellen Bosh Jordan wine on a table",
+      "A bottle of red wine which is labelled Jordan.",
+      "a bottle of Jordan wine is sitting on a shelf",
+      "A bottle has the brand name Jordan on it.",
+      "The word Jordan is on the label of a wine bottle."
+    ]
+  },
+  "1fff7c714e0e2307": {
+    "prediction": "a sign that says gentrify me on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"GENTRIFY\", position=top-right, confidence=high; [2] text=\"ME!\", position=bottom-right, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "Poster on a window that says Gentrify Me! looks like medusa with the snakes.",
+      "A poster reading GENTRIFY ME! is placed on a window.",
+      "A window with green borders showa drawing of Medusa saying \"Gentrify Me\".",
+      "A poster with the words Gentrify Me written on it.",
+      "the word gentrify is on the white paper"
+    ]
+  },
+  "f8b2122176af46c3": {
+    "prediction": "a black alarm clock with the word time on it's face",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"Clock\", position=bottom-center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "The traditional MP3 Clock is showing the time as 10:10.",
+      "An MP3 alarm clock has it's hands at 10:10 and 37 seconds.",
+      "An alarm clock that says MP3 Clock is on a white background.",
+      "An old fashioned alarm clock has MP3 written on its face and tells us the time is ten past ten.",
+      "An alarm clock has MP3 on it in red lettering."
+    ]
+  },
+  "041012646c9270ac": {
+    "prediction": "a sign that says end daytime headlight use thank you",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"END DAYTIME\", position=top-center, confidence=high; [2] text=\"Thank You\", position=center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A sign to warn cars about using their headlight after the end of the day.",
+      "You should turn right to go to Lake Mattawa.",
+      "A large road sign that tells drivers END DAYTIME HEADLIGHT USE THANK YOU posted beside a road/",
+      "Sign outdoors that says \"End Daytime headlight use\".",
+      "a sign that says end daytime on it"
+    ]
+  },
+  "9ee45ccfb4b09966": {
+    "prediction": "a newspaper adverts the message to the president obama on the front of the page",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"DAILY\", position=top-center, confidence=high; [2] text=\"BP\", position=center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A Daily Mirror issue features stories regarding gasoline companies.",
+      "The front cover of the Daily Mirror quotes George Bush talking about the Gulf War.",
+      "the daily mirror that has a story in it",
+      "Newspaper cover that is from Daily Mirror showing an old president.",
+      "the word mirror is on the black item"
+    ]
+  },
+  "3c92ab3c46017e79": {
+    "prediction": "a road with a sign that says caution on it",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"LEFT\", position=middle-right, confidence=high; [2] text=\"AHEAD\", position=middle-right, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "A line of motorcycles heads down the highway past a construction zone with a sign that warns motorists that the left lane is closed ahead.",
+      "Motorists are altered to road work by a Left lane closed ahead sign.",
+      "A sign that says Left Lane Closed Ahead on a highway.",
+      "Orange sign on a highway which says \"Left lane closed\".",
+      "Signs on a highway with an orange sign which says \"Left Lane Closed Ahead\"."
+    ]
+  },
+  "e7d63255fad3e1ca": {
+    "prediction": "a stack of books with the title killing lincoln on top",
+    "prompt": "Detected OCR regions in reading order: [1] text=\"KILLING LINCOLN\", position=middle-left, confidence=high; [2] text=\"FOREVER\", position=center, confidence=high. Describe the whole image in one complete sentence:",
+    "references": [
+      "First name of the Author of the book \"The Night Circus\" is Erin.",
+      "a stack of books by different authors such as Erin Morgen, and Stephen King",
+      "A Stephen King book sits at the bottom of a stack of books.",
+      "Three books stacked on top of each other, including Night Circus, Killing Lincoln, and a Stephen King book.",
+      "A book titled Killing Lincoln sits in a stack of books."
+    ]
+  }
+}

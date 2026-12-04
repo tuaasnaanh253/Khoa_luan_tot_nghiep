@@ -1,0 +1,59 @@
+{
+  "experiment": "Week 8 - BLIP OCR Spatial Prompt LoRA",
+  "created_at_utc": "2026-10-15T02:09:56.150396+00:00",
+  "run_mode": "week8_spatial_full",
+  "split": "val_dev",
+  "num_images": 2532,
+  "scores": {
+    "BLIP_no_OCR": {
+      "num_images": 2532,
+      "BLEU-1": 0.593144983288119,
+      "BLEU-2": 0.3965858976649212,
+      "BLEU-3": 0.2619031103928834,
+      "BLEU-4": 0.17017852967014555,
+      "ROUGE-L": 0.3774132278563745,
+      "CIDEr": 0.5179381623481641
+    },
+    "Week8_Spatial_Raw": {
+      "num_images": 2532,
+      "BLEU-1": 0.6051711026615786,
+      "BLEU-2": 0.4322252085899276,
+      "BLEU-3": 0.302580367178211,
+      "BLEU-4": 0.2085132063731523,
+      "ROUGE-L": 0.4283601366101736,
+      "CIDEr": 0.685462015272589
+    },
+    "Week8_Spatial_Gated": {
+      "num_images": 2532,
+      "BLEU-1": 0.6051711026615786,
+      "BLEU-2": 0.4322252085899276,
+      "BLEU-3": 0.302580367178211,
+      "BLEU-4": 0.2085132063731523,
+      "ROUGE-L": 0.4283601366101736,
+      "CIDEr": 0.685462015272589
+    }
+  },
+  "delta_week8_minus_baseline": {
+    "BLEU-1": 0.012026119373459543,
+    "BLEU-2": 0.035639310925006384,
+    "BLEU-3": 0.04067725678532763,
+    "BLEU-4": 0.03833467670300675,
+    "ROUGE-L": 0.05094690875379909,
+    "CIDEr": 0.16752385292442484
+  },
+  "best_monitor_cider": 0.7354564117542256,
+  "val_loss_at_best_epoch": 3.2627286458796987,
+  "best_epoch": 9,
+  "prompt_echo_count": 1129,
+  "prompt_echo_rate_percent": 44.58925750394945,
+  "empty_raw_prediction_count": 0,
+  "gated_fallback_count": 0,
+  "gated_fallback_rate_percent": 0.0,
+  "box_coverage_audit": 1.0,
+  "generation_config": {
+    "max_new_tokens": 40,
+    "num_beams": 5,
+    "repetition_penalty": 1.2,
+    "early_stopping": true
+  }
+}

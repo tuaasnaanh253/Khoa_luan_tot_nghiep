@@ -1,0 +1,44 @@
+{
+  "experiment": "Week 11 final evaluation",
+  "created_at_utc": "2026-10-18T17:51:28.201529+00:00",
+  "split": "val_holdout",
+  "num_images": 634,
+  "prompt_variant": "P4_text_spatial_conf",
+  "decoding": {
+    "max_new_tokens": 40,
+    "num_beams": 3,
+    "length_penalty": 1.2,
+    "repetition_penalty": 1.1,
+    "early_stopping": true
+  },
+  "meteor_implementation": "NLTK_METEOR_CACHED",
+  "chair_protocol": "CHAIR-Ref/TextCaps: POS noun extraction from references with limited synonym mapping; not MS COCO CHAIR",
+  "scores": {
+    "BLIP_no_OCR": {
+      "BLEU-1": 0.5926302414230504,
+      "BLEU-2": 0.397782970546602,
+      "BLEU-3": 0.26101988031002415,
+      "BLEU-4": 0.16619118226310503,
+      "ROUGE-L": 0.37806189939798257,
+      "CIDEr": 0.5252560559101327,
+      "CHAIRi": 0.33825701624815363,
+      "CHAIRs": 0.7066246056782335,
+      "object_mentions": 2031,
+      "hallucinated_mentions": 687,
+      "METEOR": 0.36503745665133736
+    },
+    "BLIP_OCR_Final": {
+      "BLEU-1": 0.648730198642111,
+      "BLEU-2": 0.4683430917500845,
+      "BLEU-3": 0.3286470274836367,
+      "BLEU-4": 0.22539055901956978,
+      "ROUGE-L": 0.4513322425304,
+      "CIDEr": 0.8112066488040379,
+      "CHAIRi": 0.34950298210735586,
+      "CHAIRs": 0.7350157728706624,
+      "object_mentions": 2515,
+      "hallucinated_mentions": 879,
+      "METEOR": 0.44320518756669647
+    }
+  }
+}
