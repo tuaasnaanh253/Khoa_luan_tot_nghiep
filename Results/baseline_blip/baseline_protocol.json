@@ -1,0 +1,29 @@
+{
+  "model": "Salesforce/blip-image-captioning-large",
+  "dataset": "TextCaps Validation",
+  "expected_number_of_images": 3166,
+  "number_of_evaluated_images": 3166,
+  "uses_ocr": false,
+  "fine_tuned": false,
+  "generation": {
+    "num_beams": 5,
+    "max_new_tokens": 40,
+    "repetition_penalty": 1.2,
+    "early_stopping": true,
+    "do_sample": false,
+    "num_return_sequences": 1
+  },
+  "evaluation": {
+    "library": "pycocoevalcap",
+    "metrics": [
+      "BLEU-1",
+      "BLEU-2",
+      "BLEU-3",
+      "BLEU-4",
+      "CIDEr"
+    ],
+    "ptb_tokenizer": false,
+    "preprocessing": "lowercase + whitespace normalization"
+  },
+  "seed": 42
+}

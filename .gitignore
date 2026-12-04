@@ -1,0 +1,21 @@
+# Moi truong & cache
+.venv/
+venv/
+hf_cache/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Du lieu lon
+Data/
+Datasets/
+
+# Trong so mo hinh / file lon
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+*.zip
+*.tar
+*.gz
