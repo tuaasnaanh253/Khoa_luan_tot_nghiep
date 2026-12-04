@@ -1,3 +1,0 @@
-﻿model,regions,mean_confidence,median_inference_seconds,cer,wer,token_precision,token_recall,token_f1,prediction
-EasyOCR,3,0.43476615247540734,1.6464377000011154,,,,,,"~PEPSI Glal?1621 2,fo20 GJZW8922"
-PaddleOCR,6,0.7219860355059305,7.255454400001327,,,,,,12131028 PEPSI Glatell 2ic2l 2106020 GJ-1-W-8922
